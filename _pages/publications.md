@@ -34,9 +34,9 @@ Submitted<br>
 <sup>*</sup> These authors contributed equally.
 </p>
 
-<p><em>Entropy-production bounds for linear Langevin dynamics with anisotropic diffusion</em><br>
+<p><em>Entropy production bounds for linear Langevin dynamics with anisotropic diffusion</em><br>
 Shiqi Chen, Jason R. Green<br>
-Submitted<br>
+Under revision<br>
 </p>
 
 <p><em><a href="https://arxiv.org/abs/2607.24163">Dynamic hysteresis in an autocatalytic reaction network</a></em><br>
