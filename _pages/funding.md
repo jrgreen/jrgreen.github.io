@@ -4,41 +4,97 @@ permalink: /funding/
 title: Funding
 nav: true
 nav_order: 4
+_styles: |
+  .post-title { font-weight: 400; }
+  .funding {
+    --detail-color: #343e4b;
+    --rule-color: #d5dce2;
+    font-size: 1.125rem;
+    font-weight: 400;
+  }
+  html[data-theme="dark"] .funding {
+    --detail-color: #dce0e6;
+    --rule-color: #464c53;
+  }
+  .funding section {
+    display: grid;
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+    column-gap: 1.5rem;
+    align-items: center;
+  }
+  .funding section + section {
+    border-top: 1px solid var(--rule-color);
+    margin-top: 1.6rem;
+    padding-top: 1.6rem;
+  }
+  .funding img { display: block; justify-self: center; max-width: 100%; height: auto; }
+  .funding header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .15rem 1rem;
+  }
+  .funding h2 { margin: 0; font-size: 1.45rem; font-weight: 600; line-height: 1.25; }
+  .funding .years { color: var(--detail-color); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .funding p { margin: .35rem 0 0; color: var(--detail-color); text-wrap: pretty; }
+  .funding a { text-decoration: underline; text-underline-offset: .15em; }
+  html[data-theme="dark"] .funding a { color: #63d4f7; }
+  .funding a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  .funding .sponsor { align-items: start; }
+  .funding .sponsor > a { justify-self: center; margin-top: .2rem; }
+  .funding .sponsor h2 { font-size: 1.35rem; }
+
+  @media (max-width: 730px) {
+    .post-title { font-size: 2.1rem; }
+    .funding { font-size: 1.0625rem; }
+    .funding section, .funding .sponsor {
+      grid-template-columns: 3.75rem minmax(0, 1fr);
+      gap: .75rem 1rem;
+      align-items: center;
+    }
+    .funding section + section { margin-top: 1.35rem; padding-top: 1.35rem; }
+    .funding section > div { display: contents; }
+    .funding section:first-child img { width: 86%; }
+    .funding .sponsor > a { width: 80%; margin: 0; }
+    .funding header { flex-direction: column; }
+    .funding h2, .funding .sponsor h2 { font-size: 1.25rem; }
+    .funding p { grid-column: 1 / -1; margin: 0; }
+    .funding p + p { margin-top: -.3rem; }
+  }
 ---
 
-We appreciate financial support from the National Science Foundation and Department of Energy.
+<div class="funding">
+  <section>
+    <img src="{{ '/assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png' | relative_url }}" width="76" height="75" alt="">
+    <div>
+      <header>
+        <h2>Department of Energy</h2>
+        <span class="years">2023–2026</span>
+      </header>
+      <p>Office of Basic Energy Sciences<br>Biomolecular Materials Program</p>
+    </div>
+  </section>
 
-  <div class="row justify-content-sm-center">
-    <div class="col-sm-4 mt-3 mt-md-0">
-      <img src="../assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png" alt="" width="125">
+  <section>
+    <img src="{{ '/assets/img/NSF_Official_logo_High_Res_1200ppi.png' | relative_url }}" width="88" height="88" alt="">
+    <div>
+      <header>
+        <h2>National Science Foundation</h2>
+        <span class="years">2021–2024</span>
+      </header>
+      <p>Dynamics, Control and Systems Diagnostics</p>
     </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
-    <b>Department of Energy, Office of Basic Energy Sciences, Biomolecular Materials Program,
-2023-2026</b>
-        <br>
-        "Data-driven learning of dissipation from microscopy of chemically active materials" (Co-PI <a href="https://www.thepattersonlab.com/the-team">Joseph Patterson</a>, University of California Irvine)
-    </div>
-  </div>
+  </section>
 
-  <div class="row justify-content-sm-center">
-    <div class="col-sm-4 mt-3 mt-md-0">
-      <img src="../assets/img/NSF_Official_logo_High_Res_1200ppi.png" alt="" width="150">
+  <section class="sponsor">
+    <a href="https://zulip.com/">
+      <img src="{{ '/assets/img/zulip-icon-circle.svg' | relative_url }}" width="60" height="60" alt="Zulip homepage">
+    </a>
+    <div>
+      <h2>Team chat sponsor</h2>
+      <p><a href="https://zulip.com/">Zulip</a> is an organized team chat app designed for efficient communication.</p>
+      <p>We thank Zulip for providing our group with free Cloud Standard hosting.</p>
     </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
-        <b>National Science Foundation, Dynamics, Control and Systems Diagnostics
-2021-2024</b>
-        <br>
-        <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2124510&HistoricalAwards=false">"Speed limits on pattern formation in dynamic materials"</a>
-    </div>
-  </div>
-
-<!--  <div class="row justify-content-sm-center">
-    <div class="col-sm-4 mt-3 mt-md-0">
-      <img src="../assets/img/NSF_Official_logo_High_Res_1200ppi.png" alt="" width="150">
-    </div>
-    <div class="col-sm-8 mt-3 mt-md-0">
-      <b>National Science Foundation, Chemical Theory, Models and Computational Methods 2022-2024</b>
-      <br>
-          <a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2231469&HistoricalAwards=false">"EAGER: ADAPT: Machine learning thermodynamic speed limits for dynamic materials"</a>
-    </div>
-  </div>-->
+  </section>
+</div>
