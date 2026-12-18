@@ -8,7 +8,7 @@ nav_order: 7
 
 ### Graduate Research Openings
 
-**We currently have openings for Ph.D. students.** Students may joint the group from the Chemistry, Physics, and Computational SCience Ph.D. programs. If you would like more information about the Department of Chemistry or Physics, please email either Professor Green directly. 
+**We currently have openings for Ph.D. students.** Students may joint the group from the Chemistry, Physics, and Computational SCience Ph.D. programs. If you would like more information about the Department of Chemistry or Physics, please email either Professor Green directly.
 
 <small>There are open positions for Ph.D. students in Chemistry, Physics, and Computational Science. Our research group is located on the oceanfront campus of the University, Massachusetts, Boston, minutes from downtown. To apply, please submit all graduate-program application materials through the appropriate departmental website. Interested students are also encouraged contact Professor Green by email to learn more about ongoing research in the group. Some possible topics include:</small><br>
 
@@ -20,6 +20,7 @@ nav_order: 7
 ---
 
 ### Postdoctoral Researcher Openings
+
 <br>
 _Please reach out about postdoctoral researcher opportunities._
 
@@ -51,4 +52,3 @@ _Please reach out about postdoctoral researcher opportunities._
 <!--<div class="caption">
     UMB episode of <a href="https://www.thecollegetour.com/">The College Tour</a>.
 </div>-->
-

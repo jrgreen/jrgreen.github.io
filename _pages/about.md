@@ -7,7 +7,7 @@ subtitle: at the <a href='https://www.umb.edu/'>University of Massachusetts Bost
 profile:
   align: right
   image: White-UMB-logo-lockup.png
-#  image_circular: false # crops the image to make it circular
+  #  image_circular: false # crops the image to make it circular
   more_info: >
     <p>  </p>
 #    <p>555 your office number</p>
@@ -19,13 +19,14 @@ news: true # includes a list of news items
 social: true # includes social icons at the bottom of the page
 ---
 
-While we can synthesize a vast range of molecular structures, we have far less control over the processes that organize them into nanometer and micron scale systems that function. 
+While we can synthesize a vast range of molecular structures, we have far less control over the processes that organize them into nanometer and micron scale systems that function.
 Remarkably, living systems seem to have overcome this challenge. They use flows of matter and energy to create multiscale materials, drive motion, regulate reaction networks, replicate structure, and process information.
-Our research develops theory for designing materials and devices that use chemical energy to perform these dynamical functions in the laboratory. 
+Our research develops theory for designing materials and devices that use chemical energy to perform these dynamical functions in the laboratory.
+
 <!--The problems in this direction have an overarching question: how do nonequilibrium flows of matter and energy set the limits and design rules for dynamical function?-->
 
-We develop theory and computational techniques for synthetic and biological materials---such as self-assembling structures in active materials and molecular switches for neuromorphic computing ---that use reaction and transport processes to assemble, sustain, and reorganize structure or generate work. 
-We build coarse-grained models and theory grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Using these models and data-driven inference, we quantify tradeoffs between speed, accuracy, stability, and energy use and infer mechanisms from experimental data. 
+We develop theory and computational techniques for synthetic and biological materials---such as self-assembling structures in active materials and molecular switches for neuromorphic computing ---that use reaction and transport processes to assemble, sustain, and reorganize structure or generate work.
+We build coarse-grained models and theory grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Using these models and data-driven inference, we quantify tradeoffs between speed, accuracy, stability, and energy use and infer mechanisms from experimental data.
 Our goal is to deliver predictive frameworks that guide experiments and enable the rational design of energy-
 efficient synthetic materials.
 

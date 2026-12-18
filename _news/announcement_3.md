@@ -6,4 +6,3 @@ related_posts: false
 ---
 
 Mohamed Sahbani successfully defended his Ph.D. Congratulations, Dr. Sahbani!
-

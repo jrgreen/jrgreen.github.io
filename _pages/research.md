@@ -32,7 +32,7 @@ Can we control energy and information on the nanoscale to create new materials w
 LPTEM image from Gibson et al.
 </div>
 
-We have made several advances to develop the theory needed to design materials out of equilibrium  and we are working to drive this theory with experimental data.
+We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
 
 <div style="width: 100%; overflow: hidden;">
      <div style="width: 600px; float: left;"> 
@@ -55,12 +55,13 @@ Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F.
 
 We are establishing a theory of thermodynamic speed limits, integrating this theory with machine learning, and beginning to guide material design with techniques that respect, and even leverage, this theory.
 
-We have proven that the rates of energy and entropy exchange away from equilibrium are subject to a thermodynamic speed limit; there is an upper bound $$\tau^{-1}$$ on the rate at which heat can be dissipated and entropy can be produced. 
+<!-- prettier-ignore -->
+We have proven that the rates of energy and entropy exchange away from equilibrium are subject to a thermodynamic speed limit; there is an upper bound $$\tau^{-1}$$ on the rate at which heat can be dissipated and entropy can be produced.
 For example, a system that dissipates energy as heat with a rate $$\dot{Q}$$ and is subject to energy fluctuates with a standard deviation $$\Delta\epsilon$$ has the speed limit on the speed of heat flow,
-\begin{equation} 
-	\tau_{Q}^{-1} := \frac{|\dot{Q}|}{\Delta\epsilon} \leq \sqrt{I_F} =: \tau^{-1}.
+\begin{equation}
+\tau_{Q}^{-1} := \frac{|\dot{Q}|}{\Delta\epsilon} \leq \sqrt{I_F} =: \tau^{-1}.
 \end{equation}
-This speed limit holds for heat, dissipated/chemical work and entropy depending on the experimental constraints on the system. In all of these inequalities, the timescale of transient dynamical fluctuations is bounded by the Fisher information. 
+This speed limit holds for heat, dissipated/chemical work and entropy depending on the experimental constraints on the system. In all of these inequalities, the timescale of transient dynamical fluctuations is bounded by the Fisher information.
 They apply to transient systems away from thermodynamic equilibrium, independent of the stochastic dynamics or their function.
 
 <p>

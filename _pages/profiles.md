@@ -2,7 +2,7 @@
 layout: profiles
 permalink: /people/
 title: Team
-description: 
+description:
 nav: true
 nav_order: 5
 
@@ -13,7 +13,7 @@ profiles:
     image: jrg-circle.png
     content: about_green.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3720</p>
       #<p>100 Morrissey Boulevard</p>
       #<p>Boston, MA 02125</p>
@@ -21,48 +21,48 @@ profiles:
     image: shiqi-chen-circle.png
     content: about_chen.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: swetamber-das-circle.png
     content: about_das.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: aishani-ghosal-circle.png
     content: about_ghosal.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: blank.png
     content: about_aghion.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: walter-lai-circle.png
     content: about_lai.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: blank.png
     content: about_moghassemi.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: mohamed-sahbani-circle.png
     content: about_sahbani.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
   - align: left
     image: blank.png
     content: about_ueon.md
     image_circular: false # crops the image to make it circular
-    more_info: #>
+    more_info:
       #<p>ISC 3610</p>
 ---

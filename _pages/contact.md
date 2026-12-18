@@ -28,6 +28,6 @@ The group is housed in the <a href="https://www.umb.edu/campus-planning/projects
 
 #### Getting here
 
-A taxi or ride sharing service will drop you at the building. Alternatively, you can take the MBTA red line to the JFK/UMass stop. There are free shuttles from the stop that run regularly to campus. The Integrated Sciences Complex (ISC) is within easy walking distance from all of the campus shuttle stops. 
+A taxi or ride sharing service will drop you at the building. Alternatively, you can take the MBTA red line to the JFK/UMass stop. There are free shuttles from the stop that run regularly to campus. The Integrated Sciences Complex (ISC) is within easy walking distance from all of the campus shuttle stops.
 
 More information about getting to UMB can be found <a href="https://www.umb.edu/event-services/contact-us/getting-here/">here</a> and a campus map is linked <a href="https://www.umb.edu/map/">here</a>. The Department of Chemistry is on the third floor of the ISC (#5 on the map). A catwalk, shown above, connects the ISC to the Quinn Administration building.
