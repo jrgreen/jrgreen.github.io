@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-<a href="https://www.umb.edu/news/recent-news/umass-boston-is-named--top-tier-research-university/">UMass Boston recognized as R1 research institution.</a>
+<a href="https://www.umb.edu/news/2025/umass-boston-is-named--top-tier-research-university/">UMass Boston recognized as R1 research institution.</a>

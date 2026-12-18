@@ -169,12 +169,12 @@ Numerous biological and artificial processes exploit multistability and nonstati
 </div>
 
 <p><a href="https://doi.org/10.1063/5.0125479" target="_blank">Optimizing dynamical functions for speed with stochastic paths</a><br>Rebecca A. Bone, Jason R. Green<br><em>J. Chem. Phys.</em> <strong>2022</strong> 157 (22) 224101<br>
-<a href="https://zenodo.org/badge/latestdoi/513167718">
-Supporting code: <img style='horizontal-align:left; vertical-align:middle; display:inline;' src="https://zenodo.org/badge/513167718.svg" alt="DOI"></a>
+<a href="https://doi.org/10.5281/zenodo.6823319">
+Supporting code: <img style='horizontal-align:left; vertical-align:middle; display:inline;' src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823319.svg" alt="DOI 10.5281/zenodo.6823319"></a>
 </p>
 
 <p><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.106.054151" target="_blank">Stochastic paths controlling speed and dissipation</a><br>Rebecca A. Bone, Daniel J. Sharpe, David J. Wales, Jason R. Green<br><em>Phys. Rev. E</em> <strong>2022</strong> 106 (5) 054151<strong><br></strong><a href="http://arxiv.org/abs/2109.12202" target="_blank">arXiv</a><br>
-<a href="https://zenodo.org/badge/latestdoi/280687280">Supporting code: <img style='horizontal-align:left; vertical-align:middle; display:inline;' src="https://zenodo.org/badge/280687280.svg" alt="DOI"></a>
+<a href="https://doi.org/10.5281/zenodo.6823402">Supporting code: <img style='horizontal-align:left; vertical-align:middle; display:inline;' src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823402.svg" alt="DOI 10.5281/zenodo.6823402"></a>
 <!--<details>
 <summary style="list-style-type: circle;margin-left:5%;"><b>Summary</b></summary>
 <blockquote style="margin-left:10%; margin-right:10%;background-color:#f5f5f5">

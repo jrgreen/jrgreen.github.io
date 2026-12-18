@@ -46,8 +46,8 @@ _Please reach out about postdoctoral researcher opportunities._
 
 - The group is housed in the <a href="https://www.umb.edu/campus-planning/projects/integrated-sciences-complex/">Integrated Science Complex</a>, just off the <a href="https://www.umb.edu/campus-planning/projects/harborwalk/">Harborwalk</a>.
 
-- Take a virtual tour? UMB was featured in "The College Tour":
-{% include video.liquid path="https://player.vimeo.com/video/917376810?autoplay=0" class="img-fluid rounded z-depth-1" %}
+- Take a virtual tour? UMB was featured in "[The College Tour](https://www.umb.edu/admissions/visit/the-college-tour/)":
+{% include video.liquid path="https://www.youtube.com/embed/V9jyuYvpPhE" title="UMass Boston - Full Episode | The College Tour" class="img-fluid rounded z-depth-1" %}
 <!--<div class="caption">
     UMB episode of <a href="https://www.thecollegetour.com/">The College Tour</a>.
 </div>-->
