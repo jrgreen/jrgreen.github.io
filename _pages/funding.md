@@ -66,7 +66,7 @@ _styles: |
 
 <div class="funding">
   <section>
-    <img src="{{ '/assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png' | relative_url }}" width="76" height="75" alt="">
+    <img src="../assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png" width="76" height="75" alt="">
     <div>
       <header>
         <h2>Department of Energy</h2>
@@ -77,7 +77,7 @@ _styles: |
   </section>
 
   <section>
-    <img src="{{ '/assets/img/NSF_Official_logo_High_Res_1200ppi.png' | relative_url }}" width="88" height="88" alt="">
+    <img src="../assets/img/NSF_Official_logo_High_Res_1200ppi.png" width="88" height="88" alt="">
     <div>
       <header>
         <h2>National Science Foundation</h2>
@@ -89,7 +89,7 @@ _styles: |
 
   <section class="sponsor">
     <a href="https://zulip.com/">
-      <img src="{{ '/assets/img/zulip-icon-circle.svg' | relative_url }}" width="60" height="60" alt="Zulip homepage">
+      <img src="../assets/img/zulip-icon-circle.svg" width="60" height="60" alt="Zulip homepage">
     </a>
     <div>
       <h2>Team chat sponsor</h2>
