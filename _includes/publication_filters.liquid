@@ -1,0 +1,19 @@
+<form id="publication-filters" role="search" aria-label="Publications" hidden>
+  <div class="publication-controls">
+    <div>
+      <label for="publication-search">Search publications</label>
+      <input id="publication-search" type="search" placeholder="Search by title, author, or journal…" spellcheck="false">
+    </div>
+    <div>
+      <label for="publication-year">Filter by year</label>
+      <select id="publication-year">
+        <option value="">All years</option>
+      </select>
+    </div>
+  </div>
+  <div class="publication-status">
+    <span role="status" aria-atomic="true"></span>
+    <button type="button" hidden>Clear filters</button>
+  </div>
+</form>
+<script type="module" src="{{ '/assets/js/publications.js' | relative_url | bust_file_cache }}"></script>

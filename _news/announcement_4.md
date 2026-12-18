@@ -1,5 +1,6 @@
 ---
 layout: post
+meta_title: NVIDIA highlights UMass Boston as an early adopter of cuPyNumeric at SC24
 date: 2024-11-18 19:59:00-0400
 inline: true
 related_posts: false

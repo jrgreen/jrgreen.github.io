@@ -6,29 +6,9 @@ inline: false
 related_posts: false
 ---
 
-We currently have openings for Ph.D. students. Our group is located on the oceanfront campus of the University, Massachusetts, Boston, minutes from downtown.
+We currently have openings for Ph.D. students in Chemistry, Applied Physics, and Computational Sciences.
 
-### Graduate Student Openings
-
-<small>There are open positions for Ph.D. students in Chemistry, Physics, and Computational Science.
-Interested students are encouraged contact Professor Green by email to learn more about ongoing research in the group.
-To apply, please submit all graduate-program application materials through the appropriate departmental website.
-</small>
-
-<small>Possible topics:</small><br>
-
-- <small>Molecular neuromorphic devices for energy efficient computing</small><br>
-- <small>Data-driven learning of dynamics from microscopy</small><br>
-- <small>Transient growth of fluctuations in active materials</small><br>
-- <small>Nonequilibrium statistical mechanics of information processing</small><br>
-
----
-
-### Postdoctoral Researcher Openings
-
-<br>
-
-<small>If you are interested in a postdoctoral position in the group, please reach out to Professor Green directly.</small>
+Visit our [Join page](https://jasonrgreen.net/join/) for potential research projects, application instructions, and information about postdoctoral opportunities.
 
 <!--
 <small>Our group at the University of Massachusetts Boston has an opening for a highly-motivated and cross-disciplinary postdoctoral researcher interested in statistical mechanics and machine learning.</small>

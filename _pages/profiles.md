@@ -2,67 +2,63 @@
 layout: profiles
 permalink: /people/
 title: Team
-description:
+meta_description: Meet the researchers, students, and alumni of the Green Research Group at UMass Boston.
 nav: true
 nav_order: 5
 
-profiles:
-  # if you want to include more than one profile, just replicate the following block
-  # and create one content file for each profile inside _pages/
-  - align: left
-    image: jrg-circle.png
-    content: about_green.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3720</p>
-      #<p>100 Morrissey Boulevard</p>
-      #<p>Boston, MA 02125</p>
-  - align: left
-    image: shiqi-chen-circle.png
-    content: about_chen.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: swetamber-das-circle.png
-    content: about_das.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: aishani-ghosal-circle.png
-    content: about_ghosal.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: blank.png
-    content: about_aghion.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: walter-lai-circle.png
-    content: about_lai.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: blank.png
-    content: about_moghassemi.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: mohamed-sahbani-circle.png
-    content: about_sahbani.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
-  - align: left
-    image: blank.png
-    content: about_ueon.md
-    image_circular: false # crops the image to make it circular
-    more_info:
-      #<p>ISC 3610</p>
+groups:
+  - title: Current members
+    profiles:
+      - name: Jason R. Green
+        role: Professor of Chemistry and Physics, Principal Investigator
+        image: jrg-circle.png
+        content: about_green.md
+      - name: Shiqi Chen
+        role: Postdoctoral Research Associate
+        image: shiqi-chen-circle.png
+        content: about_chen.md
+      - name: Tae Hyun Ueon
+        role: Ph.D. Candidate, Chemistry
+        image: blank.png
+        content: about_ueon.md
+      - name: Sepideh Ein Moghassemi
+        role: Ph.D. Student, Chemistry
+        image: blank.png
+        content: about_moghassemi.md
+      - name: Rajasekar Ramachandran
+        role: Ph.D. Student, Physics
+      - name: Malachi Randolph-Benson
+        role: Undergraduate Researcher, Chemistry and Computer Science
+
+  - title: Alumni
+    profiles:
+      - name: Swetamber Das
+        role: Postdoctoral Researcher, 2020–2024
+        position: Assistant Professor
+        institution: SRM University–AP
+        url: https://www.srmap.edu.in/faculty/dr-swetamber-p-das/
+        image: swetamber-das-circle.png
+        content: about_das.md
+      - name: Aishani Ghosal
+        role: Postdoctoral Researcher, 2023–2024
+        position: Assistant Professor
+        institution: NISER Bhubaneswar
+        url: https://niser.ac.in/profile/aishanig
+        image: aishani-ghosal-circle.png
+        content: about_ghosal.md
+      - name: Erez Aghion
+        role: Postdoctoral Researcher, 2021–2023
+        position: Assistant Professor
+        institution: University of Louisiana at Lafayette
+        url: https://louisiana.edu/directory/people/erez-aghion
+        image: blank.png
+        content: about_aghion.md
+      - name: Walter Lai
+        role: Ph.D. Student, Computational Sciences, 2023–2026
+        image: walter-lai-circle.png
+        content: about_lai.md
+      - name: Mohamed Sahbani
+        role: Ph.D., Physics, 2025
+        image: mohamed-sahbani-circle.png
+        content: about_sahbani.md
 ---

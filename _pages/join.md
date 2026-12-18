@@ -2,27 +2,37 @@
 layout: page
 permalink: /join/
 title: Join
+meta_description: Explore doctoral and postdoctoral research opportunities in nonequilibrium statistical mechanics at UMass Boston.
 nav: true
 nav_order: 7
 ---
 
-### Graduate Research Openings
+<h2 class="h3" id="graduate-research-openings">Graduate research opportunities</h2>
 
-**We currently have openings for Ph.D. students.** Students may joint the group from the Chemistry, Physics, and Computational SCience Ph.D. programs. If you would like more information about the Department of Chemistry or Physics, please email either Professor Green directly.
+**We currently have openings for Ph.D. students.**
 
-<small>There are open positions for Ph.D. students in Chemistry, Physics, and Computational Science. Our research group is located on the oceanfront campus of the University, Massachusetts, Boston, minutes from downtown. To apply, please submit all graduate-program application materials through the appropriate departmental website. Interested students are also encouraged contact Professor Green by email to learn more about ongoing research in the group. Some possible topics include:</small><br>
+Students can join our group through three doctoral programs at UMass Boston.
 
-- <small>Molecular neuromorphic devices for energy efficient computing</small><br>
-- <small>Data-driven learning of dynamics from microscopy</small><br>
-- <small>Nonequilibrium statistical mechanics of information processing</small><br>
-- <small>Transient growth of fluctuations in active materials</small><br>
+- [Chemistry](https://www.umb.edu/academics/program-finder/chemistry-phd/)
+- [Applied Physics](https://www.umb.edu/academics/program-finder/applied-physics-phd/)
+- [Computational Sciences](https://www.umb.edu/academics/program-finder/computational-sciences-phd/)
 
----
+Potential research projects include
 
-### Postdoctoral Researcher Openings
+- Molecular neuromorphic devices for energy-efficient computing
+- Learning dynamical models from microscopy data
+- Nonequilibrium statistical mechanics of information processing
+- Transient growth of fluctuations in active materials
 
-<br>
-_Please reach out about postdoctoral researcher opportunities._
+**How to apply**
+
+Review the admission requirements for your chosen program and submit your materials through the [UMass Boston graduate application portal](https://go.umb.edu/portal/gr_app).
+
+Prospective students are encouraged to contact <a href="mailto:{{ site.email | encode_email }}">Professor Jason R. Green</a> to discuss research interests and potential projects.
+
+<h2 class="h3" id="postdoctoral-researcher-openings">Postdoctoral opportunities</h2>
+
+Please contact <a href="mailto:{{ site.email | encode_email }}">Professor Green</a> to inquire about postdoctoral research opportunities.
 
 <!--<small>As a part of NSF funded projects, our group at the University of Massachusetts Boston has an opening for a highly-motivated and cross-disciplinary postdoctoral researcher interested in statistical mechanics and machine learning.</small>
 
@@ -37,18 +47,19 @@ _Please reach out about postdoctoral researcher opportunities._
 <small>Candidates selected for further consideration will be asked to send letters of recommendation. Review of applications will begin immediately and continue until the positions are filled.</small>
 -->
 
-### Group highlights
+<h2 class="h3" id="group-highlights">Group highlights</h2>
 
-- Three undergraduates in the group have published papers with us and subsequently gone on to high-ranking graduate schools (Caltech, Northwestern, University of California Irvine) and industry.
+- Three undergraduate researchers have published papers with our group and subsequently pursued graduate studies at Caltech, Northwestern, and UC Irvine, or careers in industry.
+- Eight former group members have gone on to faculty positions at other institutions.
 
-- Four group members are now faculty members at other universities.
+<h2 class="h3" id="life-at-umass-boston">Life at UMass Boston</h2>
 
-- UMB is on the oceanfront campus, minutes from downtown Boston. Campus offers many nice views of downtown and the <a href="https://www.bostonharborislands.org/">harbor islands</a>.
+Our group is based in the Integrated Sciences Complex on Boston Harbor, minutes from downtown Boston.
 
-- The group is housed in the <a href="https://www.umb.edu/campus-planning/projects/integrated-sciences-complex/">Integrated Science Complex</a>, just off the <a href="https://www.umb.edu/campus-planning/projects/harborwalk/">Harborwalk</a>.
+[Campus location and directions](https://jasonrgreen.net/contact/) · [The College Tour](https://www.umb.edu/admissions/visit/the-college-tour/)
 
-- Take a virtual tour? UMB was featured in "[The College Tour](https://www.umb.edu/admissions/visit/the-college-tour/)":
 {% include video.liquid path="https://www.youtube.com/embed/V9jyuYvpPhE" title="UMass Boston - Full Episode | The College Tour" class="img-fluid rounded z-depth-1" %}
+
 <!--<div class="caption">
     UMB episode of <a href="https://www.thecollegetour.com/">The College Tour</a>.
 </div>-->

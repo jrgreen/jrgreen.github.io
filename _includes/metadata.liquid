@@ -20,26 +20,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<title>
-  {% if site.title == 'blank' %}
-    {% capture title %}{{ author_name }}{% endcapture %}
+{% comment %}Keep browser and sharing metadata separate from visible headings and subtitles.{% endcomment %}
+{% assign site_name = site.title %}
+{% if site_name == 'blank' %}
+  {% assign site_name = author_name %}
+{% endif %}
+{% assign meta_title = page.meta_title %}
+{% if meta_title == blank %}
+  {% if page.url == '/' or page.title == 'blank' %}
+    {% assign meta_title = site_name %}
   {% else %}
-    {% capture title %}{{ site.title }}{% endcapture %}
+    {% assign year = page.date | date: '%Y' %}
+    {% assign meta_title = page.title | default: year | append: ' | ' | append: site_name %}
   {% endif %}
-  {% if page.url == '/blog/index.html' %}
-    {{ page.title }} | {{ title }}
-  {% elsif page.title != 'blank' and page.url != '/' %}
-    {% if page.title == null or page.title == '' %}
-      {{ page.date | date: '%Y' }} | {{ title }}
-    {% else %}
-      {{ page.title }} | {{ title }}
-    {% endif %}
-  {% else %}
-    {{ title }}
-  {% endif %}
-</title>
+{% endif %}
+{% assign meta_description = page.meta_description | default: page.description %}
+{% if meta_description == blank and page.collection == 'news' %}
+  {% assign meta_description = page.excerpt | strip_html | normalize_whitespace %}
+{% endif %}
+{% assign meta_description = meta_description | default: site.description %}
+<title>{{ meta_title | escape_once }}</title>
 <meta name="author" content="{{ author_name }}">
-<meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+<meta name="description" content="{{ meta_description | escape_once }}">
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
@@ -53,11 +55,11 @@
 
 {% if site.serve_og_meta %}
   <!-- OpenGraph -->
-  <meta property="og:site_name" content="{{ title }}">
-  <meta property="og:type" content="{% if is_blog_post %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{% if page.title %}{{ title }} | {{ page.title }}{% else %}{{ title }}{% endif %}">
-  <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}">
-  <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta property="og:site_name" content="{{ site_name | escape_once }}">
+  <meta property="og:type" content="{% if is_blog_post or page.collection == 'news' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ meta_title | escape_once }}">
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <meta property="og:description" content="{{ meta_description | escape_once }}">
   {% if page.og_image or site.og_image %}
     <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
   {% endif %}
@@ -65,8 +67,8 @@
 
   <!-- Twitter card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ title }}{% endif %}">
-  <meta name="twitter:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <meta name="twitter:title" content="{{ meta_title | escape_once }}">
+  <meta name="twitter:description" content="{{ meta_description | escape_once }}">
   {% if page.og_image or site.og_image %}
     <meta name="twitter:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
   {% endif %}
