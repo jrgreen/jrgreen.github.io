@@ -2,6 +2,7 @@
 layout: distill
 permalink: /research/
 title: Research
+meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
 nav: true
 nav_order: 3
 date: 2024-10-20
@@ -13,11 +14,20 @@ authors:
       name: UMB
 
 toc:
-  - name: Controlling the dissipative dynamics of chemically-active materials
-  - name: Thermodynamic speed limits on the rates of dissipation
+  - name: Controlling the dynamics of chemically active materials
+  - name: Thermodynamic speed limits on dissipation
+
+_styles: |
+  /* Keep the contents links inside Distill's left column on smaller laptops. */
+  @media (min-width: 1025px) {
+    d-article d-contents {
+      max-width: 100%;
+      padding-inline: min(2em, 8%);
+    }
+  }
 ---
 
-## Controlling the dissipative dynamics of chemically-active materials
+## Controlling the dynamics of chemically active materials
 
 Several questions motivate our research: How do we design atom- and energy-efficient syntheses of dynamic forms of matter with tailored functionality?
 How do the remarkable properties of living matter emerge from complex correlations of the chemical constituents and their reactions?
@@ -25,7 +35,7 @@ Can we control energy and information on the nanoscale to create new materials w
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/wave-rectangle.png" title="example image" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/wave-rectangle.png" alt="Liquid-phase transmission electron micrograph showing a curved band of bright yellow and green regions against a dark purple background." class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -34,50 +44,86 @@ LPTEM image from Gibson et al.
 
 We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
 
-<div style="width: 100%; overflow: hidden;">
-     <div style="width: 600px; float: left;"> 
-<p class="" style="white-space:pre-wrap;"><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a><br>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson<br><em>ACS Nano</em> <strong>2024</strong> 18(18) p. 11898–11909
-</p>
-</div>
-<!--<div style="margin-left: 620px;"> 
-<img src="../assets/img/2024_ACSNano_Wyeth.jpeg" width="250">
-</div>-->
-</div>
+<div class="publication-group">
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a></h3>
+      <p>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
+      <p><em>ACS Nano</em> <strong>2024</strong> 18 (18) p. 11898–11909</p>
+    </header>
+  </article>
 
-<p><a href="https://doi.org/10.1039/D3SC05790A" target="_blank">CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel</a><br>
-Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson<br>
-<em>Chemical Science</em> <strong>2024</strong> 15(3), p. 1106-1116
-</p>
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1039/D3SC05790A" target="_blank">CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel</a></h3>
+      <p>Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
+      <p><em>Chemical Science</em> <strong>2024</strong> 15 (3), p. 1106-1116</p>
+    </header>
+  </article>
+</div>
 
 ---
 
-## Thermodynamic speed limits on the rates of dissipation
+## Thermodynamic speed limits on dissipation
 
 We are establishing a theory of thermodynamic speed limits, integrating this theory with machine learning, and beginning to guide material design with techniques that respect, and even leverage, this theory.
 
+We have shown that thermodynamic speed limits constrain the rates of energy and entropy exchange away from equilibrium.
+
+For example, let $$\dot{Q}$$ denote the rate of heat flow and $$\Delta\epsilon$$ the standard deviation of the system’s energy. The normalized heat flow rate satisfies
+
 <!-- prettier-ignore -->
-We have proven that the rates of energy and entropy exchange away from equilibrium are subject to a thermodynamic speed limit; there is an upper bound $$\tau^{-1}$$ on the rate at which heat can be dissipated and entropy can be produced.
-For example, a system that dissipates energy as heat with a rate $$\dot{Q}$$ and is subject to energy fluctuates with a standard deviation $$\Delta\epsilon$$ has the speed limit on the speed of heat flow,
+<div class="overflow-auto">
 \begin{equation}
 \tau_{Q}^{-1} := \frac{|\dot{Q}|}{\Delta\epsilon} \leq \sqrt{I_F} =: \tau^{-1}.
 \end{equation}
-This speed limit holds for heat, dissipated/chemical work and entropy depending on the experimental constraints on the system. In all of these inequalities, the timescale of transient dynamical fluctuations is bounded by the Fisher information.
-They apply to transient systems away from thermodynamic equilibrium, independent of the stochastic dynamics or their function.
+</div>
 
-<p>
-<em>Dissipation rates from experimental uncertainty</em><br>
-Aishani Ghosal, Jason R. Green<br>
-<a href="https://doi.org/10.48550/arXiv.2406.05333" target="_blank">arXiv</a>
-</p>
+Here, $$I_F$$ is the Fisher information with respect to time. Its square root sets the upper bound $$\tau^{-1}$$ on the normalized rate. Depending on the experimental constraints, related bounds apply to dissipated work, chemical work, and entropy production. These bounds hold during transients away from equilibrium, regardless of the system’s stochastic dynamics or function.
 
-<p><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.L052104">Maximum speed of dissipation</a><br>Swetamber Das, Jason R. Green<br><em>Phys. Rev. E (Letter)</em> <strong>2024</strong> 109(5) L052104<br><a href="https://arxiv.org/abs/2305.12047" target="_blank">arXiv</a></p>
+<div class="publication-group">
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevResearch.7.L012078">Dissipation rates from experimental uncertainty</a></h3>
+      <p>Aishani Ghosal, Jason R. Green</p>
+      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2025</strong> 7 (1) L012078</p>
+    </header>
+    <p><a href="https://doi.org/10.48550/arXiv.2406.05333" target="_blank">arXiv</a></p>
+  </article>
 
-<div style="width: 100%; overflow: hidden;">
-     <div style="width: 600px; float: left;"> 
-  <p class="" style="white-space:pre-wrap;"><a href="https://link.aps.org/doi/10.1103/PhysRevResearch.5.L012016" target="_blank">Speed limits on deterministic chaos and dissipation</a><br>Swetamber Das, Jason R. Green<br><em>Phys. Rev. Res. (Letter)</em> <strong>2023</strong> 5(1) p. L012016<strong><br></strong><a href="https://arxiv.org/abs/2110.06993" target="_blank">arXiv</a></p>
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.L052104">Maximum speed of dissipation</a></h3>
+      <p>Swetamber Das, Jason R. Green</p>
+      <p><em>Phys. Rev. E (Letter)</em> <strong>2024</strong> 109 (5) L052104</p>
+    </header>
+    <p><a href="https://arxiv.org/abs/2305.12047" target="_blank">arXiv</a></p>
+  </article>
 
-<p><a href="https://www.nature.com/articles/s41567-020-0981-y" target="_blank">Time-information uncertainty relations in thermodynamics</a><br>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green<br><em>Nat. Phys. </em><strong>2020 </strong>16(12) p. 1211-1215<strong><br></strong><a href="https://arxiv.org/abs/2001.05418" target="_blank">arXiv</a><br>
-</p>
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://link.aps.org/doi/10.1103/PhysRevResearch.5.L012016" target="_blank">Speed limits on deterministic chaos and dissipation</a></h3>
+      <p>Swetamber Das, Jason R. Green</p>
+      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2023</strong> 5 (1) L012016</p>
+    </header>
+    <p><a href="https://arxiv.org/abs/2110.06993" target="_blank">arXiv</a></p>
+  </article>
 
-<p><a href="https://doi.org/10.1103/PhysRevE.98.032106" target="_blank">Nonequilibrium uncertainty principle from information geometry</a><br>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green<br><em>Phys. Rev. E</em>&nbsp;<strong>2018</strong>&nbsp;98(3) 032106<br><a href="https://arxiv.org/abs/1801.02242" target="_blank">arXiv</a>
-</p>
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://www.nature.com/articles/s41567-020-0981-y" target="_blank">Time-information uncertainty relations in thermodynamics</a></h3>
+      <p>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green</p>
+      <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
+    </header>
+    <p><a href="https://arxiv.org/abs/2001.05418" target="_blank">arXiv</a></p>
+  </article>
+
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevE.98.032106" target="_blank">Nonequilibrium uncertainty principle from information geometry</a></h3>
+      <p>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green</p>
+      <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
+    </header>
+    <p><a href="https://arxiv.org/abs/1801.02242" target="_blank">arXiv</a></p>
+  </article>
+</div>

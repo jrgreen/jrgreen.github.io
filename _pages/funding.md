@@ -2,6 +2,7 @@
 layout: page
 permalink: /funding/
 title: Funding
+meta_description: Research funding and sponsorship supporting the Green Research Group at UMass Boston.
 nav: true
 nav_order: 4
 _styles: |

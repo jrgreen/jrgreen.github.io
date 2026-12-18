@@ -1,5 +1,6 @@
 ---
 layout: post
+meta_title: UMass Boston recognized as an R1 research institution
 date: 2025-02-13 12:59:00-0400
 inline: true
 related_posts: false

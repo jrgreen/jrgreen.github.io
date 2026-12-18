@@ -2,32 +2,38 @@
 layout: page
 permalink: /contact/
 title: Contact
+meta_description: Contact Professor Jason R. Green and find directions to the Integrated Sciences Complex at UMass Boston.
 nav: true
 nav_order: 6
+_styles: |
+  .post-header .post-description:empty { display: none; }
 ---
+
+**Professor Jason R. Green**\
+<a href="mailto:{{ site.email | encode_email }}">{{ site.email | html_encode_email }}</a>
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/umb-oceanfront.jpg" class="img-fluid z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/umb-oceanfront.jpg" class="img-fluid z-depth-1" alt="A waterfront walkway lined with flowers beside the Campus Center." %}
     </div>
 </div>
 <div class="caption">
-A view of the water from beside the Campus Center.
+The waterfront beside the Campus Center.
 </div>
 
-#### Location
+<h2 class="h4" id="location">Location</h2>
 
-We are located on the oceanfront campus of the University of Massachusetts Boston, minutes from downtown. Campus offers many nice views of downtown and the <a href="https://www.bostonharborislands.org/">harbor islands</a>.
+Our group is in the [Integrated Sciences Complex](https://www.umb.edu/campus-planning/projects/integrated-sciences-complex/), just off the [Harborwalk](https://www.umb.edu/campus-planning/projects/harborwalk/). The Department of Chemistry is on the third floor.
 
-The group is housed in the <a href="https://www.umb.edu/campus-planning/projects/integrated-sciences-complex/">Integrated Science Complex</a>, just off the <a href="https://www.umb.edu/campus-planning/projects/harborwalk/">Harborwalk</a>.
-
-> Integrated Science Complex\
-> University of Massachusetts, Boston\
+> Integrated Sciences Complex\
+> University of Massachusetts Boston\
 > 100 Morrissey Boulevard\
 > Boston, MA 02125
 
-#### Getting here
+<h2 class="h4" id="getting-here">Getting here</h2>
 
-A taxi or ride sharing service will drop you at the building. Alternatively, you can take the MBTA red line to the JFK/UMass stop. There are free shuttles from the stop that run regularly to campus. The Integrated Sciences Complex (ISC) is within easy walking distance from all of the campus shuttle stops.
+**Public transit** — Take the MBTA Red Line to JFK/UMass, then catch the [campus shuttle](https://www.umb.edu/transportation/shuttle-bus-information/) to the Campus Center.
 
-More information about getting to UMB can be found <a href="https://www.umb.edu/event-services/contact-us/getting-here/">here</a> and a campus map is linked <a href="https://www.umb.edu/map/">here</a>. The Department of Chemistry is on the third floor of the ISC (#5 on the map). A catwalk, shown above, connects the ISC to the Quinn Administration building.
+**By car** — The rideshare drop-off is in front of the Integrated Sciences Complex. If you’re driving, see [visitor parking and directions](https://www.umb.edu/transportation/visitor-resources/).
+
+[View the campus map (PDF)](https://www.umb.edu/media/umassboston/content-assets/documents/pdfs/UMassBoston-campusmap.pdf)
