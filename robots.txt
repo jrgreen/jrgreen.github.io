@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://jrgreen.github.io/sitemap.xml
+Sitemap: https://jasonrgreen.net/sitemap.xml
