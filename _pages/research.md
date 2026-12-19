@@ -44,6 +44,12 @@ LPTEM image from Gibson et al.
 
 We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
 
+### Recent research
+
+Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
+
+[Ueon, Patterson & Green, PNAS&nbsp;(2026)](https://doi.org/10.1073/pnas.2531136123)
+
 <div class="publication-group">
   <article>
     <header>
@@ -80,6 +86,12 @@ For example, let $$\dot{Q}$$ denote the rate of heat flow and $$\Delta\epsilon$$
 </div>
 
 Here, $$I_F$$ is the Fisher information with respect to time. Its square root sets the upper bound $$\tau^{-1}$$ on the normalized rate. Depending on the experimental constraints, related bounds apply to dissipated work, chemical work, and entropy production. These bounds hold during transients away from equilibrium, regardless of the system’s stochastic dynamics or function.
+
+### Recent research
+
+Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
+
+[Chen & Green, Machine Learning: Science and Technology&nbsp;(2026)](https://doi.org/10.1088/2632-2153/ae6eb8)
 
 <div class="publication-group">
   <article>
