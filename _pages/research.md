@@ -48,9 +48,15 @@ We have made several advances to develop the theory needed to design materials o
 
 Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
 
-[Ueon, Patterson & Green, PNAS&nbsp;(2026)](https://doi.org/10.1073/pnas.2531136123)
-
 <div class="publication-group">
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1073/pnas.2531136123">Transiently amplified fluctuations assemble dissipative materials</a></h3>
+      <p>Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green</p>
+      <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2026</strong> 123 (12) e2531136123</p>
+    </header>
+  </article>
+
   <article>
     <header>
       <h3 class="mt-0"><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a></h3>
@@ -91,9 +97,15 @@ Here, $$I_F$$ is the Fisher information with respect to time. Its square root se
 
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
 
-[Chen & Green, Machine Learning: Science and Technology&nbsp;(2026)](https://doi.org/10.1088/2632-2153/ae6eb8)
-
 <div class="publication-group">
+  <article>
+    <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1088/2632-2153/ae6eb8">Violation of thermodynamic speed limits as a criterion for physical model selection</a></h3>
+      <p>Shiqi Chen, Jason R. Green</p>
+      <p><em>Mach. Learn.: Sci. Technol.</em> <strong>2026</strong> 7 (3) 035035</p>
+    </header>
+  </article>
+
   <article>
     <header>
       <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevResearch.7.L012078">Dissipation rates from experimental uncertainty</a></h3>

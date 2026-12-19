@@ -41,6 +41,7 @@ function updateResults() {
   }
   status.textContent = count ? `${count} ${count === 1 ? "entry" : "entries"}` : "No matches. Try another search or year.";
   clear.hidden = !search.value && !year.value;
+  status.classList.toggle("sr-only", clear.hidden);
 }
 
 filters.addEventListener("submit", (event) => event.preventDefault());

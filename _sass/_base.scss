@@ -482,23 +482,17 @@ html:not([data-theme="dark"]) .umb-logo picture {
 
 // Footer
 footer.fixed-bottom {
-  background-color: var(--global-footer-bg-color);
+  background-color: var(--global-bg-color);
   font-size: 0.75rem;
 
   .container {
-    color: var(--global-footer-text-color);
     padding-top: 9px;
     padding-bottom: 8px;
     text-align: center;
   }
 
   a {
-    color: var(--global-footer-link-color);
-
-    &:hover {
-      color: var(--global-theme-color);
-      text-decoration: none;
-    }
+    color: var(--global-theme-color);
   }
 }
 
@@ -749,7 +743,6 @@ footer.sticky-bottom {
     flex-wrap: wrap;
     gap: 0.25rem 1rem;
     margin: 0.5rem 0;
-    min-height: 2rem;
     font-size: 0.95rem;
 
     button {
