@@ -6,6 +6,7 @@ on:
       - master
       - main
     paths:
+      - ".github/scripts/*link_report.py"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -24,6 +25,7 @@ on:
       - master
       - main
     paths:
+      - ".github/scripts/*link_report.py"
       - "assets/**"
       - "**.html"
       - "**.js"
@@ -44,8 +46,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Link Checker 🔗
+      - name: Test link classification
+        run: python3 .github/scripts/test_link_report.py
+
+      - name: Check links with retries
         uses: lycheeverse/lychee-action@v1.9.0
         with:
-          fail: true
+          # The next step checks both the JSON report and Lychee's exit code.
+          fail: false
+          lycheeVersion: "0.14.0"
+          format: json
+          output: ${{ runner.temp }}/links.json
           args: --user-agent 'curl/7.54' --exclude-path README.md --exclude-path _pages/404.md --exclude-path _posts/2018-12-22-distill.md --exclude-path _posts/2023-04-24-videos.md --verbose --no-progress './**/*.md' './**/*.html'
+
+      - name: Report outages and fail on broken links
+        run: python3 .github/scripts/link_report.py "$RUNNER_TEMP/links.json"
