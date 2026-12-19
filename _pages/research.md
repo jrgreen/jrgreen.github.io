@@ -59,6 +59,14 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
   <article>
     <header>
+      <h3 class="mt-0"><a href="https://doi.org/10.1021/jacs.6c00997">Nanoscale interfacial organization governs maturation and collapse in passive versus active condensates</a></h3>
+      <p>Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal S. Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
+      <p><em>J. Am. Chem. Soc.</em> <strong>2026</strong> 148 (17) p. 17967-17976</p>
+    </header>
+  </article>
+
+  <article>
+    <header>
       <h3 class="mt-0"><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a></h3>
       <p>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
       <p><em>ACS Nano</em> <strong>2024</strong> 18 (18) p. 11898–11909</p>
