@@ -100,18 +100,24 @@
         {%- if collection.label != 'posts' -%}
           {%- for item in collection.docs -%}
             {
-              {%- if item.inline -%}
-                {%- assign title = item.content | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
+              {%- if collection.label == 'news' -%}
+                id: "{{ item.url | slugify }}",
+                title: {{ item.meta_title | default: item.title | escape_once | jsonify }},
+                description: {{ item.content | markdownify | strip_html | normalize_whitespace | jsonify }},
               {%- else -%}
-                {%- assign title = item.title | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
+                {%- assign title = item.title -%}
+                {%- if item.inline -%}
+                  {%- assign title = item.content -%}
+                {%- endif -%}
+                {%- assign title = title | newline_to_br | replace: "<br />", " " | replace: "<br/>", " " | strip_html | strip_newlines | escape | strip -%}
+                id: "{{ collection.label }}-{{ title | slugify }}",
+                title: '{{ title | emojify | truncatewords: 13 }}',
+                description: "{{ item.description | strip_html | strip_newlines | escape | strip }}",
               {%- endif -%}
-              id: "{{ collection.label }}-{{ title | slugify }}",
-              title: '{{ title | emojify | truncatewords: 13 }}',
-              description: "{{ item.description | strip_html | strip_newlines | escape | strip }}",
               section: "{{ collection.label | capitalize }}",
-              {%- unless item.inline -%}
+              {%- unless item.inline and collection.label != 'news' -%}
                 handler: () => {
-                  window.location.href = "{{ item.url | relative_url }}";
+                  window.location.href = {{ item.url | relative_url | jsonify }};
                 },
               {%- endunless -%}
             },

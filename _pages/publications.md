@@ -83,14 +83,16 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
       <p>Shiqi Chen, Jason R. Green</p>
       <p><em>Mach. Learn.: Sci. Technol.</em> <strong>2026</strong> 7 (3) 035035</p>
     </header>
+    {% include publication_links.liquid key="chen2026violation" %}
   </article>
 
   <article>
     <header>
-      <h3><a href="https://doi.org/10.1021/jacs.6c00997">Interfacial organization governs maturation and collapse in passive and active condensates</a></h3>
-      <p>Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
+      <h3><a href="https://doi.org/10.1021/jacs.6c00997">Nanoscale interfacial organization governs maturation and collapse in passive versus active condensates</a></h3>
+      <p>Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal S. Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
       <p><em>J. Am. Chem. Soc.</em> <strong>2026</strong> 148 (17) p. 17967-17976</p>
     </header>
+    {% include publication_links.liquid key="zeinalvand2026nanoscale" %}
   </article>
 
   <article>
@@ -99,7 +101,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
       <p>Swetamber Das, Jason R. Green</p>
       <p><em>Chaos</em> <strong>2026</strong> 36 (4) 043120</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2511.04960" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2026volume" %}
   </article>
 
   <article>
@@ -108,6 +110,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
       <p>Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green</p>
       <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2026</strong> 123 (12) e2531136123</p>
     </header>
+    {% include publication_links.liquid key="ueon2026fluctuations" %}
 {% details Summary %}
 Materials that assemble through chemical reactions are often designed with the expectation that fluctuations and inhomogeneities will relax toward a steady state, reflecting the equilibrium intuition commonly associated with Le Chatelier's principle. Here, we show that dissipative chemical networks can instead transiently amplify small concentration fluctuations, spontaneously producing more assembled material than expected from steady-state behavior. This nonequilibrium phenomenon of transient growth lies outside the regime of formal equilibrium thermodynamics and is governed by a precise mathematical condition derived from the linearized dynamics. Our results provide a theoretical foundation for engineering responsive, energy-efficient, and selective soft materials, with implications for synthetic active matter, stimuli-responsive systems, and chemically driven networks that emulate biological adaptability.
 {% enddetails %}
@@ -123,7 +126,7 @@ Materials that assemble through chemical reactions are often designed with the e
       <p>Mohamed Sahbani, Swetamber Das, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2025</strong> 111 (5) 054130</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2502.09361" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="sahbani2025contraction" %}
   </article>
 
   <article>
@@ -132,6 +135,7 @@ Materials that assemble through chemical reactions are often designed with the e
       <p>Andrew Martin, Jason R. Green, Martin M. Thuo</p>
       <p><em>Angew. Chem. Int. Ed.</em> <strong>2025</strong> e202502197</p>
     </header>
+    {% include publication_links.liquid key="martin2025kauzmann" %}
     <p><a href="https://doi.org/10.1002/anie.202509577">Inside Front Cover</a></p>
 {% details Summary %}
 Complexity in surfaces due to compositional self-organization generates a thermodynamic stress tensor that stretches the phase landscape, realizing previously inaccessible relaxation pathways. This surface driven control over thermodynamic speed limit and momentum creates a potential resolution for the Kauzmann paradox through divergence in entropy. More information can be found in the Research article by Martin Thuo, Andrew Martin, and Jason R. Green (e202502197).
@@ -144,7 +148,7 @@ Complexity in surfaces due to compositional self-organization generates a thermo
       <p>Aishani Ghosal, Jason R. Green</p>
       <p><em>Phys. Rev. Res. (Letter)</em> <strong>2025</strong> 7 (1) L012078</p>
     </header>
-    <p><a href="https://doi.org/10.48550/arXiv.2406.05333" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="ghosal2025dissipation" %}
 {% details Summary %}
 Reparameterizing the speed limit set by the Fisher information, we show how to infer dissipation rates from directly observable quantities without an analytically solvable model or full time-dependent probability distribution.
 {% enddetails %}
@@ -156,7 +160,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Swetamber Das, Jason R. Green</p>
       <p><em>J. Phys. A: Math. Theor.</em> <strong>2025</strong> 58 (3) 035003</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2501.04485" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2025spectral" %}
   </article>
 </section>
 
@@ -169,7 +173,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Swetamber Das, Jason R. Green</p>
       <p><em>Phys. Rev. E (Letter)</em> <strong>2024</strong> 109 (5) L052104</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2305.12047" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2024maximum" %}
   </article>
 
   <article>
@@ -178,6 +182,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
       <p><em>ACS Nano</em> <strong>2024</strong> 18 (18) p. 11898–11909</p>
     </header>
+    {% include publication_links.liquid key="gibson2024observing" %}
   </article>
 
   <article>
@@ -186,6 +191,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
       <p><em>Chemical Science</em> <strong>2024</strong> 15 (3), p. 1106-1116</p>
     </header>
+    {% include publication_links.liquid key="hurst2024cryoem" %}
   </article>
 </section>
 
@@ -198,7 +204,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Mohamed Sahbani, Swetamber Das, Jason R. Green</p>
       <p><em>Chaos</em> <strong>2023</strong> 33 (10) 103139</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2307.00026" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="sahbani2023fisher" %}
   </article>
 
   <article>
@@ -207,6 +213,7 @@ Reparameterizing the speed limit set by the Fisher information, we show how to i
       <p>Zachary G. Nicolaou, Schuyler B. Nicholson, Adilson E. Motter, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2023</strong> 158 (22) 225101</p>
     </header>
+    {% include publication_links.liquid key="nicolaou2023multistability" %}
 {% details Summary %}
 Numerous biological and artificial processes exploit multistability and nonstationarity in networks of chemical reactions to achieve important functions. While thermodynamic driving and autocatalysis are known to give rise to such complex chemical behaviors in specific systems, it is unclear how general these mechanisms are in more generic chemical networks. Synthesizing knowledge from systems chemistry, network theory, and dynamical systems, we characterize general conditions leading to complexity in driven chemical networks. Our results will enable the design of synthetic chemical reactions and may provide insights into the origins of life.
 {% enddetails %}
@@ -218,6 +225,7 @@ Numerous biological and artificial processes exploit multistability and nonstati
       <p>Erez Aghion, Jason R. Green</p>
       <p><em>J. Non-Equilib. Thermodyn.</em> <strong>2023</strong> 48 (4) p. 417-432</p>
     </header>
+    {% include publication_links.liquid key="aghion2023timescales" %}
   </article>
 
   <article>
@@ -226,7 +234,7 @@ Numerous biological and artificial processes exploit multistability and nonstati
       <p>Erez Aghion, Jason R. Green</p>
       <p><em>J. Phys. A: Math. Theor.</em> <em>(Letter) </em><strong>2023</strong> 56 (5) 05LT01</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2204.10368" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="aghion2023mechanical" %}
   </article>
 
   <article>
@@ -235,7 +243,7 @@ Numerous biological and artificial processes exploit multistability and nonstati
       <p>Swetamber Das, Jason R. Green</p>
       <p><em>Phys. Rev. Res. (Letter)</em> <strong>2023</strong> 5 (1) L012016</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2110.06993" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2023chaos" %}
   </article>
 </section>
 
@@ -248,6 +256,7 @@ Numerous biological and artificial processes exploit multistability and nonstati
       <p>Rebecca A. Bone, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2022</strong> 157 (22) 224101</p>
     </header>
+    {% include publication_links.liquid key="bone2022optimizing" %}
     <p><a href="https://doi.org/10.5281/zenodo.6823319">Supporting code: <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823319.svg" alt="DOI 10.5281/zenodo.6823319"></a></p>
   </article>
 
@@ -257,7 +266,7 @@ Numerous biological and artificial processes exploit multistability and nonstati
       <p>Rebecca A. Bone, Daniel J. Sharpe, David J. Wales, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2022</strong> 106 (5) 054151</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2109.12202" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="bone2022paths" %}
     <p><a href="https://doi.org/10.5281/zenodo.6823402">Supporting code: <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823402.svg" alt="DOI 10.5281/zenodo.6823402"></a></p>
 {% details Summary %}
 Thermodynamic intuition suggests that fast, irreversible processes will dissipate more energy and entropy than slow, quasistatic processes connecting the same initial and final states. Here, we show that this intuition does not necessarily hold for stochastic processes when there are strong nonequilibrium currents.
@@ -270,7 +279,7 @@ Thermodynamic intuition suggests that fast, irreversible processes will dissipat
       <p>Shrabani Mondal, Jonah S. Greenberg, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2022</strong> 157 (19) 194105</p>
     </header>
-    <p><a href="http://arxiv.org/abs/2101.01613" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="mondal2022scaling" %}
   </article>
 
   <article>
@@ -279,7 +288,7 @@ Thermodynamic intuition suggests that fast, irreversible processes will dissipat
       <p>Swetamber Das, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2022</strong> 106 (5) 054135</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2106.05911" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2022density" %}
 {% details Summary %}
 We derive a theory for any classical dynamical system that is analogous to the density matrix formulation of quantum mechanics. Defining states in terms of a classical density matrix leads to generalizations of Liouville's theorem and Liouville's equation, establishing an alternative computationally-tractable foundation for nonequilibrium statistical mechanics.
 {% enddetails %}
@@ -291,7 +300,7 @@ We derive a theory for any classical dynamical system that is analogous to the d
       <p>Luis Pedro García-Pintos, Schuyler B. Nicholson, Jason R. Green, Adolfo del Campo, Alexey V. Gorshkov</p>
       <p><em>Phys. Rev. X</em> <strong>2022</strong> 12 (1) 011038</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2108.04261" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="garciapintos2022unifying" %}
 {% details Summary %}
 We derive a bound on the speed with which observables of open quantum systems evolve. It divides into Mandelstam and Tamm's original time-energy uncertainty relation and a time-information uncertainty relation recently derived for classical systems, generalizing both to open quantum systems.
 {% enddetails %}
@@ -307,7 +316,7 @@ We derive a bound on the speed with which observables of open quantum systems ev
       <p>Zachary G. Nicolaou, Takashi Nishikawa, Schuyler B. Nicholson, Jason R. Green, Adilson E. Motter</p>
       <p><em>Phys. Rev. Res.</em> <strong>2020</strong> 2 (4) 043059</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2008.09616">arXiv</a></p>
+    {% include publication_links.liquid key="nicolaou2020nonnormality" %}
   </article>
 
   <article>
@@ -316,7 +325,7 @@ We derive a bound on the speed with which observables of open quantum systems ev
       <p>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green</p>
       <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2001.05418" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="nicholson2020uncertainty" %}
 {% details Summary %}
 Editor summary: “A time–information uncertainty relation in thermodynamics has been derived, analogous to the time-energy uncertainty relation in quantum mechanics, imposing limits on the speed of energy and entropy exchange between a system and external reservoirs."
 {% enddetails %}
@@ -328,6 +337,7 @@ Editor summary: “A time–information uncertainty relation in thermodynamics h
       <p>Luke W. Bertels, Lucas B. Newcomb, Mohammad Alaghemandi, Jason R. Green, Martin Head-Gordon</p>
       <p><em>J. Phys. Chem. A</em> <strong>2020</strong> 124 (27) p.5631–5645</p>
     </header>
+    {% include publication_links.liquid key="bertels2020reaxff" %}
   </article>
 </section>
 
@@ -340,8 +350,7 @@ Editor summary: “A time–information uncertainty relation in thermodynamics h
       <p>Moupriya Das, Jason R. Green</p>
       <p><em>Nat. Commun.</em> <strong>2019</strong> 10 (1) 2155</p>
     </header>
-    <p><a href="https://rdcu.be/bBKdb" target="_blank">Full text</a></p>
-    <p><a href="https://arxiv.org/abs/1808.03255" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2019critical" %}
     <!-- It is well known that cooling a fluid to its liquid-vapor critical point will cause a striking transformation -- the fluid will suddenly appear cloudy. But, what happens to the degree of chaos in the molecular motion as the fluid approaches the critical point and begins to practice splitting into liquid and gas? -->
 {% details Editor Summary %}
 "It is well known that fluids become opaque at the liquid-vapor critical point, but a description of the underlying mechanical instability is still missing. Das and Green leverage nonlinear dynamics to quantify the role of chaos in the emergence of this critical phenomenon."
@@ -353,10 +362,11 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
 
   <article>
     <header>
-      <h3><a href="https://pubs.acs.org/doi/full/10.1021/acs.jpcb.9b02811" target="_blank">Typical stochastic paths in the dissipative assembly of fibrous materials</a></h3>
+      <h3><a href="https://doi.org/10.1021/acs.jpcb.9b02811" target="_blank">Typical stochastic paths in the transient assembly of fibrous materials</a></h3>
       <p>Schuyler B. Nicholson, Rebecca A. Bone, Jason R. Green</p>
       <p><em>J. Phys. Chem. B</em> <strong>2019</strong> 123 (22) p. 4792-4802</p>
     </header>
+    {% include publication_links.liquid key="nicholson2019transient" %}
     <p><strong><em>Invited submission to the "Deciphering Molecular Complexity in Dynamics and Kinetics - From the Single Molecule to the Single Cell Level" </em></strong><a href="https://pubs.acs.org/page/jpcbfk/vsi/molecular-complexity" target="_blank">issue</a></p>
   </article>
 </section>
@@ -370,7 +380,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
     </header>
-    <p><a href="https://arxiv.org/abs/1801.02242" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="nicholson2018geometry" %}
   </article>
 
   <article>
@@ -379,6 +389,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Lucas B. Newcomb, Michael E. Marucci, Jason R. Green</p>
       <p><em>Phys. Chem. Chem. Phys.</em> <strong>2018</strong> 20 (23) p. 15746-15752</p>
     </header>
+    {% include publication_links.liquid key="newcomb2018explosion" %}
     <p><strong><em>Selected as a 2018 PCCP HOT Article.</em></strong></p>
   </article>
 
@@ -388,6 +399,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Schuyler B. Nicholson, Jonah S. Greenberg, and Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2018</strong> 97 (1) 012146</p>
     </header>
+    {% include publication_links.liquid key="nicholson2018entrance" %}
   </article>
 
   <article>
@@ -396,6 +408,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Schuyler B. Nicholson, Mohammad Alaghemandi, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2018</strong> 148 (4) 044102</p>
     </header>
+    {% include publication_links.liquid key="nicholson2018sequences" %}
   </article>
 </section>
 
@@ -408,6 +421,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Mohammad Alaghemandi, Volkmar Koller, and Jason R. Green</p>
       <p><em>Phys. Chem. Chem. Phys.</em> <strong>2017</strong> 19 (38) p. 26396-26402</p>
     </header>
+    {% include publication_links.liquid key="alaghemandi2017nonexponential" %}
   </article>
 
   <article>
@@ -416,7 +430,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Moupriya Das, Jason R. Green</p>
       <p><em>Phys. Rev. Lett.</em> <strong>2017</strong> 119 (11), 115502</p>
     </header>
-    <p><a href="http://arxiv.org/abs/1705.10901" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="das2017averaging" %}
     <p><strong><em>Featured on </em></strong><a href="http://physicsbuzz.physicscentral.com/2017/10/quantifying-chaos-to-understand-liquids.html" target="_blank"><strong><em>Physics Buzz</em></strong></a></p>
   </article>
 
@@ -426,6 +440,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Lucas B. Newcomb, Mohammad Alaghemandi, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2017</strong> 147 (3), 034108</p>
     </header>
+    {% include publication_links.liquid key="newcomb2017coexistence" %}
   </article>
 
   <article>
@@ -434,6 +449,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Mohammad Alaghemandi, Lucas B. Newcomb, Jason R. Green</p>
       <p><em>J. Phys. Chem. A</em> <strong>2017</strong> 121 (8) p. 1686-1692</p>
     </header>
+    {% include publication_links.liquid key="alaghemandi2017ignition" %}
   </article>
 
   <article>
@@ -442,6 +458,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Moupriya Das, Anthony B. Costa, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2017</strong> 95 (2) 022102</p>
     </header>
+    {% include publication_links.liquid key="das2017extensivity" %}
   </article>
 </section>
 
@@ -454,6 +471,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Schuyler B. Nicholson, Mohammad Alaghemandi, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2016</strong> 145 (8) 084112</p>
     </header>
+    {% include publication_links.liquid key="nicholson2016mechanisms" %}
   </article>
 
   <article>
@@ -462,6 +480,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Mohammad Alaghemandi, Jason R. Green</p>
       <p><em>Phys. Chem. Chem. Phys.</em> <strong>2016</strong> 18 (4), p. 2810-2817</p>
     </header>
+    {% include publication_links.liquid key="alaghemandi2016reactive" %}
   </article>
 </section>
 
@@ -474,7 +493,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Jonathan W. Nichols, Shane W. Flynn, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2015</strong> 142 (6) 064113</p>
     </header>
-    <p><a href="http://arxiv.org/abs/1502.02697" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="nichols2015order" %}
   </article>
 </section>
 
@@ -487,7 +506,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Shane W. Flynn, Helen C. Zhao, Jason R. Green</p>
       <p><em>J. Chem. Phys.</em> <strong>2014</strong> 141 (10) 104107</p>
     </header>
-    <p><a href="http://arxiv.org/abs/1409.2566" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="flynn2014disorder" %}
   </article>
 </section>
 
@@ -496,10 +515,11 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
 
   <article>
     <header>
-      <h3><a href="http://www.pnas.org/content/110/41/16339.abstract" target="_blank">A relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium</a></h3>
+      <h3><a href="https://doi.org/10.1073/pnas.1312165110" target="_blank">Relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium</a></h3>
       <p>Jason R. Green, Anthony B. Costa, Bartosz A. Grzybowski, Igal Szleifer</p>
       <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2013</strong> 110 (41) p. 16339-16343</p>
     </header>
+    {% include publication_links.liquid key="green2013relationship" %}
   </article>
 
   <article>
@@ -508,6 +528,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Anthony B. Costa, Jason R. Green</p>
       <p><em>J. Comp. Phys.</em> <strong>2013</strong> 246 p. 113-122</p>
     </header>
+    {% include publication_links.liquid key="costa2013extending" %}
   </article>
 </section>
 
@@ -516,10 +537,11 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
 
   <article>
     <header>
-      <h3><a href="http://dx.doi.org/10.1080/00268976.2012.684894" target="_blank">Chaotic dynamics near steep transition states</a></h3>
+      <h3><a href="https://doi.org/10.1080/00268976.2012.684894" target="_blank">Chaotic dynamics near steep transition states</a></h3>
       <p>Jason R. Green, Thomas S. Hofer, David J. Wales, R. Stephen Berry</p>
-      <p><em>Mol. Phys.</em> <strong>2012</strong> 10(15-16) p. 1839-1848</p>
+      <p><em>Mol. Phys.</em> <strong>2012</strong> 110 (15–16) p. 1839–1848</p>
     </header>
+    {% include publication_links.liquid key="green2012chaotic" %}
   </article>
 </section>
 
@@ -532,6 +554,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Jason R. Green, Thomas S. Hofer, R. Stephen Berry, David J. Wales</p>
       <p><em>J. Chem. Phys.</em> <strong>2011</strong> 135 (18) 184307</p>
     </header>
+    {% include publication_links.liquid key="green2011motion" %}
   </article>
 
   <article>
@@ -540,6 +563,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Jason R. Green, Robert C. Dunbar</p>
       <p><em>J. Phys. Chem. A</em> <strong>2011</strong> 115 (19) p. 4968-4975</p>
     </header>
+    {% include publication_links.liquid key="green2011bowls" %}
   </article>
 </section>
 
@@ -552,6 +576,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Jason R. Green, Julius Jellinek, R. Stephen Berry</p>
       <p><em>Phys. Rev. E</em> <strong>2009</strong> 80 (6) 066205</p>
     </header>
+    {% include publication_links.liquid key="green2009vectors" %}
   </article>
 </section>
 
@@ -564,14 +589,16 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Bogdan Gologan, Jason R. Green, Jormarie Alvarez, Julia Laskin, R. Graham Cooks</p>
       <p><em>Phys. Chem. Chem. Phys.</em> <strong>2005</strong> 7 p. 1490-1500</p>
     </header>
+    {% include publication_links.liquid key="gologan2005ions" %}
   </article>
 
   <article>
     <header>
-      <h3><a href="http://pubs.acs.org/doi/abs/10.1021/jp058296o" target="_blank">References</a></h3>
+      <h3><a href="https://doi.org/10.1021/jp058296o" target="_blank">Correction to “Inverse heavy-atom kinetic isotope effects in chloroalkanes”</a></h3>
       <p>Jason R. Green, R. Graham Cooks</p>
       <p><em>J. Phys. Chem. A</em> <strong>2005</strong> 109 (49) p. 11338</p>
     </header>
+    {% include publication_links.liquid key="green2005correction" %}
   </article>
 </section>
 
@@ -584,6 +611,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>Jason R. Green, R. Graham Cooks</p>
       <p><em>J. Phys. Chem. A</em> <strong>2004</strong> 108 (46) p. 10039-10043</p>
     </header>
+    {% include publication_links.liquid key="green2004inverse" %}
   </article>
 
   <article>
@@ -592,5 +620,6 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
       <p>R. Graham Cooks, Sung-Chan Jo, Jason R. Green</p>
       <p><em>Appl. Surf. Sci.</em> <strong>2004</strong> 231-232 p. 13-21</p>
     </header>
+    {% include publication_links.liquid key="cooks2004collisions" %}
   </article>
 </section>

@@ -49,6 +49,32 @@ table.table a {
   }
 }
 
+.skip-link {
+  transition: none;
+
+  &:focus {
+    position: fixed;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1031;
+    padding: 0.5rem 0.75rem;
+    color: var(--global-text-color);
+    background-color: var(--global-bg-color);
+    outline: 2px solid currentColor;
+  }
+}
+
+#main-content {
+  scroll-margin-top: 66px;
+
+  p a {
+    border-bottom: 0;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+  }
+}
+
 .table-dark {
   background-color: transparent;
   &.table-bordered {

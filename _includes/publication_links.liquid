@@ -1,0 +1,15 @@
+{% assign paper = site.data.publication_citations[include.key] %}
+{% assign citation = '/assets/citations/' | append: include.key %}
+{% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
+<p class="publication-links">
+  {% if paper.full_text %}
+    <a href="{{ paper.full_text | escape }}">{{ paper.full_text_label | default: 'Open access' }}</a>&nbsp;·
+  {% endif %}
+  {% if paper.arxiv %}
+    <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv&nbsp;preprint</a>&nbsp;·
+  {% endif %}
+  <span class="text-nowrap">
+    <a href="{{ citation | append: '.bib' | relative_url }}" download aria-label="Download BibTeX for {{ label }}">BibTeX</a>&nbsp;·
+    <a href="{{ citation | append: '.ris' | relative_url }}" download aria-label="Download RIS for {{ label }}">RIS</a>
+  </span>
+</p>
