@@ -93,7 +93,7 @@ _styles: |
       <img src="../assets/img/zulip-icon-circle.svg" width="60" height="60" alt="Zulip homepage">
     </a>
     <div>
-      <h2>Team chat sponsor</h2>
+      <h2>Zulip</h2>
       <p><a href="https://zulip.com/">Zulip</a> is an organized team chat app designed for efficient communication.</p>
       <p>We thank Zulip for providing our group with free Cloud Standard hosting.</p>
     </div>
