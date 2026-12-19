@@ -1,0 +1,721 @@
+# Use the same key in the publication_links include and both citation downloads.
+# Keep volume, issue, pages and arXiv IDs as strings to preserve leading zeros.
+
+chen2026violation:
+  title: "Violation of thermodynamic speed limits as a criterion for physical model selection"
+  authors:
+    - "Chen, Shiqi"
+    - "Green, Jason R."
+  journal: "Machine Learning: Science and Technology"
+  year: 2026
+  volume: "7"
+  issue: "3"
+  pages: "035035"
+  doi: "10.1088/2632-2153/ae6eb8"
+  full_text: "https://iopscience.iop.org/article/10.1088/2632-2153/ae6eb8"
+
+zeinalvand2026nanoscale:
+  title: "Nanoscale Interfacial Organization Governs Maturation and Collapse in Passive versus Active Condensates"
+  authors:
+    - "Zeinalvand, Lilian"
+    - "Barpuzary, Dipankar"
+    - "Ueon, Tae Hyun"
+    - "Lai, Walter B."
+    - "Song, Yuanming"
+    - "Li, Zhaoxu"
+    - "Dhaoui, Rakia"
+    - "Idris, Nehal S."
+    - "Peddireddy, Karthik Reddy"
+    - "Robertson-Anderson, Rae M."
+    - "Tobias, Douglas J."
+    - "Guan, Zhibin"
+    - "Green, Jason R."
+    - "Patterson, Joseph P."
+  journal: "Journal of the American Chemical Society"
+  year: 2026
+  volume: "148"
+  issue: "17"
+  pages: "17967-17976"
+  doi: "10.1021/jacs.6c00997"
+
+das2026volume:
+  title: "Phase space volume preserving dynamics for deterministic dynamical systems"
+  authors:
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Chaos: An Interdisciplinary Journal of Nonlinear Science"
+  year: 2026
+  volume: "36"
+  issue: "4"
+  pages: "043120"
+  doi: "10.1063/5.0311056"
+  arxiv: "2511.04960"
+
+ueon2026fluctuations:
+  title: "Transiently amplified fluctuations assemble dissipative materials"
+  authors:
+    - "Ueon, Tae Hyun"
+    - "Patterson, Joseph P."
+    - "Green, Jason R."
+  journal: "Proceedings of the National Academy of Sciences"
+  year: 2026
+  volume: "123"
+  issue: "12"
+  pages: "e2531136123"
+  doi: "10.1073/pnas.2531136123"
+  full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/"
+
+sahbani2025contraction:
+  title: "Phase-space contraction rate for classical mixed states"
+  authors:
+    - "Sahbani, Mohamed"
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2025
+  volume: "111"
+  issue: "5"
+  pages: "054130"
+  doi: "10.1103/PhysRevE.111.054130"
+  full_text: "https://par.nsf.gov/servlets/purl/10595838"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2502.09361"
+
+martin2025kauzmann:
+  title: "Avoiding the Kauzmann Paradox via Interface-Driven Divergence in States"
+  authors:
+    - "Martin, Andrew"
+    - "Green, Jason R."
+    - "Thuo, Martin"
+  journal: "Angewandte Chemie International Edition"
+  year: 2025
+  volume: "64"
+  issue: "23"
+  pages: "e202502197"
+  doi: "10.1002/anie.202502197"
+  full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124449/"
+
+ghosal2025dissipation:
+  title: "Dissipation rates from experimental uncertainty"
+  authors:
+    - "Ghosal, Aishani"
+    - "Green, Jason R."
+  journal: "Physical Review Research"
+  year: 2025
+  volume: "7"
+  issue: "1"
+  pages: "L012078"
+  doi: "10.1103/PhysRevResearch.7.L012078"
+  full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.7.L012078/fulltext"
+  full_text_label: "Open access (PDF)"
+  arxiv: "2406.05333"
+
+das2025spectral:
+  title: "Spectral bounds on the entropy flow rate and Lyapunov exponents in differentiable dynamical systems"
+  authors:
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Journal of Physics A: Mathematical and Theoretical"
+  year: 2025
+  volume: "58"
+  issue: "3"
+  pages: "035003"
+  doi: "10.1088/1751-8121/ad8f06"
+  full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/ad8f06"
+  arxiv: "2501.04485"
+
+das2024maximum:
+  title: "Maximum speed of dissipation"
+  authors:
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2024
+  volume: "109"
+  issue: "5"
+  pages: "L052104"
+  doi: "10.1103/PhysRevE.109.L052104"
+  full_text: "https://par.nsf.gov/servlets/purl/10531432"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2305.12047"
+
+gibson2024observing:
+  title: "Observing the Dynamics of an Electrochemically Driven Active Material with Liquid Electron Microscopy"
+  authors:
+    - "Gibson, Wyeth"
+    - "Mulvey, Justin T."
+    - "Das, Swetamber"
+    - "Selmani, Serxho"
+    - "Merham, Jovany G."
+    - "Rakowski, Alexander M."
+    - "Schwartz, Eric"
+    - "Hochbaum, Allon I."
+    - "Guan, Zhibin"
+    - "Green, Jason R."
+    - "Patterson, Joseph P."
+  journal: "ACS Nano"
+  year: 2024
+  volume: "18"
+  issue: "18"
+  pages: "11898-11909"
+  doi: "10.1021/acsnano.4c01524"
+  full_text: "https://par.nsf.gov/servlets/purl/10507000"
+  full_text_label: "Full text (PDF)"
+
+hurst2024cryoem:
+  title: "CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel"
+  authors:
+    - "Hurst, Paul Joshua"
+    - "Mulvey, Justin T."
+    - "Bone, Rebecca A."
+    - "Selmani, Serxho"
+    - "Hudson, Redford F."
+    - "Guan, Zhibin"
+    - "Green, Jason R."
+    - "Patterson, Joseph P."
+  journal: "Chemical Science"
+  year: 2024
+  volume: "15"
+  issue: "3"
+  pages: "1106-1116"
+  doi: "10.1039/D3SC05790A"
+  full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10793653/"
+
+sahbani2023fisher:
+  title: "Classical Fisher information for differentiable dynamical systems"
+  authors:
+    - "Sahbani, Mohamed"
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Chaos: An Interdisciplinary Journal of Nonlinear Science"
+  year: 2023
+  volume: "33"
+  issue: "10"
+  pages: "103139"
+  doi: "10.1063/5.0165484"
+  full_text: "https://par.nsf.gov/servlets/purl/10531430"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2307.00026"
+
+nicolaou2023multistability:
+  title: "Prevalence of multistability and nonstationarity in driven chemical networks"
+  authors:
+    - "Nicolaou, Zachary G."
+    - "Nicholson, Schuyler B."
+    - "Motter, Adilson E."
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2023
+  volume: "158"
+  issue: "22"
+  pages: "225101"
+  doi: "10.1063/5.0142589"
+  full_text: "https://par.nsf.gov/servlets/purl/10440776"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2306.09408"
+
+aghion2023timescales:
+  title: "Relations between timescales of stochastic thermodynamic observables"
+  authors:
+    - "Aghion, Erez"
+    - "Green, Jason R."
+  journal: "Journal of Non-Equilibrium Thermodynamics"
+  year: 2023
+  volume: "48"
+  issue: "4"
+  pages: "417-432"
+  doi: "10.1515/jnet-2022-0104"
+
+aghion2023mechanical:
+  title: "Thermodynamic speed limits for mechanical work"
+  authors:
+    - "Aghion, Erez"
+    - "Green, Jason R."
+  journal: "Journal of Physics A: Mathematical and Theoretical"
+  year: 2023
+  volume: "56"
+  issue: "5"
+  pages: "05LT01"
+  doi: "10.1088/1751-8121/acb5d6"
+  full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/acb5d6"
+  arxiv: "2204.10368"
+
+das2023chaos:
+  title: "Speed limits on deterministic chaos and dissipation"
+  authors:
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Physical Review Research"
+  year: 2023
+  volume: "5"
+  issue: "1"
+  pages: "L012016"
+  doi: "10.1103/PhysRevResearch.5.L012016"
+  full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.5.L012016/fulltext"
+  full_text_label: "Open access (PDF)"
+  arxiv: "2110.06993"
+
+bone2022optimizing:
+  title: "Optimizing dynamical functions for speed with stochastic paths"
+  authors:
+    - "Bone, Rebecca A."
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2022
+  volume: "157"
+  issue: "22"
+  pages: "224101"
+  doi: "10.1063/5.0125479"
+  full_text: "https://par.nsf.gov/servlets/purl/10440779"
+  full_text_label: "Full text (PDF)"
+
+bone2022paths:
+  title: "Stochastic paths controlling speed and dissipation"
+  authors:
+    - "Bone, Rebecca A."
+    - "Sharpe, Daniel J."
+    - "Wales, David J."
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2022
+  volume: "106"
+  issue: "5"
+  pages: "054151"
+  doi: "10.1103/PhysRevE.106.054151"
+  full_text: "https://par.nsf.gov/servlets/purl/10440778"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2109.12202"
+
+mondal2022scaling:
+  title: "Dynamic scaling of stochastic thermodynamic observables for chemical reactions at and away from equilibrium"
+  authors:
+    - "Mondal, Shrabani"
+    - "Greenberg, Jonah S."
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2022
+  volume: "157"
+  issue: "19"
+  pages: "194105"
+  doi: "10.1063/5.0106714"
+  full_text: "https://par.nsf.gov/servlets/purl/10442629"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2101.01613"
+
+das2022density:
+  title: "Density matrix formulation of dynamical systems"
+  authors:
+    - "Das, Swetamber"
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2022
+  volume: "106"
+  issue: "5"
+  pages: "054135"
+  doi: "10.1103/PhysRevE.106.054135"
+  full_text: "https://par.nsf.gov/servlets/purl/10428017"
+  full_text_label: "Author manuscript (PDF)"
+  arxiv: "2106.05911"
+
+garciapintos2022unifying:
+  title: "Unifying Quantum and Classical Speed Limits on Observables"
+  authors:
+    - "García-Pintos, Luis Pedro"
+    - "Nicholson, Schuyler B."
+    - "Green, Jason R."
+    - "del Campo, Adolfo"
+    - "Gorshkov, Alexey V."
+  journal: "Physical Review X"
+  year: 2022
+  volume: "12"
+  issue: "1"
+  pages: "011038"
+  doi: "10.1103/PhysRevX.12.011038"
+  full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevX.12.011038/fulltext"
+  full_text_label: "Open access (PDF)"
+  arxiv: "2108.04261"
+
+nicolaou2020nonnormality:
+  title: "Non-normality and non-monotonic dynamics in complex reaction networks"
+  authors:
+    - "Nicolaou, Zachary G."
+    - "Nishikawa, Takashi"
+    - "Nicholson, Schuyler B."
+    - "Green, Jason R."
+    - "Motter, Adilson E."
+  journal: "Physical Review Research"
+  year: 2020
+  volume: "2"
+  issue: "4"
+  pages: "043059"
+  doi: "10.1103/PhysRevResearch.2.043059"
+  full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.2.043059/fulltext"
+  full_text_label: "Open access (PDF)"
+  arxiv: "2008.09616"
+
+nicholson2020uncertainty:
+  title: "Time–information uncertainty relations in thermodynamics"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "García-Pintos, Luis Pedro"
+    - "del Campo, Adolfo"
+    - "Green, Jason R."
+  journal: "Nature Physics"
+  year: 2020
+  volume: "16"
+  issue: "12"
+  pages: "1211-1215"
+  doi: "10.1038/s41567-020-0981-y"
+  full_text: "https://par.nsf.gov/servlets/purl/10228035"
+  full_text_label: "Full text (PDF)"
+  arxiv: "2001.05418"
+
+bertels2020reaxff:
+  title: "Benchmarking the Performance of the ReaxFF Reactive Force Field on Hydrogen Combustion Systems"
+  authors:
+    - "Bertels, Luke W."
+    - "Newcomb, Lucas B."
+    - "Alaghemandi, Mohammad"
+    - "Green, Jason R."
+    - "Head-Gordon, Martin"
+  journal: "The Journal of Physical Chemistry A"
+  year: 2020
+  volume: "124"
+  issue: "27"
+  pages: "5631-5645"
+  doi: "10.1021/acs.jpca.0c02734"
+  full_text: "https://www.osti.gov/biblio/1779248"
+  full_text_label: "Accepted manuscript"
+
+das2019critical:
+  title: "Critical fluctuations and slowing down of chaos"
+  authors:
+    - "Das, Moupriya"
+    - "Green, Jason R."
+  journal: "Nature Communications"
+  year: 2019
+  volume: "10"
+  issue: "1"
+  pages: "2155"
+  doi: "10.1038/s41467-019-10040-3"
+  full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517405/"
+  arxiv: "1808.03255"
+
+nicholson2019transient:
+  title: "Typical Stochastic Paths in the Transient Assembly of Fibrous Materials"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "Bone, Rebecca A."
+    - "Green, Jason R."
+  journal: "The Journal of Physical Chemistry B"
+  year: 2019
+  volume: "123"
+  issue: "22"
+  pages: "4792-4802"
+  doi: "10.1021/acs.jpcb.9b02811"
+
+nicholson2018geometry:
+  title: "Nonequilibrium uncertainty principle from information geometry"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "del Campo, Adolfo"
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2018
+  volume: "98"
+  issue: "3"
+  pages: "032106"
+  doi: "10.1103/PhysRevE.98.032106"
+  arxiv: "1801.02242"
+
+newcomb2018explosion:
+  title: "Explosion limits of hydrogen–oxygen mixtures from nonequilibrium critical points"
+  authors:
+    - "Newcomb, Lucas B."
+    - "Marucci, Michael E."
+    - "Green, Jason R."
+  journal: "Physical Chemistry Chemical Physics"
+  year: 2018
+  volume: "20"
+  issue: "23"
+  pages: "15746-15752"
+  doi: "10.1039/C8CP00905H"
+
+nicholson2018entrance:
+  title: "Entrance and escape dynamics for the typical set"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "Greenberg, Jonah S."
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2018
+  volume: "97"
+  issue: "1"
+  pages: "012146"
+  doi: "10.1103/PhysRevE.97.012146"
+
+nicholson2018sequences:
+  title: "Effects of temperature and mass conservation on the typical chemical sequences of hydrogen oxidation"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "Alaghemandi, Mohammad"
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2018
+  volume: "148"
+  issue: "4"
+  pages: "044102"
+  doi: "10.1063/1.5012760"
+
+alaghemandi2017nonexponential:
+  title: "Nonexponential kinetics of ion pair dissociation in electrofreezing water"
+  authors:
+    - "Alaghemandi, Mohammad"
+    - "Koller, Volkmar"
+    - "Green, Jason R."
+  journal: "Physical Chemistry Chemical Physics"
+  year: 2017
+  volume: "19"
+  issue: "38"
+  pages: "26396-26402"
+  doi: "10.1039/C7CP04572G"
+
+das2017averaging:
+  title: "Self-Averaging Fluctuations in the Chaoticity of Simple Fluids"
+  authors:
+    - "Das, Moupriya"
+    - "Green, Jason R."
+  journal: "Physical Review Letters"
+  year: 2017
+  volume: "119"
+  issue: "11"
+  pages: "115502"
+  doi: "10.1103/PhysRevLett.119.115502"
+  arxiv: "1705.10901"
+
+newcomb2017coexistence:
+  title: "Nonequilibrium phase coexistence and criticality near the second explosion limit of hydrogen combustion"
+  authors:
+    - "Newcomb, Lucas B."
+    - "Alaghemandi, Mohammad"
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2017
+  volume: "147"
+  issue: "3"
+  pages: "034108"
+  doi: "10.1063/1.4994265"
+
+alaghemandi2017ignition:
+  title: "Ignition in an Atomistic Model of Hydrogen Oxidation"
+  authors:
+    - "Alaghemandi, Mohammad"
+    - "Newcomb, Lucas B."
+    - "Green, Jason R."
+  journal: "The Journal of Physical Chemistry A"
+  year: 2017
+  volume: "121"
+  issue: "8"
+  pages: "1686-1692"
+  doi: "10.1021/acs.jpca.7b00249"
+
+das2017extensivity:
+  title: "Extensivity and additivity of the Kolmogorov-Sinai entropy for simple fluids"
+  authors:
+    - "Das, Moupriya"
+    - "Costa, Anthony B."
+    - "Green, Jason R."
+  journal: "Physical Review E"
+  year: 2017
+  volume: "95"
+  issue: "2"
+  pages: "022102"
+  doi: "10.1103/PhysRevE.95.022102"
+
+nicholson2016mechanisms:
+  title: "Learning the mechanisms of chemical disequilibria"
+  authors:
+    - "Nicholson, Schuyler B."
+    - "Alaghemandi, Mohammad"
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2016
+  volume: "145"
+  issue: "8"
+  pages: "084112"
+  doi: "10.1063/1.4961485"
+
+alaghemandi2016reactive:
+  title: "Reactive symbol sequences for a model of hydrogen combustion"
+  authors:
+    - "Alaghemandi, Mohammad"
+    - "Green, Jason R."
+  journal: "Physical Chemistry Chemical Physics"
+  year: 2016
+  volume: "18"
+  issue: "4"
+  pages: "2810-2817"
+  doi: "10.1039/C5CP05125H"
+
+nichols2015order:
+  title: "Order and disorder in irreversible decay processes"
+  authors:
+    - "Nichols, Jonathan W."
+    - "Flynn, Shane W."
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2015
+  volume: "142"
+  issue: "6"
+  pages: "064113"
+  doi: "10.1063/1.4907629"
+  arxiv: "1502.02697"
+
+flynn2014disorder:
+  title: "Measuring disorder in irreversible decay processes"
+  authors:
+    - "Flynn, Shane W."
+    - "Zhao, Helen C."
+    - "Green, Jason R."
+  journal: "The Journal of Chemical Physics"
+  year: 2014
+  volume: "141"
+  issue: "10"
+  pages: "104107"
+  doi: "10.1063/1.4895514"
+  full_text: "https://www.osti.gov/biblio/1387772"
+  full_text_label: "Accepted manuscript"
+  arxiv: "1409.2566"
+
+green2013relationship:
+  title: "Relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium"
+  authors:
+    - "Green, Jason R."
+    - "Costa, Anthony B."
+    - "Grzybowski, Bartosz A."
+    - "Szleifer, Igal"
+  journal: "Proceedings of the National Academy of Sciences"
+  year: 2013
+  volume: "110"
+  issue: "41"
+  pages: "16339-16343"
+  doi: "10.1073/pnas.1312165110"
+  full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3799336/"
+
+costa2013extending:
+  title: "Extending the length and time scales of Gram–Schmidt Lyapunov vector computations"
+  authors:
+    - "Costa, Anthony B."
+    - "Green, Jason R."
+  journal: "Journal of Computational Physics"
+  year: 2013
+  volume: "246"
+  pages: "113-122"
+  doi: "10.1016/j.jcp.2013.03.051"
+
+green2012chaotic:
+  title: "Chaotic dynamics near steep transition states"
+  authors:
+    - "Green, Jason R."
+    - "Hofer, Thomas S."
+    - "Wales, David J."
+    - "Berry, R. Stephen"
+  journal: "Molecular Physics"
+  year: 2012
+  volume: "110"
+  issue: "15-16"
+  pages: "1839-1848"
+  doi: "10.1080/00268976.2012.684894"
+
+green2011motion:
+  title: "Characterizing molecular motion in H2O and H3O+ with dynamical instability statistics"
+  authors:
+    - "Green, Jason R."
+    - "Hofer, Thomas S."
+    - "Berry, R. Stephen"
+    - "Wales, David J."
+  journal: "The Journal of Chemical Physics"
+  year: 2011
+  volume: "135"
+  issue: "18"
+  pages: "184307"
+  doi: "10.1063/1.3658642"
+
+green2011bowls:
+  title: "When Do Molecular Bowls Encapsulate Metal Cations?"
+  authors:
+    - "Green, Jason R."
+    - "Dunbar, Robert C."
+  journal: "The Journal of Physical Chemistry A"
+  year: 2011
+  volume: "115"
+  issue: "19"
+  pages: "4968-4975"
+  doi: "10.1021/jp111843r"
+
+green2009vectors:
+  title: "Space-time properties of Gram-Schmidt vectors in classical Hamiltonian evolution"
+  authors:
+    - "Green, Jason R."
+    - "Jellinek, Julius"
+    - "Berry, R. Stephen"
+  journal: "Physical Review E"
+  year: 2009
+  volume: "80"
+  issue: "6"
+  pages: "066205"
+  doi: "10.1103/PhysRevE.80.066205"
+  full_text: "https://www-wales.ch.cam.ac.uk/Telluride.papers/526.%20Green%2CJJ%20PRE%2710%20copy.pdf"
+  full_text_label: "Full text (PDF)"
+
+gologan2005ions:
+  title: "Ion/surface reactions and ion soft-landing"
+  authors:
+    - "Gologan, Bogdan"
+    - "Green, Jason R."
+    - "Alvarez, Jormarie"
+    - "Laskin, Julia"
+    - "Cooks, R. Graham"
+  journal: "Physical Chemistry Chemical Physics"
+  year: 2005
+  volume: "7"
+  issue: "7"
+  pages: "1490-1500"
+  doi: "10.1039/B418056A"
+
+green2005correction:
+  title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
+  authors:
+    - "Green, Jason R."
+    - "Cooks, R. Graham"
+  journal: "The Journal of Physical Chemistry A"
+  year: 2005
+  volume: "109"
+  issue: "49"
+  pages: "11338"
+  doi: "10.1021/jp058296o"
+  note: "Correction to the 2004 article (DOI 10.1021/jp046228g)"
+
+green2004inverse:
+  title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
+  authors:
+    - "Green, Jason R."
+    - "Cooks, R. Graham"
+  journal: "The Journal of Physical Chemistry A"
+  year: 2004
+  volume: "108"
+  issue: "46"
+  pages: "10039-10043"
+  doi: "10.1021/jp046228g"
+
+cooks2004collisions:
+  title: "Collisions of organic ions at surfaces"
+  authors:
+    - "Cooks, R. Graham"
+    - "Jo, Sung-Chan"
+    - "Green, Jason"
+  journal: "Applied Surface Science"
+  year: 2004
+  volume: "231-232"
+  pages: "13-21"
+  doi: "10.1016/j.apsusc.2004.03.017"
