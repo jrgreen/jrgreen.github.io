@@ -248,7 +248,9 @@ ul.task-list input[type="checkbox"] {
       display: block;
       position: fixed;
       left: 0;
-      top: calc(50% + 10px);
+      // The production minifier strips the spaces required around + in calc().
+      top: 50%;
+      margin-top: 10px;
       transform: translateY(-50%);
       width: min(50% - $max-content-width * 0.5, 410px);
       height: min(100vh - 100px, 980px);
