@@ -32,22 +32,21 @@ layout: default
   {% endunless %}
 
   <article>
+    <div class="clearfix">{{ content }}</div>
+
     {% if page.profile %}
-      <div class="profile {{ page.profile.class }} float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+      <div class="profile {{ page.profile.class }}">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% assign profile_image_alt = page.profile.alt | default: page.profile.image %}
           {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
+            {% assign profile_image_class = 'img-fluid rounded-circle' %}
           {% else %}
-            {% assign profile_image_class = 'img-fluid z-depth-1
-      rounded' %}
+            {% assign profile_image_class = 'img-fluid rounded' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw{% endcapture %}
           {% capture profile_figure %}
             {%
-              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_image_alt
+              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes="120px" alt=profile_image_alt
               cache_bust=true
             %}
           {% endcapture %}
@@ -63,11 +62,9 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
-
     <!-- News -->
     {% if page.news and site.announcements.enabled %}
-      <h2>
+      <h2 class="home-news-title">
         <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       {% include news.liquid limit=true %}

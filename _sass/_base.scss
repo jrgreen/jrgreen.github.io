@@ -4,6 +4,19 @@
 
 // Typography
 
+@font-face {
+  font-family: "Cochineal";
+  src: url("../fonts/cochineal/Cochineal-Roman.otf") format("opentype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cochineal";
+  src: url("../fonts/cochineal/Cochineal-Italic.otf") format("opentype");
+  font-style: italic;
+  font-display: swap;
+}
+
 p,
 h1,
 h2,
@@ -67,7 +80,22 @@ table.table a {
 #main-content {
   scroll-margin-top: 66px;
 
-  p a {
+  // Keep navigation, including the Research contents list, in the body typeface.
+  h1,
+  h2,
+  h3:not(d-contents *) {
+    font-family: "Cochineal", Georgia, serif;
+    font-weight: 400;
+    letter-spacing: normal;
+  }
+
+  d-article > h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.14;
+  }
+
+  p a,
+  html:not([data-theme="dark"]) & .news td a {
     border-bottom: 0;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -216,6 +244,13 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
+$home-column-width: 800px;
+
+// Include the container's two 15px gutters.
+.home-navigation + main.container {
+  max-width: $home-column-width + 30px;
+}
+
 // Homepage heading
 .home-title {
   padding-top: 1.25rem;
@@ -224,13 +259,36 @@ ul.task-list input[type="checkbox"] {
 
 .group-wordmark {
   display: block;
-  width: 100%;
   max-width: 35rem;
-  height: auto;
   margin: 0 auto;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.home-news-title {
+  margin-top: 1rem;
+
+  @media (min-width: 576px) {
+    margin-top: 1.5rem;
+  }
 }
 
 @media screen {
+  @supports (mask-image: url("")) {
+    html:not([data-theme="dark"]) .group-wordmark {
+      background-color: $umb-blue;
+      mask: var(--wordmark-image) center / contain no-repeat;
+
+      img {
+        opacity: 0;
+      }
+    }
+  }
+
   html[data-theme="dark"] .group-wordmark,
   html[data-theme="dark"] .navbar-wordmark {
     filter: invert(1);
@@ -310,9 +368,14 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
-// Keep the university logo beside the introduction, including on narrow phones.
+// Center the university logo between the introduction and News.
 .profile.umb-logo {
-  width: max(20%, 5.5rem);
+  width: clamp(6.25rem, 15%, 7.5rem);
+  margin: 0.5rem auto 0;
+
+  figure {
+    margin: 0;
+  }
 }
 
 .umb-logo a:focus-visible {
@@ -324,13 +387,12 @@ ul.task-list input[type="checkbox"] {
 html:not([data-theme="dark"]) .umb-logo picture {
   img {
     filter: brightness(0);
-    box-shadow: none !important;
   }
 
   @media screen {
     @supports (mask-image: url("")) {
       display: block;
-      background-color: #005a8b;
+      background-color: $umb-blue;
       mask: url("../img/White-UMB-logo-lockup.png") center / contain no-repeat;
 
       img {
@@ -379,6 +441,27 @@ html:not([data-theme="dark"]) .umb-logo picture {
     margin-right: auto;
   }
 
+  // Balance the space on either side of the page names, with controls on the right.
+  @media (min-width: 992px) {
+    .navbar-collapse {
+      max-width: $home-column-width;
+      margin-inline: auto;
+    }
+
+    .navbar-collapse::before,
+    .nav-tools {
+      flex: 1 1 0;
+    }
+
+    .navbar-collapse::before {
+      content: "";
+    }
+
+    .nav-tools {
+      justify-content: flex-end;
+    }
+  }
+
   progress {
     position: absolute;
     top: 100%;
@@ -389,6 +472,9 @@ html:not([data-theme="dark"]) .umb-logo picture {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
+}
+
+html[data-theme="dark"] .navbar {
   opacity: 0.95;
 }
 
@@ -880,9 +966,8 @@ footer.sticky-bottom {
 
   h3 {
     margin-bottom: 0.25rem;
-    font-size: 1.1rem;
-    font-weight: 500;
-    line-height: 1.4;
+    font-size: 1.25rem;
+    line-height: 1.3;
   }
 
   p {
