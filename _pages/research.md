@@ -5,7 +5,7 @@ title: Research
 meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
 nav: true
 nav_order: 3
-date: 2024-10-20
+date: 2026-12-20
 
 authors:
   - name: Jason R. Green
@@ -23,6 +23,39 @@ _styles: |
     d-article d-contents {
       max-width: 100%;
       padding-inline: min(2em, 8%);
+    }
+  }
+
+  /* Keep the droplet simulation in the empty margin opposite the contents. */
+  @media screen and (min-width: 1200px) and (min-height: 560px) {
+    @supports (mask-composite: intersect) {
+      main.distill::before {
+        content: "";
+        position: fixed;
+        top: 58px;
+        right: 0;
+        bottom: 36px;
+        width: min(50% - 405px, 440px);
+        max-height: 1080px;
+        margin-block: auto;
+        pointer-events: none;
+        background: url("../assets/img/droplet-gradient.webp") center / cover no-repeat;
+        mask-image: linear-gradient(to right, transparent, black 48%), linear-gradient(transparent, black 16% 81%, transparent);
+        mask-composite: intersect;
+        mix-blend-mode: multiply;
+        filter: contrast(2.65) invert(1) blur(0.5px);
+        opacity: 0.18;
+      }
+
+      html[data-theme="dark"] main.distill::before {
+        mix-blend-mode: screen;
+        filter: contrast(2.65) blur(0.5px);
+        opacity: 0.225;
+      }
+
+      d-byline, d-article {
+        border-image: linear-gradient(to left, transparent calc(50% - 455px), var(--global-divider-color) calc(50% - 335px)) 1;
+      }
     }
   }
 ---
