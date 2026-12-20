@@ -3,13 +3,16 @@ layout: about
 title: About
 meta_title: Green Research Group | UMass Boston
 permalink: /
-subtitle: at the <a href='https://www.umb.edu/'>University of Massachusetts Boston</a>
+heading_logo:
+  image: green-horizontal.svg
+  alt: Green Research Group at UMass Boston
 
 profile:
   align: right
   class: umb-logo
   image: White-UMB-logo-lockup.png
   alt: University of Massachusetts Boston
+  link: https://www.umb.edu/
   #  image_circular: false # crops the image to make it circular
   more_info: >
     <p>  </p>

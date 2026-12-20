@@ -4,14 +4,24 @@ layout: default
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
-      {% if site.title == 'blank' %}
+      {% if page.heading_logo %}
+        <img
+          class="group-wordmark"
+          src="{{ page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+          width="1200"
+          height="280"
+          alt="{{ page.heading_logo.alt | escape }}"
+        >
+      {% elsif site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
       {% else %}
         {{ site.title }}
       {% endif %}
     </h1>
-    <p class="desc">{{ page.subtitle }}</p>
+    {% if page.subtitle %}
+      <p class="desc">{{ page.subtitle }}</p>
+    {% endif %}
   </header>
 
   <article>
@@ -27,11 +37,18 @@ layout: default
       rounded' %}
           {% endif %}
           {% capture sizes %}(min-width: {{site.max_width}}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px)
-      30vw, 95vw"{% endcapture %}
-          {%
-            include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_image_alt
-            cache_bust=true
-          %}
+      30vw, 95vw{% endcapture %}
+          {% capture profile_figure %}
+            {%
+              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile_image_alt
+              cache_bust=true
+            %}
+          {% endcapture %}
+          {% if page.profile.link %}
+            <a class="d-block" href="{{ page.profile.link | escape }}" aria-label="{{ profile_image_alt | escape }}">{{ profile_figure }}</a>
+          {% else %}
+            {{ profile_figure }}
+          {% endif %}
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>

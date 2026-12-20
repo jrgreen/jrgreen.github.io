@@ -216,6 +216,22 @@ ul.task-list input[type="checkbox"] {
   color: var(--global-theme-color);
 }
 
+// Homepage heading
+.group-wordmark {
+  display: block;
+  width: 100%;
+  max-width: 35rem;
+  height: auto;
+  // Account for the transparent padding inside the SVG above the lettering.
+  margin: -1.5rem auto 1rem;
+}
+
+@media screen {
+  html[data-theme="dark"] .group-wordmark {
+    filter: invert(1);
+  }
+}
+
 // Profile
 
 .profile {
@@ -239,6 +255,16 @@ ul.task-list input[type="checkbox"] {
 
 .profile.float-left {
   margin-right: 1rem;
+}
+
+// Keep the university logo beside the introduction, including on narrow phones.
+.profile.umb-logo {
+  width: max(20%, 5.5rem);
+}
+
+.umb-logo a:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 4px;
 }
 
 // Keep the original white logo in dark mode. Use black if masks are unavailable.
