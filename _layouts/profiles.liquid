@@ -15,10 +15,10 @@ layout: page
           {% endunless %}
           {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.2 }}px, (min-width: 376px) 20vw, 95vw{% endcapture %}
           <div class="profile float-left">
-            {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid z-depth-1 rounded" sizes=sizes alt=profile_alt %}
+            {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid" sizes=sizes alt=profile_alt %}
           </div>
         {% endif %}
-        <h3 class="h5 mb-1">{{ profile.name }}</h3>
+        <h3 class="team-member-name h5 mb-1">{{ profile.name }}</h3>
         <p class="mb-2">
           {{ profile.role }}
           {% if profile.position %}
