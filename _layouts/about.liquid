@@ -1,28 +1,35 @@
 ---
 layout: default
 ---
+{% comment %}Decorative detail from the Gibson et al. micrograph credited on the Research page.{% endcomment %}
+<div class="home-micrograph" aria-hidden="true">
+  <img
+    src="{{ '/assets/img/wave-rectangle.png' | relative_url }}"
+    width="977"
+    height="590"
+    alt=""
+    loading="lazy"
+    decoding="async"
+    fetchpriority="low"
+  >
+</div>
+
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
-      {% if page.heading_logo %}
-        <img
-          class="group-wordmark"
-          src="{{ page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
-          width="1200"
-          height="280"
-          alt="{{ page.heading_logo.alt | escape }}"
-        >
-      {% elsif site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
+  {% unless page.heading_logo %}
+    <header class="post-header">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      {% if page.subtitle %}
+        <p class="desc">{{ page.subtitle }}</p>
       {% endif %}
-    </h1>
-    {% if page.subtitle %}
-      <p class="desc">{{ page.subtitle }}</p>
-    {% endif %}
-  </header>
+    </header>
+  {% endunless %}
 
   <article>
     {% if page.profile %}

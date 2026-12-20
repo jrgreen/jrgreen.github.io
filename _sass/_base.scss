@@ -217,18 +217,69 @@ ul.task-list input[type="checkbox"] {
 }
 
 // Homepage heading
+.home-title {
+  padding-top: 1.25rem;
+  margin-bottom: 0;
+}
+
 .group-wordmark {
   display: block;
   width: 100%;
   max-width: 35rem;
   height: auto;
-  // Account for the transparent padding inside the SVG above the lettering.
-  margin: -1.5rem auto 1rem;
+  margin: 0 auto;
 }
 
 @media screen {
-  html[data-theme="dark"] .group-wordmark {
+  html[data-theme="dark"] .group-wordmark,
+  html[data-theme="dark"] .navbar-wordmark {
     filter: invert(1);
+  }
+}
+
+// Keep the micrograph in the left margin, clear of the menu and the text.
+.home-micrograph {
+  display: none;
+}
+
+@media screen and (min-width: 1200px) and (min-height: 500px) {
+  @supports (width: 1cqw) and (mask-composite: intersect) {
+    .home-micrograph {
+      display: block;
+      position: fixed;
+      left: 0;
+      top: calc(50% + 10px);
+      transform: translateY(-50%);
+      width: min(50% - $max-content-width * 0.5, 410px);
+      height: min(100vh - 100px, 980px);
+      overflow: hidden;
+      pointer-events: none;
+      container-type: size;
+      mix-blend-mode: multiply;
+      mask-image: linear-gradient(90deg, black 50%, rgba(0, 0, 0, 0.8) 73%, transparent 99%), linear-gradient(transparent, black 14% 80%, transparent);
+      mask-composite: intersect;
+
+      // Keep the curved band in view as the margin changes shape.
+      img {
+        position: absolute;
+        top: 50%;
+        left: calc(77% - max(17cqh, 28cqw));
+        width: max(105cqh, 173cqw);
+        height: auto;
+        transform: translate(-50%, -50%) rotate(-90deg);
+        filter: grayscale(1) contrast(1.45) invert(1);
+        opacity: 0.21;
+      }
+    }
+
+    html[data-theme="dark"] .home-micrograph {
+      mix-blend-mode: screen;
+
+      img {
+        filter: grayscale(1) contrast(1.45);
+        opacity: 0.26;
+      }
+    }
   }
 }
 
@@ -315,6 +366,23 @@ html:not([data-theme="dark"]) .umb-logo picture {
 
 // Navbar customization
 
+.home-navigation {
+  // Keep the menu, divider and scroll indicator within the content column.
+  max-width: $max-content-width;
+  margin: 0 auto 1.5rem;
+  text-align: center;
+
+  .navbar-nav,
+  .navbar-toggler {
+    margin-right: auto;
+  }
+
+  progress {
+    position: absolute;
+    top: 100%;
+  }
+}
+
 .navbar {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
@@ -357,6 +425,17 @@ html:not([data-theme="dark"]) .umb-logo picture {
 
   .navbar-brand {
     color: var(--global-text-color);
+  }
+
+  .navbar-wordmark {
+    display: block;
+    width: min(13.875rem, 100vw - 6.5rem);
+    height: auto;
+  }
+
+  .navbar-brand:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 3px;
   }
 
   .navbar-nav .nav-item .nav-link {
