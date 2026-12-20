@@ -23,7 +23,7 @@ groups:
         content: about_ueon.md
       - name: Sepideh Ein Moghassemi
         role: Ph.D. Student, Chemistry
-        image: blank.png
+        image: sepideh-ein-moghassemi-circle.png
         content: about_moghassemi.md
       - name: Rajasekar Ramachandran
         role: Ph.D. Student, Physics
