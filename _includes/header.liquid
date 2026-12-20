@@ -1,7 +1,26 @@
 <a class="skip-link sr-only sr-only-focusable" href="#main-content">Skip to content</a>
-<header>
+{% if page.heading_logo %}
+  <h1 class="container home-title">
+    <img
+      class="group-wordmark"
+      src="{{ page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+      width="1200"
+      height="280"
+      alt="{{ page.heading_logo.alt | escape }}"
+    >
+  </h1>
+{% elsif site.navbar_fixed %}
+  {% assign nav_position = 'fixed-top' %}
+{% else %}
+  {% assign nav_position = 'sticky-top' %}
+{% endif %}
+<header
+  {% if page.heading_logo %}
+    class="home-navigation sticky-top"
+  {% endif %}
+>
   <!-- Nav Bar -->
-  <nav id="navbar" class="navbar navbar-light navbar-expand-lg {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+  <nav id="navbar" class="navbar navbar-light navbar-expand-lg {{ nav_position }}" role="navigation">
     <div class="container">
       {% if page.permalink != '/' %}
         <a class="navbar-brand title font-weight-lighter" href="{{ site.baseurl }}/">
@@ -17,6 +36,14 @@
             {% if site.last_name %}
               {{- site.last_name -}}
             {% endif %}
+          {% elsif site.title == 'Green Research Group' %}
+            {% assign wordmark = '/assets/img/green-horizontal.svg' | relative_url | bust_file_cache %}
+            <span class="sr-only">{{ site.title }}</span>
+            {% comment %}Reuse the homepage artwork on one line, omitting the affiliation in the narrow bar.{% endcomment %}
+            <svg class="navbar-wordmark" width="222" height="30" viewBox="0 0 1036 140" aria-hidden="true" focusable="false">
+              <use href="{{ wordmark }}#mark" transform="translate(-34 -21) scale(.65)"></use>
+              <use href="{{ wordmark }}#group-name" transform="translate(-118 -37)"></use>
+            </svg>
           {% else %}
             {{- site.title -}}
           {% endif %}
@@ -41,7 +68,7 @@
         <span class="icon-bar bottom-bar"></span>
       </button>
 
-      <div class="collapse navbar-collapse text-right" id="navbarNav">
+      <div class="collapse navbar-collapse{% unless page.heading_logo %} text-right{% endunless %}" id="navbarNav">
         <ul class="navbar-nav ml-auto flex-nowrap">
           {% for page in site.pages %}
             {% if page.permalink == '/' %} {% assign about_title = page.title %} {% endif %}
