@@ -66,8 +66,8 @@ max_width: 930px
 # see https://schema.org/docs/faq.html for more information
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: /assets/social/green-research-group.png
-og_image_alt: Green Research Group, UMass Boston. A black script g with an arrow curving around the lower loop.
+og_image: /assets/social/green-research-group-blue.png
+og_image_alt: Green Research Group, UMass Boston. A white script g and curved arrow above the group name on a blue background.
 og_image_width: 1200
 og_image_height: 630
 
