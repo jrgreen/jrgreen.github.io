@@ -1,13 +1,10 @@
 <a class="skip-link sr-only sr-only-focusable" href="#main-content">Skip to content</a>
 {% if page.heading_logo %}
+  {% assign heading_image = page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache %}
   <h1 class="container home-title">
-    <img
-      class="group-wordmark"
-      src="{{ page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
-      width="1200"
-      height="280"
-      alt="{{ page.heading_logo.alt | escape }}"
-    >
+    <span class="group-wordmark" style="--wordmark-image: url('{{ heading_image }}')">
+      <img src="{{ heading_image }}" width="1200" height="280" alt="{{ page.heading_logo.alt | escape }}">
+    </span>
   </h1>
 {% elsif site.navbar_fixed %}
   {% assign nav_position = 'fixed-top' %}
@@ -136,25 +133,31 @@
               {% endif %}
             {% endif %}
           {% endfor %}
-          {% if site.search_enabled %}
-            <!-- Search -->
-            <li class="nav-item">
-              <button id="search-toggle" title="Search" onclick="openSearchModal()">
-                <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
-              </button>
-            </li>
-          {% endif %}
-          {% if site.enable_darkmode %}
-            <!-- Toogle theme mode -->
-            <li class="toggle-container">
-              <button id="light-toggle" title="Change theme">
-                <i class="ti ti-sun-moon" id="light-toggle-system"></i>
-                <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
-                <i class="ti ti-sun-filled" id="light-toggle-light"></i>
-              </button>
-            </li>
-          {% endif %}
+          {% capture nav_tools %}
+            {% if site.search_enabled %}
+              <li class="nav-item">
+                <button id="search-toggle" title="Search" onclick="openSearchModal()">
+                  <span class="nav-link">ctrl k <i class="ti ti-search"></i></span>
+                </button>
+              </li>
+            {% endif %}
+            {% if site.enable_darkmode %}
+              <li class="toggle-container">
+                <button id="light-toggle" title="Change theme">
+                  <i class="ti ti-sun-moon" id="light-toggle-system"></i>
+                  <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
+                  <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+                </button>
+              </li>
+            {% endif %}
+          {% endcapture %}
+          {% unless page.heading_logo %}{{ nav_tools }}{% endunless %}
         </ul>
+        {% if page.heading_logo %}
+          <ul class="navbar-nav nav-tools flex-nowrap">
+            {{ nav_tools }}
+          </ul>
+        {% endif %}
       </div>
     </div>
   </nav>
