@@ -19,7 +19,7 @@ groups:
         content: about_chen.md
       - name: Tae Hyun Ueon
         role: Ph.D. Candidate, Chemistry
-        image: blank.png
+        image: tae-hyun-ueon-circle.png
         content: about_ueon.md
       - name: Sepideh Ein Moghassemi
         role: Ph.D. Student, Chemistry
