@@ -54,23 +54,41 @@
 {% endif %}
 
 {% if site.serve_og_meta %}
+  {% assign share_image = page.og_image | default: site.og_image %}
+  {% assign share_image_alt = page.og_image_alt %}
+  {% if share_image %}
+    {% assign share_image_url = share_image | absolute_url | escape_once %}
+    {% if share_image == site.og_image %}
+      {% assign share_image_alt = share_image_alt | default: site.og_image_alt %}
+    {% endif %}
+  {% endif %}
   <!-- OpenGraph -->
   <meta property="og:site_name" content="{{ site_name | escape_once }}">
   <meta property="og:type" content="{% if is_blog_post or page.collection == 'news' %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ meta_title | escape_once }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta property="og:description" content="{{ meta_description | escape_once }}">
-  {% if page.og_image or site.og_image %}
-    <meta property="og:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
+  {% if share_image %}
+    <meta property="og:image" content="{{ share_image_url }}">
+    {% if share_image == site.og_image and site.og_image_width and site.og_image_height %}
+      <meta property="og:image:width" content="{{ site.og_image_width }}">
+      <meta property="og:image:height" content="{{ site.og_image_height }}">
+    {% endif %}
+    {% if share_image_alt %}
+      <meta property="og:image:alt" content="{{ share_image_alt | escape_once }}">
+    {% endif %}
   {% endif %}
   <meta property="og:locale" content="{{ site.lang }}">
 
   <!-- Twitter card -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="{% if share_image %}summary_large_image{% else %}summary{% endif %}">
   <meta name="twitter:title" content="{{ meta_title | escape_once }}">
   <meta name="twitter:description" content="{{ meta_description | escape_once }}">
-  {% if page.og_image or site.og_image %}
-    <meta name="twitter:image" content="{% if page.og_image %}{{ page.og_image }}{% else %}{{ site.og_image }}{% endif %}">
+  {% if share_image %}
+    <meta name="twitter:image" content="{{ share_image_url }}">
+    {% if share_image_alt %}
+      <meta name="twitter:image:alt" content="{{ share_image_alt | escape_once }}">
+    {% endif %}
   {% endif %}
   {% if site.x_username %}
     <meta name="twitter:site" content="@{{ site.x_username }}">
