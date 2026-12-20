@@ -53,7 +53,7 @@ groups:
         position: Assistant Professor
         institution: University of Louisiana at Lafayette
         url: https://louisiana.edu/directory/people/erez-aghion
-        image: blank.png
+        image: erez-aghion-circle.png
         content: about_aghion.md
       - name: Walter Lai
         role: Ph.D. Student, Computational Sciences, 2023–2026
