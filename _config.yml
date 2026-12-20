@@ -15,7 +15,8 @@ footer_text: >
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: machine-learning, ml, nonequilibrium, statistical-mechanics, data-science, molecular-dynamics, information-theory, stochastic-thermodynamics, stochastic-processes # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: gee.png #⚛️  the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: green-favicon.png
+icon_svg: green-favicon.svg
 
 url: https://jasonrgreen.net # the base hostname & protocol for your site
 baseurl: # the subpath of your site, e.g. /blog/. Leave blank for root
@@ -232,6 +233,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - assets/video/tutorial_al_folio.mp4
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
