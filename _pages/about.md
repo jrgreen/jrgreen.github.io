@@ -24,10 +24,10 @@ Our research develops theory for designing materials and devices that use chemic
 
 <!--The problems in this direction have an overarching question: how do nonequilibrium flows of matter and energy set the limits and design rules for dynamical function?-->
 
-We develop theory and computational techniques for synthetic and biological materials---such as self-assembling structures in active materials and molecular switches for neuromorphic computing ---that use reaction and transport processes to assemble, sustain, and reorganize structure or generate work.
+We develop theory and computational techniques for synthetic and biological materials that use reaction and transport processes to assemble, sustain, and reorganize structure or generate work.
+Examples include self-assembling structures in active materials and molecular switches for neuromorphic computing.
 We build coarse-grained models and theory grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Using these models and data-driven inference, we quantify tradeoffs between speed, accuracy, stability, and energy use and infer mechanisms from experimental data.
-Our goal is to deliver predictive frameworks that guide experiments and enable the rational design of energy-
-efficient synthetic materials.
+Our goal is to deliver predictive frameworks that guide experiments and enable the rational design of energy-efficient synthetic materials.
 
 <!--<small>
 As an entry point to our work, you might start with our [publications](publications).
