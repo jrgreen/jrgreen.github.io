@@ -322,6 +322,24 @@ das2024maximum:
   full_text: "https://par.nsf.gov/servlets/purl/10531432"
   full_text_label: "Full text (PDF)"
   arxiv: "2305.12047"
+  slug: "maximum-speed-of-dissipation"
+  published_on: "2024-05-10"
+  journal_label: "Phys. Rev. E (Letter)"
+  doi_base: "https://journals.aps.org/pre/abstract/"
+  description: >-
+    A bound derived from chaotic dynamics relates the time a physical process takes to the entropy it produces in its
+    surroundings.
+  abstract_credit: "© 2024 American Physical Society."
+  abstract: >-
+    We derive statistical-mechanical speed limits on dissipation from the classical, chaotic dynamics of many-particle
+    systems. In one, the rate of irreversible entropy production in the environment is the maximum speed of a
+    deterministic system out of equilibrium, \(\bar{S}_e/k_B \geq \frac{1}{2\Delta t}\), and its inverse is the minimum
+    time to execute the process, \(\Delta t \geq \frac{k_B}{2\bar{S}_e}\). Starting with deterministic fluctuation
+    theorems, we show there is a corresponding class of speed limits for physical observables measuring dissipation
+    rates. For example, in many-particle systems interacting with a deterministic thermostat, there is a trade-off
+    between the time to evolve between states and the heat flux, \(\bar{Q}\Delta t \geq k_BT/2\). These bounds
+    constrain the relationship between dissipation and time during nonstationary processes, including transient
+    excursions from steady states.
 
 gibson2024observing:
   title: "Observing the Dynamics of an Electrochemically Driven Active Material with Liquid Electron Microscopy"
@@ -345,6 +363,26 @@ gibson2024observing:
   doi: "10.1021/acsnano.4c01524"
   full_text: "https://par.nsf.gov/servlets/purl/10507000"
   full_text_label: "Full text (PDF)"
+  slug: "observing-the-dynamics-of-an-electrochemically-driven-active-material-with-liquid-electron-microscopy"
+  published_on: "2024-04-22"
+  journal_label: "ACS Nano"
+  list_sentence_case: true
+  description: >-
+    Liquid electron microscopy and reaction–diffusion simulations reveal how electrical current and nearby fibers shape
+    the growth of an active material.
+  abstract_credit: "© 2024 American Chemical Society."
+  abstract: >-
+    Electrochemical liquid electron microscopy has revolutionized our understanding of nanomaterial dynamics by
+    allowing for direct observation of their electrochemical production. This technique, primarily applied to inorganic
+    materials, is now being used to explore the self-assembly dynamics of active molecular materials. Our study
+    examines these dynamics across various scales, from the nanoscale behavior of individual fibers to the
+    micrometer-scale hierarchical evolution of fiber clusters. To isolate the influences of the electron beam and
+    electrical potential on material behavior, we conducted thorough beam–sample interaction analyses. Our findings
+    reveal that the dynamics of these active materials at the nanoscale are shaped by their proximity to the electrode
+    and the applied electrical current. By integrating electron microscopy observations with reaction–diffusion
+    simulations, we uncover that local structures and their formation history play a crucial role in determining
+    assembly rates. This suggests that the emergence of nonequilibrium structures can locally accelerate further
+    structural development, offering insights into the behavior of active materials under electrochemical conditions.
 
 hurst2024cryoem:
   title: "CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel"
@@ -364,6 +402,32 @@ hurst2024cryoem:
   pages: "1106-1116"
   doi: "10.1039/D3SC05790A"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10793653/"
+  slug: "cryoem-reveals-the-complex-self-assembly-of-a-chemically-driven-disulfide-hydrogel"
+  published_on: "2024-01-17"
+  first_published_on: "2023-12-18"
+  journal_label: "Chemical Science"
+  description: >-
+    Time-resolved cryoEM shows how simultaneous assembly and disassembly sustain stacks of nanorods for about six hours
+    in a disulfide hydrogel.
+  abstract_license:
+    label: "CC BY 3.0"
+    url: "https://creativecommons.org/licenses/by/3.0/"
+  abstract: >-
+    Inspired by the adaptability of biological materials, a variety of synthetic, chemically driven self-assembly
+    processes have been developed that result in the transient formation of supramolecular structures. These structures
+    form through two simultaneous reactions, forward and backward, which generate and consume a molecule that undergoes
+    self-assembly. The dynamics of these assembly processes have been shown to differ from conventional
+    thermodynamically stable molecular assemblies. However, the evolution of nanoscale morphologies in chemically
+    driven self-assembly and how they compare to conventional assemblies has not been resolved. Here, we use a
+    chemically driven redox system to separately carry out the forward and backward reactions. We analyze the forward
+    and backward reactions both sequentially and synchronously with time-resolved cryogenic transmission electron
+    microscopy (cryoEM). Quantitative image analysis shows that the synchronous process is more complex and
+    heterogeneous than the sequential process. Our key finding is that a thermodynamically unstable stacked nanorod
+    phase, briefly observed in the backward reaction, is sustained for ∼6 hours in the synchronous process. Kinetic
+    Monte Carlo modeling show that the synchronous process is driven by multiple cycles of assembly and disassembly.
+    The collective data suggest that chemically driven self-assembly can create sustained morphologies not seen in
+    thermodynamically stable assemblies by kinetically stabilizing transient intermediates. This finding provides
+    plausible design principles to develop and optimize supramolecular materials with novel properties.
 
 sahbani2023fisher:
   title: "Classical Fisher information for differentiable dynamical systems"
@@ -380,6 +444,25 @@ sahbani2023fisher:
   full_text: "https://par.nsf.gov/servlets/purl/10531430"
   full_text_label: "Full text (PDF)"
   arxiv: "2307.00026"
+  slug: "classical-fisher-information-for-differentiable-dynamical-systems"
+  published_on: "2023-10-27"
+  journal_label: "Chaos"
+  description: >-
+    A classical form of Fisher information measures how a deterministic flow stretches small perturbations, even in the
+    absence of noise.
+  abstract_credit: "Published under an exclusive license by AIP Publishing."
+  abstract: >-
+    Fisher information is a lower bound on the uncertainty in the statistical estimation of classical and quantum
+    mechanical parameters. While some deterministic dynamical systems are not subject to random fluctuations, they do
+    still have a form of uncertainty. Infinitesimal perturbations to the initial conditions can grow exponentially in
+    time, a signature of deterministic chaos. As a measure of this uncertainty, we introduce another classical
+    information, specifically for the deterministic dynamics of isolated, closed, or open classical systems not subject
+    to noise. This classical measure of information is defined with Lyapunov vectors in tangent space, making it less
+    akin to the classical Fisher information and more akin to the quantum Fisher information defined with wavevectors
+    in Hilbert space. Our analysis of the local state space structure and linear stability leads to upper and lower
+    bounds on this information, giving it an interpretation as the net stretching action of the flow. Numerical
+    calculations of this information for illustrative mechanical examples show that it depends directly on the phase
+    space curvature and speed of the flow.
 
 nicolaou2023multistability:
   title: "Prevalence of multistability and nonstationarity in driven chemical networks"
@@ -397,6 +480,33 @@ nicolaou2023multistability:
   full_text: "https://par.nsf.gov/servlets/purl/10440776"
   full_text_label: "Full text (PDF)"
   arxiv: "2306.09408"
+  slug: "prevalence-of-multistability-and-nonstationarity-in-driven-chemical-networks"
+  published_on: "2023-06-08"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Random reaction networks reveal how chemical driving, sparse connections and catalysis affect the emergence of
+    multiple steady states and oscillations.
+  abstract_credit: "Published under an exclusive license by AIP Publishing."
+  abstract: >-
+    External flows of energy, entropy, and matter can cause sudden transitions in the stability of biological and
+    industrial systems, fundamentally altering their dynamical function. How might we control and design these
+    transitions in chemical reaction networks? Here, we analyze transitions giving rise to complex behavior in random
+    reaction networks subject to external driving forces. In the absence of driving, we characterize the uniqueness of
+    the steady state and identify the percolation of a giant connected component in these networks as the number of
+    reactions increases. When subject to chemical driving (influx and outflux of chemical species), the steady state
+    can undergo bifurcations, leading to multistability or oscillatory dynamics. By quantifying the prevalence of these
+    bifurcations, we show how chemical driving and network sparsity tend to promote the emergence of these complex
+    dynamics and increased rates of entropy production. We show that catalysis also plays an important role in the
+    emergence of complexity, strongly correlating with the prevalence of bifurcations. Our results suggest that
+    coupling a minimal number of chemical signatures with external driving can lead to features present in biochemical
+    processes and abiogenesis.
+  summary: >-
+    Numerous biological and artificial processes exploit multistability and nonstationarity in networks of chemical
+    reactions to achieve important functions. While thermodynamic driving and autocatalysis are known to give rise to
+    such complex chemical behaviors in specific systems, it is unclear how general these mechanisms are in more generic
+    chemical networks. Synthesizing knowledge from systems chemistry, network theory, and dynamical systems, we
+    characterize general conditions leading to complexity in driven chemical networks. Our results will enable the
+    design of synthetic chemical reactions and may provide insights into the origins of life.
 
 aghion2023timescales:
   title: "Relations between timescales of stochastic thermodynamic observables"
@@ -409,6 +519,23 @@ aghion2023timescales:
   issue: "4"
   pages: "417-432"
   doi: "10.1515/jnet-2022-0104"
+  slug: "relations-between-timescales-of-stochastic-thermodynamic-observables"
+  published_on: "2023-05-16"
+  journal_label: "J. Non-Equilib. Thermodyn."
+  description: >-
+    Relations between the timescales of heat, work and entropy place bounds on thermal efficiency and the time needed
+    to produce a given amount of entropy.
+  abstract_credit: "Published by De Gruyter."
+  abstract: >-
+    Any real physical process that produces entropy, dissipates energy as heat, or generates mechanical work must do so
+    on a finite timescale. Recently derived thermodynamic speed limits place bounds on these observables using
+    intrinsic timescales of the process. Here, we derive relationships for the thermodynamic speeds for any composite
+    stochastic observable in terms of the timescales of its individual components. From these speed limits, we find
+    bounds on thermal efficiency of stochastic processes exchanging energy as heat and work and bound the rate of
+    entropy change in a system with entropy production and flow. Using the time set by an external clock, we find
+    bounds on the first time to reach any value for the entropy production. As an illustration, we compute these bounds
+    for Brownian particles diffusing in space subject to a constant-temperature heat bath and a time-dependent external
+    force.
 
 aghion2023mechanical:
   title: "Thermodynamic speed limits for mechanical work"
@@ -423,6 +550,24 @@ aghion2023mechanical:
   doi: "10.1088/1751-8121/acb5d6"
   full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/acb5d6"
   arxiv: "2204.10368"
+  slug: "thermodynamic-speed-limits-for-mechanical-work"
+  published_on: "2023-02-09"
+  journal_label: "J. Phys. A: Math. Theor. (Letter)"
+  description: >-
+    Thermodynamic speed limits bound the time needed to perform mechanical work in a flashing Brownian ratchet and a
+    driven potential well.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Thermodynamic speed limits are a set of classical uncertainty relations that, so far, place global bounds on the
+    stochastic dissipation of energy as heat and the production of entropy. Here, instead of constraints on these
+    thermodynamic costs, we derive integral speed limits that are upper and lower bounds on a thermodynamic benefit—the
+    minimum time for an amount of mechanical work to be done on or by a system. In the short time limit, we show how
+    this extrinsic timescale relates to an intrinsic timescale for work, recovering the intrinsic timescales in
+    differential speed limits from these integral speed limits and turning the first law of stochastic thermodynamics
+    into a first law of speeds. As physical examples, we consider the work done by a flashing Brownian ratchet and the
+    work done on a particle in a potential well subject to external driving.
 
 das2023chaos:
   title: "Speed limits on deterministic chaos and dissipation"
@@ -438,6 +583,28 @@ das2023chaos:
   full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.5.L012016/fulltext"
   full_text_label: "Open access (PDF)"
   arxiv: "2110.06993"
+  slug: "speed-limits-on-deterministic-chaos-and-dissipation"
+  published_on: "2023-02-10"
+  journal_label: "Phys. Rev. Res. (Letter)"
+  doi_base: "https://link.aps.org/doi/"
+  description: >-
+    Fluctuations in the local stability of a dynamical system bound how fast its instantaneous Lyapunov exponents and
+    dissipation can change.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Uncertainty in the initial conditions of dynamical systems can cause exponentially fast divergence of trajectories,
+    a signature of deterministic chaos, or be suppressed by the dissipation of energy. Here, we derive a classical
+    uncertainty relation that sets a speed limit on the rates of local observables underlying these behaviors. For
+    systems with a time-invariant stability matrix, the speed limit we derive simplifies to a classical analog of the
+    Mandelstam-Tamm versions of the time-energy uncertainty relation. These classical bounds are set by fluctuations in
+    the local stability of state space. To measure these fluctuations, we introduce a definition of the Fisher
+    information in terms of Lyapunov vectors in tangent space, analogous to the quantum Fisher information defined in
+    terms of wave vectors in Hilbert space. This information sets an upper bound on the speed at which classical
+    dynamical systems and their observables, instantaneous Lyapunov exponents and dissipation, evolve. This speed limit
+    applies to systems that are open or closed, conservative or dissipative, actively driven or passively evolving, and
+    directly connects the geometries of phase space and information.
 
 bone2022optimizing:
   title: "Optimizing dynamical functions for speed with stochastic paths"

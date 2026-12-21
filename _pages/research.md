@@ -99,19 +99,13 @@ Small fluctuations in reagent concentrations can transiently increase the amount
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a></h3>
-      <p>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>ACS Nano</em> <strong>2024</strong> 18 (18) p. 11898–11909</p>
-    </header>
+    {% include publication_header.liquid key="gibson2024observing" %}
+    {% include publication_links.liquid key="gibson2024observing" compact=true %}
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1039/D3SC05790A" target="_blank">CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel</a></h3>
-      <p>Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>Chemical Science</em> <strong>2024</strong> 15 (3), p. 1106-1116</p>
-    </header>
+    {% include publication_header.liquid key="hurst2024cryoem" %}
+    {% include publication_links.liquid key="hurst2024cryoem" compact=true %}
   </article>
 </div>
 
@@ -158,21 +152,13 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.L052104">Maximum speed of dissipation</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. E (Letter)</em> <strong>2024</strong> 109 (5) L052104</p>
-    </header>
-    <p><a href="https://arxiv.org/abs/2305.12047" target="_blank">arXiv</a></p>
+    {% include publication_header.liquid key="das2024maximum" %}
+    {% include publication_links.liquid key="das2024maximum" compact=true %}
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://link.aps.org/doi/10.1103/PhysRevResearch.5.L012016" target="_blank">Speed limits on deterministic chaos and dissipation</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2023</strong> 5 (1) L012016</p>
-    </header>
-    <p><a href="https://arxiv.org/abs/2110.06993" target="_blank">arXiv</a></p>
+    {% include publication_header.liquid key="das2023chaos" %}
+    {% include publication_links.liquid key="das2023chaos" compact=true %}
   </article>
 
   <article>

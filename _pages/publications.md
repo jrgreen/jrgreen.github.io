@@ -156,29 +156,17 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2024">2024</h2>
 
   <article>
-    <header>
-      <h3><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.L052104">Maximum speed of dissipation</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. E (Letter)</em> <strong>2024</strong> 109 (5) L052104</p>
-    </header>
+    {% include publication_header.liquid key="das2024maximum" %}
     {% include publication_links.liquid key="das2024maximum" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1021/acsnano.4c01524">Observing the dynamics of an electrochemically driven active material with liquid electron microscopy</a></h3>
-      <p>Wyeth S. Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>ACS Nano</em> <strong>2024</strong> 18 (18) p. 11898–11909</p>
-    </header>
+    {% include publication_header.liquid key="gibson2024observing" %}
     {% include publication_links.liquid key="gibson2024observing" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1039/D3SC05790A" target="_blank">CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel</a></h3>
-      <p>Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>Chemical Science</em> <strong>2024</strong> 15 (3), p. 1106-1116</p>
-    </header>
+    {% include publication_header.liquid key="hurst2024cryoem" %}
     {% include publication_links.liquid key="hurst2024cryoem" %}
   </article>
 </section>
@@ -187,50 +175,27 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2023">2023</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/5.0165484" target="_blank">Classical Fisher information for differentiable dynamical systems</a></h3>
-      <p>Mohamed Sahbani, Swetamber Das, Jason R. Green</p>
-      <p><em>Chaos</em> <strong>2023</strong> 33 (10) 103139</p>
-    </header>
+    {% include publication_header.liquid key="sahbani2023fisher" %}
     {% include publication_links.liquid key="sahbani2023fisher" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/5.0142589" target="_blank">Prevalence of multistability and nonstationarity in driven chemical networks</a></h3>
-      <p>Zachary G. Nicolaou, Schuyler B. Nicholson, Adilson E. Motter, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2023</strong> 158 (22) 225101</p>
-    </header>
+    {% include publication_header.liquid key="nicolaou2023multistability" %}
     {% include publication_links.liquid key="nicolaou2023multistability" %}
-{% details Summary %}
-Numerous biological and artificial processes exploit multistability and nonstationarity in networks of chemical reactions to achieve important functions. While thermodynamic driving and autocatalysis are known to give rise to such complex chemical behaviors in specific systems, it is unclear how general these mechanisms are in more generic chemical networks. Synthesizing knowledge from systems chemistry, network theory, and dynamical systems, we characterize general conditions leading to complexity in driven chemical networks. Our results will enable the design of synthetic chemical reactions and may provide insights into the origins of life.
-{% enddetails %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1515/jnet-2022-0104" target="_blank">Relations between timescales of stochastic thermodynamic observables</a></h3>
-      <p>Erez Aghion, Jason R. Green</p>
-      <p><em>J. Non-Equilib. Thermodyn.</em> <strong>2023</strong> 48 (4) p. 417-432</p>
-    </header>
+    {% include publication_header.liquid key="aghion2023timescales" %}
     {% include publication_links.liquid key="aghion2023timescales" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1088/1751-8121/acb5d6" target="_blank">Thermodynamic speed limits for mechanical work</a></h3>
-      <p>Erez Aghion, Jason R. Green</p>
-      <p><em>J. Phys. A: Math. Theor.</em> <em>(Letter) </em><strong>2023</strong> 56 (5) 05LT01</p>
-    </header>
+    {% include publication_header.liquid key="aghion2023mechanical" %}
     {% include publication_links.liquid key="aghion2023mechanical" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://link.aps.org/doi/10.1103/PhysRevResearch.5.L012016" target="_blank">Speed limits on deterministic chaos and dissipation</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2023</strong> 5 (1) L012016</p>
-    </header>
+    {% include publication_header.liquid key="das2023chaos" %}
     {% include publication_links.liquid key="das2023chaos" %}
   </article>
 </section>
