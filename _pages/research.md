@@ -15,6 +15,7 @@ authors:
       name: UMB
 
 toc:
+  - name: Research program
   - name: Controlling the dynamics of chemically active materials
   - name: Thermodynamic speed limits on dissipation
 
@@ -60,6 +61,8 @@ _styles: |
     }
   }
 ---
+
+## Research program
 
 While we can synthesize a vast range of molecular structures, we have far less control over the processes that organize them into nanometer and micron scale systems that function.
 Remarkably, living systems seem to have overcome this challenge. They use flows of matter and energy to create multiscale materials, drive motion, regulate reaction networks, replicate structure, and process information.
