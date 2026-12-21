@@ -11,7 +11,7 @@
   <h3 class="mt-0">
     <a href="{{ paper.doi_base | default: 'https://doi.org/' | append: paper.doi | escape }}">{{ list_title | escape }}</a>
   </h3>
-  <p>{{ paper.byline | escape }}</p>
+  <p>{% include publication_byline.liquid key=include.key %}</p>
   <p>
     <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong>{{ comma }}
     {{ paper.volume -}}
