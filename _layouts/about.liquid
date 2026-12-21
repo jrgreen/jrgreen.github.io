@@ -39,25 +39,10 @@ layout: default
       {% assign announcements = site.news | where_exp: 'item', 'item.research_highlight != true' %}
       {% if highlights.size > 0 %}
         <section aria-labelledby="research-highlights">
-          <h2 class="home-news-title" id="research-highlights">Research highlights</h2>
-          <ul class="list-unstyled">
-            {% for highlight in highlights reversed %}
-              {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
-              <li class="mb-3">
-                <h3 class="h5 mb-1">
-                  <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
-                </h3>
-                {% if highlight.highlight_summary %}
-                  <p class="mb-0">{{ highlight.highlight_summary | escape }}</p>
-                {% endif %}
-                {% if paper %}
-                  <p class="mb-0">
-                    <em>{{ paper.journal | escape }}</em>,&nbsp;{{ paper.year }}
-                  </p>
-                {% endif %}
-              </li>
-            {% endfor %}
-          </ul>
+          <h2 class="home-news-title" id="research-highlights">
+            <a href="{{ '/research-highlights/' | relative_url }}" style="color: inherit">Research highlights</a>
+          </h2>
+          {% include research_highlights.liquid items=highlights heading="h3" %}
         </section>
       {% endif %}
       {% if announcements.size > 0 %}

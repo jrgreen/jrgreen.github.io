@@ -24,8 +24,6 @@ While we can synthesize a remarkable variety of molecular structures, we have fa
 
 We develop theory and computational methods grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Our research focuses on chemically driven self-assembly, thermodynamic speed limits, and the inference of physical mechanisms from experimental data.
 
-[Explore our research]({% link _pages/research.md %}) · [Publications]({% link _pages/publications.md %})
-
 <!--The problems in this direction have an overarching question: how do nonequilibrium flows of matter and energy set the limits and design rules for dynamical function?-->
 
 <!--<small>
