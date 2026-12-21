@@ -85,19 +85,13 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 <div class="publication-group">
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1073/pnas.2531136123">Transiently amplified fluctuations assemble dissipative materials</a></h3>
-      <p>Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green</p>
-      <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2026</strong> 123 (12) e2531136123</p>
-    </header>
+    {% include publication_header.liquid key="ueon2026fluctuations" %}
+    {% include publication_links.liquid key="ueon2026fluctuations" compact=true %}
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1021/jacs.6c00997">Nanoscale interfacial organization governs maturation and collapse in passive versus active condensates</a></h3>
-      <p>Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal S. Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>J. Am. Chem. Soc.</em> <strong>2026</strong> 148 (17) p. 17967-17976</p>
-    </header>
+    {% include publication_header.liquid key="zeinalvand2026nanoscale" %}
+    {% include publication_links.liquid key="zeinalvand2026nanoscale" compact=true %}
   </article>
 
   <article>
@@ -144,11 +138,8 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 
 <div class="publication-group">
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1088/2632-2153/ae6eb8">Violation of thermodynamic speed limits as a criterion for physical model selection</a></h3>
-      <p>Shiqi Chen, Jason R. Green</p>
-      <p><em>Mach. Learn.: Sci. Technol.</em> <strong>2026</strong> 7 (3) 035035</p>
-    </header>
+    {% include publication_header.liquid key="chen2026violation" %}
+    {% include publication_links.liquid key="chen2026violation" compact=true %}
   </article>
 
   <article>

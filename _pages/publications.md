@@ -108,42 +108,23 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2026">2026</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1088/2632-2153/ae6eb8">Violation of thermodynamic speed limits as a criterion for physical model selection</a></h3>
-      <p>Shiqi Chen, Jason R. Green</p>
-      <p><em>Mach. Learn.: Sci. Technol.</em> <strong>2026</strong> 7 (3) 035035</p>
-    </header>
+    {% include publication_header.liquid key="chen2026violation" %}
     {% include publication_links.liquid key="chen2026violation" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1021/jacs.6c00997">Nanoscale interfacial organization governs maturation and collapse in passive versus active condensates</a></h3>
-      <p>Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal S. Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson</p>
-      <p><em>J. Am. Chem. Soc.</em> <strong>2026</strong> 148 (17) p. 17967-17976</p>
-    </header>
+    {% include publication_header.liquid key="zeinalvand2026nanoscale" %}
     {% include publication_links.liquid key="zeinalvand2026nanoscale" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/5.0311056">Phase space volume preserving dynamics for deterministic dynamical systems</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Chaos</em> <strong>2026</strong> 36 (4) 043120</p>
-    </header>
+    {% include publication_header.liquid key="das2026volume" %}
     {% include publication_links.liquid key="das2026volume" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1073/pnas.2531136123">Transiently amplified fluctuations assemble dissipative materials</a></h3>
-      <p>Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green</p>
-      <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2026</strong> 123 (12) e2531136123</p>
-    </header>
+    {% include publication_header.liquid key="ueon2026fluctuations" %}
     {% include publication_links.liquid key="ueon2026fluctuations" %}
-{% details Summary %}
-Materials that assemble through chemical reactions are often designed with the expectation that fluctuations and inhomogeneities will relax toward a steady state, reflecting the equilibrium intuition commonly associated with Le Chatelier's principle. Here, we show that dissipative chemical networks can instead transiently amplify small concentration fluctuations, spontaneously producing more assembled material than expected from steady-state behavior. This nonequilibrium phenomenon of transient growth lies outside the regime of formal equilibrium thermodynamics and is governed by a precise mathematical condition derived from the linearized dynamics. Our results provide a theoretical foundation for engineering responsive, energy-efficient, and selective soft materials, with implications for synthetic active matter, stimuli-responsive systems, and chemically driven networks that emulate biological adaptability.
-{% enddetails %}
   </article>
 </section>
 

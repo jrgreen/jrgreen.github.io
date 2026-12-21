@@ -20,6 +20,15 @@ layout: default
       Abstract by {{ paper.byline | escape }}. Reproduced from the <a href="https://doi.org/{{ paper.doi | escape }}">published article</a> under
       <a href="{{ paper.abstract_license.url | escape }}">{{ paper.abstract_license.label | escape }}</a>.
     </p>
+  {% elsif paper.abstract_credit %}
+    <p class="small">
+      Abstract reproduced from
+      <a href="https://doi.org/{{ paper.doi | escape }}">
+        {{- paper.journal_label | escape }}
+        {{ paper.volume }}, {{ paper.pages }} ({{ paper.year }})</a
+      >.
+      {{ paper.abstract_credit | escape }}
+    </p>
   {% endif %}
   {% if paper.summary %}
     <h2 class="h4 mt-4">Summary</h2>
