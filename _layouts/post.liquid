@@ -77,6 +77,22 @@ layout: default
     </div>
   </article>
 
+  {% if page.research_highlight %}
+    {% assign related_highlights = site.news | where: 'research_highlight', true | where_exp: 'item', 'item.url != page.url' | reverse %}
+    {% if related_highlights.size > 0 %}
+      <section class="mt-4" aria-labelledby="related-highlights">
+        <h2 id="related-highlights">Related highlights</h2>
+        <ul>
+          {% for item in related_highlights limit: 2 %}
+            <li>
+              <a href="{{ item.url | relative_url }}">{{ item.title | escape_once }}</a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endif %}
+
   {% if page.citation %}
     {% include citation.liquid %}
   {% endif %}

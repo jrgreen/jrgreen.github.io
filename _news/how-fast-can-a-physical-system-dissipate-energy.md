@@ -2,6 +2,7 @@
 layout: post
 title: "Highlight: How fast can a physical system dissipate energy?"
 date: 2024-05-10 09:00:00-0400
+research_highlight: true
 inline: false
 related_posts: false
 ---

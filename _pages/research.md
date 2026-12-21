@@ -83,7 +83,7 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 #### Research highlights from our group
 
-[Highlight: When fluctuations help materials assemble]({% link _news/when-fluctuations-help-materials-assemble.md %})
+[Highlight: Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
 #### Selected publications
 
@@ -139,6 +139,8 @@ Here, $$I_F$$ is the Fisher information with respect to time. Its square root se
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
 
 #### Research highlights from our group
+
+[Highlight: Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
 
 [Highlight: How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
 
