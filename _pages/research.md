@@ -140,6 +140,8 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 
 #### Research highlights from our group
 
+[Highlight: Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
+
 [Highlight: How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
 
 #### Selected publications

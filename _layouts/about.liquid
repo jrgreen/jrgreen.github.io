@@ -62,12 +62,19 @@ layout: default
       </div>
     {% endif %}
 
-    <!-- News -->
     {% if page.news and site.announcements.enabled %}
-      <h2 class="home-news-title">
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
-      </h2>
-      {% include news.liquid limit=true %}
+      {% assign highlights = site.news | where: 'research_highlight', true %}
+      {% assign announcements = site.news | where_exp: 'item', 'item.research_highlight != true' %}
+      {% if highlights.size > 0 %}
+        <h2 class="home-news-title">Research highlights</h2>
+        {% include news.liquid items=highlights %}
+      {% endif %}
+      {% if announcements.size > 0 %}
+        <h2 class="home-news-title">
+          <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
+        </h2>
+        {% include news.liquid items=announcements limit=true %}
+      {% endif %}
     {% endif %}
 
     <!-- Latest posts -->
