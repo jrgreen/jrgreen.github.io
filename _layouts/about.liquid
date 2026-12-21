@@ -52,7 +52,7 @@ layout: default
             <a href="{{ '/research-highlights/' | relative_url }}" style="color: inherit">Research highlights</a>
           </h2>
           {% assign visible_highlights = highlight_pins | plus: sample_size %}
-          {% include research_highlights.liquid items=highlights heading="h3" show_dates=true visible=visible_highlights %}
+          {% include research_highlights.liquid items=highlights heading="h3" show_dates=true show_icons=true visible=visible_highlights %}
         </section>
       {% endif %}
       {% if announcements.size > 0 %}
