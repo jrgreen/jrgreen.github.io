@@ -20,3 +20,6 @@
     </span>
   {% endunless %}
 </p>
+{% if paper.cover and include.compact != true and page.publication_key != include.key %}
+  <p><a href="{{ paper.cover | escape }}">Inside Front Cover</a></p>
+{% endif %}

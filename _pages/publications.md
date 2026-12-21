@@ -139,7 +139,6 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <article>
     {% include publication_header.liquid key="martin2025kauzmann" %}
     {% include publication_links.liquid key="martin2025kauzmann" %}
-    <p><a href="{{ site.data.publication_citations.martin2025kauzmann.cover | escape }}">Inside Front Cover</a></p>
   </article>
 
   <article>
