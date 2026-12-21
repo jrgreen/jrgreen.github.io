@@ -3,6 +3,8 @@ layout: post
 title: "Highlight: Can fluctuations help materials assemble?"
 date: 2026-03-18 09:00:00-0400
 research_highlight: true
+highlight_paper: ueon2026fluctuations
+highlight_summary: Small fluctuations in chemical concentrations can transiently increase the yield of self-assembled materials, even in dynamically stable systems.
 inline: false
 related_posts: false
 ---
