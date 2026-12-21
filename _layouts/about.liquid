@@ -34,34 +34,6 @@ layout: default
   <article>
     <div class="clearfix">{{ content }}</div>
 
-    {% if page.profile %}
-      <div class="profile {{ page.profile.class }}">
-        {% if page.profile.image %}
-          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
-          {% assign profile_image_alt = page.profile.alt | default: page.profile.image %}
-          {% if page.profile.image_circular %}
-            {% assign profile_image_class = 'img-fluid rounded-circle' %}
-          {% else %}
-            {% assign profile_image_class = 'img-fluid rounded' %}
-          {% endif %}
-          {% capture profile_figure %}
-            {%
-              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes="120px" alt=profile_image_alt
-              cache_bust=true
-            %}
-          {% endcapture %}
-          {% if page.profile.link %}
-            <a class="d-block" href="{{ page.profile.link | escape }}" aria-label="{{ profile_image_alt | escape }}">{{ profile_figure }}</a>
-          {% else %}
-            {{ profile_figure }}
-          {% endif %}
-        {% endif %}
-        {% if page.profile.more_info %}
-          <div class="more-info">{{ page.profile.more_info }}</div>
-        {% endif %}
-      </div>
-    {% endif %}
-
     {% if page.news and site.announcements.enabled %}
       {% assign highlights = site.news | where: 'research_highlight', true %}
       {% assign announcements = site.news | where_exp: 'item', 'item.research_highlight != true' %}
@@ -125,6 +97,34 @@ layout: default
 
     {% if site.newsletter.enabled and site.footer_fixed %}
       {% include scripts/newsletter.liquid center=true %}
+    {% endif %}
+
+    {% if page.profile %}
+      <div class="profile {{ page.profile.class }}">
+        {% if page.profile.image %}
+          {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
+          {% assign profile_image_alt = page.profile.alt | default: page.profile.image %}
+          {% if page.profile.image_circular %}
+            {% assign profile_image_class = 'img-fluid rounded-circle' %}
+          {% else %}
+            {% assign profile_image_class = 'img-fluid rounded' %}
+          {% endif %}
+          {% capture profile_figure %}
+            {%
+              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes="120px" alt=profile_image_alt
+              cache_bust=true
+            %}
+          {% endcapture %}
+          {% if page.profile.link %}
+            <a class="d-block" href="{{ page.profile.link | escape }}" aria-label="{{ profile_image_alt | escape }}">{{ profile_figure }}</a>
+          {% else %}
+            {{ profile_figure }}
+          {% endif %}
+        {% endif %}
+        {% if page.profile.more_info %}
+          <div class="more-info">{{ page.profile.more_info }}</div>
+        {% endif %}
+      </div>
     {% endif %}
   </article>
 </div>
