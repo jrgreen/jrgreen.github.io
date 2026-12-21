@@ -337,11 +337,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2015">2015</h2>
 
   <article>
-    <header>
-      <h3><a href="http://scitation.aip.org/content/aip/journal/jcp/142/6/10.1063/1.4907629" target="_blank">Order and disorder in irreversible decay processes</a></h3>
-      <p>Jonathan W. Nichols, Shane W. Flynn, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2015</strong> 142 (6) 064113</p>
-    </header>
+    {% include publication_header.liquid key="nichols2015order" %}
     {% include publication_links.liquid key="nichols2015order" %}
   </article>
 </section>
@@ -350,11 +346,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2014">2014</h2>
 
   <article>
-    <header>
-      <h3><a href="http://scitation.aip.org/content/aip/journal/jcp/141/10/10.1063/1.4895514" target="_blank">Measuring disorder in irreversible decay processes</a></h3>
-      <p>Shane W. Flynn, Helen C. Zhao, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2014</strong> 141 (10) 104107</p>
-    </header>
+    {% include publication_header.liquid key="flynn2014disorder" %}
     {% include publication_links.liquid key="flynn2014disorder" %}
   </article>
 </section>
@@ -363,20 +355,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2013">2013</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1073/pnas.1312165110" target="_blank">Relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium</a></h3>
-      <p>Jason R. Green, Anthony B. Costa, Bartosz A. Grzybowski, Igal Szleifer</p>
-      <p><em>Proc. Natl. Acad. Sci. USA</em> <strong>2013</strong> 110 (41) p. 16339-16343</p>
-    </header>
+    {% include publication_header.liquid key="green2013relationship" %}
     {% include publication_links.liquid key="green2013relationship" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://dx.doi.org/10.1016/j.jcp.2013.03.051" target="_blank">Extending the length and time scales of Gram-Schmidt Lyapunov vector computations</a></h3>
-      <p>Anthony B. Costa, Jason R. Green</p>
-      <p><em>J. Comp. Phys.</em> <strong>2013</strong> 246 p. 113-122</p>
-    </header>
+    {% include publication_header.liquid key="costa2013extending" %}
     {% include publication_links.liquid key="costa2013extending" %}
   </article>
 </section>
@@ -385,11 +369,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2012">2012</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1080/00268976.2012.684894" target="_blank">Chaotic dynamics near steep transition states</a></h3>
-      <p>Jason R. Green, Thomas S. Hofer, David J. Wales, R. Stephen Berry</p>
-      <p><em>Mol. Phys.</em> <strong>2012</strong> 110 (15–16) p. 1839–1848</p>
-    </header>
+    {% include publication_header.liquid key="green2012chaotic" %}
     {% include publication_links.liquid key="green2012chaotic" %}
   </article>
 </section>
@@ -398,20 +378,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2011">2011</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/1.3658642" target="_blank">Characterizing molecular motion in H2O and H3O+ with dynamical instability statistics</a></h3>
-      <p>Jason R. Green, Thomas S. Hofer, R. Stephen Berry, David J. Wales</p>
-      <p><em>J. Chem. Phys.</em> <strong>2011</strong> 135 (18) 184307</p>
-    </header>
+    {% include publication_header.liquid key="green2011motion" %}
     {% include publication_links.liquid key="green2011motion" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.acs.org/doi/abs/10.1021/jp111843r" target="_blank">When do molecular bowls encapsulate metal cations?</a></h3>
-      <p>Jason R. Green, Robert C. Dunbar</p>
-      <p><em>J. Phys. Chem. A</em> <strong>2011</strong> 115 (19) p. 4968-4975</p>
-    </header>
+    {% include publication_header.liquid key="green2011bowls" %}
     {% include publication_links.liquid key="green2011bowls" %}
   </article>
 </section>
