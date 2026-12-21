@@ -3,6 +3,8 @@ const search = filters.querySelector("input");
 const year = filters.querySelector("select");
 const status = filters.querySelector('[role="status"]');
 const clear = filters.querySelector("button");
+let linkedAuthor = new URLSearchParams(window.location.search).get("author");
+if (linkedAuthor) search.value = linkedAuthor;
 
 // Match accented names and journal abbreviations with or without punctuation.
 function normalize(text) {
@@ -38,7 +40,9 @@ function indexArticle(article) {
   const preprint = article.querySelector('a[href*="arxiv.org/abs/"], a[href*="doi.org/10.48550/"]');
   const identifiers = normalize([doi, preprint ? preprint.href : ""].join(" "));
   const text = normalize([...header, journal].join(" "));
-  return { article, journal, identifiers, text };
+  // Only published entries have a citation record and a full author byline.
+  const authors = links ? header[1].trim().split(", ") : [];
+  return { article, journal, identifiers, text, authors };
 }
 
 const groups = Array.from(document.querySelectorAll(".publication-group"), (section) => {
@@ -49,6 +53,7 @@ const groups = Array.from(document.querySelectorAll(".publication-group"), (sect
 });
 
 function makeMatcher(value) {
+  if (linkedAuthor) return ({ authors }) => authors.includes(linkedAuthor);
   const input = value
     .trim()
     .replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, "")
@@ -80,10 +85,22 @@ function updateResults() {
   status.classList.toggle("sr-only", clear.hidden);
 }
 
+function clearAuthorLink() {
+  if (!linkedAuthor) return;
+  linkedAuthor = null;
+  const url = new URL(window.location.href);
+  url.searchParams.delete("author");
+  history.replaceState(history.state, "", url);
+}
+
 filters.addEventListener("submit", (event) => event.preventDefault());
-search.addEventListener("input", updateResults);
+search.addEventListener("input", () => {
+  clearAuthorLink();
+  updateResults();
+});
 year.addEventListener("change", updateResults);
 clear.addEventListener("click", () => {
+  clearAuthorLink();
   filters.reset();
   updateResults();
   search.focus();

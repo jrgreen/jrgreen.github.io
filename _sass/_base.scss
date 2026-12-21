@@ -269,9 +269,13 @@ $home-column-width: 800px;
   }
 }
 
+.home-news-title,
+.home-archive-link {
+  text-align: center;
+}
+
 .home-news-title {
   margin-top: 1rem;
-  text-align: center;
 
   @media (min-width: 576px) {
     margin-top: 1.5rem;
@@ -457,6 +461,7 @@ $home-column-width: 800px;
 // Profile
 
 .team-member {
+  scroll-margin-top: 66px;
   display: flex;
   align-items: center;
   gap: clamp(0.75rem, 2vw, 1rem);

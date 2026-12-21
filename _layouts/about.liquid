@@ -53,6 +53,7 @@ layout: default
           </h2>
           {% assign visible_highlights = highlight_pins | plus: sample_size %}
           {% include research_highlights.liquid items=highlights heading="h3" show_dates=true show_icons=true visible=visible_highlights %}
+          <p class="home-archive-link"><a href="{% link _pages/research_highlights.md %}">Browse all research highlights</a></p>
         </section>
       {% endif %}
       {% if announcements.size > 0 %}
@@ -61,6 +62,7 @@ layout: default
         </h2>
         {% assign visible_news = news_pins | plus: sample_size %}
         {% include news.liquid items=announcements visible=visible_news %}
+        <p class="home-archive-link"><a href="{% link _pages/news.md %}">View all news</a></p>
       {% endif %}
       <script>
         (() => {

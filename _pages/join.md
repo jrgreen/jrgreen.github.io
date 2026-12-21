@@ -19,10 +19,10 @@ Students can join our group through three doctoral programs at UMass Boston.
 
 Potential research projects include
 
-- Molecular neuromorphic devices for energy-efficient computing
-- Learning dynamical models from microscopy data
-- Nonequilibrium statistical mechanics of information processing
-- Transient growth of fluctuations in active materials
+- Molecular neuromorphic devices for energy-efficient computing. [Research overview]({% link _pages/research.md %}#research-program)
+- Learning dynamical models from microscopy data. [Can a material accelerate its own assembly?]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
+- Nonequilibrium statistical mechanics of information processing. [What happens when we erase information faster?]({% link _news/what-happens-when-we-erase-information-faster.md %})
+- Transient growth of fluctuations in active materials. [Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
 **How to apply**
 
