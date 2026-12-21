@@ -7,4 +7,4 @@ permalink: /research-highlights/
 ---
 
 {% assign highlights = site.news | where: 'research_highlight', true %}
-{% include research_highlights.liquid items=highlights heading="h2" %}
+{% include research_highlights.liquid items=highlights heading="h2" show_dates=true %}
