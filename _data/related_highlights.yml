@@ -1,0 +1,14 @@
+# Use highlight_paper keys. Keep the two links for each story reciprocal.
+# Chemically active materials
+zeinalvand2026nanoscale: [ueon2026fluctuations, hurst2024cryoem]
+ueon2026fluctuations: [zeinalvand2026nanoscale, gibson2024observing]
+gibson2024observing: [ueon2026fluctuations, hurst2024cryoem]
+hurst2024cryoem: [zeinalvand2026nanoscale, gibson2024observing]
+
+# Thermodynamic speed limits
+chen2026violation: [ghosal2025dissipation, das2024maximum]
+ghosal2025dissipation: [chen2026violation, nicholson2018geometry]
+das2024maximum: [chen2026violation, das2023chaos]
+das2023chaos: [das2024maximum, nicholson2020uncertainty]
+nicholson2020uncertainty: [das2023chaos, nicholson2018geometry]
+nicholson2018geometry: [ghosal2025dissipation, nicholson2020uncertainty]

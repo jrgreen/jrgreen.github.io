@@ -92,6 +92,10 @@ layout: default
       | where_exp: 'item', 'item.url != page.url'
       | reverse
     %}
+    {% assign related_papers = site.data.related_highlights[page.highlight_paper] %}
+    {% if related_papers %}
+      {% assign related_highlights = related_highlights | where_exp: 'item', 'related_papers contains item.highlight_paper' %}
+    {% endif %}
     {% if related_highlights.size > 0 %}
       <section class="mt-4" aria-labelledby="related-highlights">
         <h2 id="related-highlights">Related highlights</h2>
