@@ -42,7 +42,7 @@ layout: default
           <h2 class="home-news-title" id="research-highlights">
             <a href="{{ '/research-highlights/' | relative_url }}" style="color: inherit">Research highlights</a>
           </h2>
-          {% include research_highlights.liquid items=highlights heading="h3" %}
+          {% include research_highlights.liquid items=highlights heading="h3" show_dates=true %}
         </section>
       {% endif %}
       {% if announcements.size > 0 %}

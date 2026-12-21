@@ -278,6 +278,35 @@ $home-column-width: 800px;
   }
 }
 
+.home-highlights {
+  time {
+    display: block;
+    font-weight: bold;
+    color: $grey-900;
+
+    html[data-theme="dark"] & {
+      color: $white-color;
+    }
+  }
+
+  @media (min-width: 576px) {
+    // Match the date column and cell padding of the News table.
+    li {
+      display: grid;
+      grid-template-columns: 20% minmax(0, 1fr);
+      align-items: baseline;
+
+      > * {
+        padding: 0 0.3rem;
+      }
+    }
+
+    p {
+      grid-column: 2;
+    }
+  }
+}
+
 @media screen {
   @supports (mask-image: url("")) {
     html:not([data-theme="dark"]) .group-wordmark {
