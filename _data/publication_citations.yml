@@ -109,6 +109,26 @@ ghosal2025dissipation:
   full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.7.L012078/fulltext"
   full_text_label: "Open access (PDF)"
   arxiv: "2406.05333"
+  # A stable slug opts this record into a standalone abstract page.
+  slug: "dissipation-rates-from-experimental-uncertainty"
+  published_on: "2025-03-24"
+  journal_label: "Phys. Rev. Res. (Letter)"
+  description: "Aishani Ghosal and Jason R. Green use measurable fluctuations to estimate heat and entropy production rates in systems driven away from equilibrium."
+  summary: >-
+    Reparameterizing the speed limit set by the Fisher information, we show how to infer dissipation rates from directly
+    observable quantities without an analytically solvable model or full time-dependent probability distribution.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Active matter and driven systems exhibit statistical fluctuations in density and particle positions that are an
+    indirect indicator of dissipation across length and time scales. Here, we quantitatively relate these fluctuations to a
+    thermodynamic speed limit that constrains the rates of heat and entropy production in nonequilibrium processes.
+    By reparametrizing the speed limit set by the Fisher information, we show how to infer these dissipation
+    rates from directly observable or controllable quantities. This approach can use available experimental data
+    as input and avoid the need for analytically solvable microscopic models or full time-dependent probability
+    distributions. The heat rate we predict agrees with experimental measurements for a pulled Brownian particle
+    and a microtubule active gel, which validates the approach and suggests potential for the design of experiments.
 
 das2025spectral:
   title: "Spectral bounds on the entropy flow rate and Lyapunov exponents in differentiable dynamical systems"

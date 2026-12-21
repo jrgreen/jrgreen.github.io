@@ -40,8 +40,30 @@
 {% endif %}
 {% assign meta_description = meta_description | default: site.description %}
 <title>{{ meta_title | escape_once }}</title>
-<meta name="author" content="{{ author_name }}">
+<meta name="author" content="{{ page.meta_author | default: author_name | escape_once }}">
 <meta name="description" content="{{ meta_description | escape_once }}">
+{% if page.publication_key %}
+  {% assign paper = site.data.publication_citations[page.publication_key] %}
+  {% assign pages = paper.pages | split: '-' %}
+  <meta name="citation_title" content="{{ paper.title | escape }}">
+  {% for author in page.scholarly_article.author %}
+    <meta name="citation_author" content="{{ author.name | escape }}">
+  {% endfor %}
+  <meta name="citation_publication_date" content="{{ paper.published_on | replace: '-', '/' }}">
+  <meta name="citation_journal_title" content="{{ paper.journal | escape }}">
+  <meta name="citation_volume" content="{{ paper.volume | escape }}">
+  {% if paper.issue %}
+    <meta name="citation_issue" content="{{ paper.issue | escape }}">
+  {% endif %}
+  <meta name="citation_firstpage" content="{{ pages.first | escape }}">
+  {% if pages.size > 1 %}
+    <meta name="citation_lastpage" content="{{ pages.last | escape }}">
+  {% endif %}
+  <meta name="citation_doi" content="{{ paper.doi | escape }}">
+  <script type="application/ld+json">
+    {{ page.scholarly_article | jsonify | replace: '<', '\u003c' }}
+  </script>
+{% endif %}
 {% if page.keywords or site.keywords %}
   <meta name="keywords" content="{% if page.keywords %}{{ page.keywords }}{% else %}{{ site.keywords }}{% endif %}">
 {% endif %}
@@ -64,7 +86,7 @@
   {% endif %}
   <!-- OpenGraph -->
   <meta property="og:site_name" content="{{ site_name | escape_once }}">
-  <meta property="og:type" content="{% if is_blog_post or page.collection == 'news' %}article{% else %}website{% endif %}">
+  <meta property="og:type" content="{% if is_blog_post or page.collection == 'news' or page.publication_key %}article{% else %}website{% endif %}">
   <meta property="og:title" content="{{ meta_title | escape_once }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta property="og:description" content="{{ meta_description | escape_once }}">

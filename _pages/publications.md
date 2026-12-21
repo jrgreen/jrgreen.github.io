@@ -173,15 +173,8 @@ Complexity in surfaces due to compositional self-organization generates a thermo
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1103/PhysRevResearch.7.L012078">Dissipation rates from experimental uncertainty</a></h3>
-      <p>Aishani Ghosal, Jason R. Green</p>
-      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2025</strong> 7 (1) L012078</p>
-    </header>
+    {% include publication_header.liquid key="ghosal2025dissipation" %}
     {% include publication_links.liquid key="ghosal2025dissipation" %}
-{% details Summary %}
-Reparameterizing the speed limit set by the Fisher information, we show how to infer dissipation rates from directly observable quantities without an analytically solvable model or full time-dependent probability distribution.
-{% enddetails %}
   </article>
 
   <article>

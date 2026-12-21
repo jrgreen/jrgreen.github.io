@@ -150,12 +150,8 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevResearch.7.L012078">Dissipation rates from experimental uncertainty</a></h3>
-      <p>Aishani Ghosal, Jason R. Green</p>
-      <p><em>Phys. Rev. Res. (Letter)</em> <strong>2025</strong> 7 (1) L012078</p>
-    </header>
-    <p><a href="https://arxiv.org/abs/2406.05333" target="_blank">arXiv</a></p>
+    {% include publication_header.liquid key="ghosal2025dissipation" %}
+    {% include publication_links.liquid key="ghosal2025dissipation" compact=true %}
   </article>
 
   <article>
