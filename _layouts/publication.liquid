@@ -11,6 +11,13 @@ layout: default
       <br>
       <a href="https://doi.org/{{ paper.doi | escape }}">doi:{{ paper.doi | escape }}</a>
     </p>
+    {% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
+    {% for highlight in highlights %}
+      <p>
+        <strong>Research highlight</strong><br>
+        <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
+      </p>
+    {% endfor %}
   </header>
   {% if paper.correction_of %}
     {% assign original = site.data.publication_citations[paper.correction_of] %}
