@@ -384,6 +384,30 @@ $home-column-width: 800px;
 
 // Profile
 
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1rem);
+
+  .team-portrait {
+    flex: 0 0 20%;
+  }
+
+  .team-bio {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  figure,
+  p:last-child {
+    margin: 0;
+  }
+
+  p:not(:last-child) {
+    margin-bottom: 0.5rem;
+  }
+}
+
 .team-member-name {
   color: var(--global-theme-color);
 }
