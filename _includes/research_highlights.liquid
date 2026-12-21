@@ -1,7 +1,10 @@
-<ul class="list-unstyled">
+<ul class="list-unstyled{% if include.show_dates %} home-highlights{% endif %}">
   {% for highlight in include.items reversed %}
     {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
     <li class="mb-3">
+      {% if include.show_dates %}
+        <time datetime="{{ highlight.date | date: '%Y-%m-%d' }}">{{ highlight.date | date: '%b %d, %Y' }}</time>
+      {% endif %}
       <{{ include.heading }} class="h5 mb-1">
         <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
       </{{ include.heading }}>
@@ -9,7 +12,11 @@
         <p class="mb-0">
           {{ highlight.highlight_summary | escape }}
           {% if paper %}
-            {% capture citation %}<em style="color: inherit">{{ paper.journal | escape }}</em>,&nbsp;{{ paper.year }}{% endcapture %}
+            {% assign highlight_year = highlight.date | date: '%Y' | plus: 0 %}
+            {% capture citation -%}
+              <em style="color: inherit">{{ paper.journal | escape }}</em>
+              {%- unless include.show_dates and highlight_year == paper.year %},&nbsp;{{ paper.year }}{% endunless %}
+            {%- endcapture %}
             {% if paper.abstract_url %}
               (<a
                 href="{{ paper.abstract_url | relative_url }}"
