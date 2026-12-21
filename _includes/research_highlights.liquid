@@ -1,7 +1,12 @@
 <ul class="list-unstyled{% if include.show_dates %} home-highlights{% endif %}">
   {% for highlight in include.items reversed %}
     {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
-    <li class="mb-3">
+    <li
+      class="mb-3"
+      {% if include.visible and forloop.index > include.visible %}
+        hidden
+      {% endif %}
+    >
       {% if include.show_dates %}
         <time datetime="{{ highlight.date | date: '%Y-%m-%d' }}">{{ highlight.date | date: '%b %d, %Y' }}</time>
       {% endif %}

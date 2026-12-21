@@ -2,6 +2,7 @@
 layout: post
 title: "Can thermodynamics tell us when a machine learning model is wrong?"
 date: 2026-05-28 09:00:00-0400
+pin: true
 research_highlight: true
 highlight_topic: thermodynamic-speed-limits
 highlight_paper: chen2026violation
