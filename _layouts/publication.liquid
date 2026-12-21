@@ -4,7 +4,7 @@ layout: default
 {% assign paper = site.data.publication_citations[page.publication_key] %}
 <article class="mx-auto" style="max-width: 46rem">
   <header>
-    <h1 class="h2">{{ paper.title | escape }}</h1>
+    <h1 class="h2">{{ page.title | escape }}</h1>
     <p class="mb-1">{{ paper.byline | escape }}</p>
     <p>
       <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
@@ -12,8 +12,22 @@ layout: default
       <a href="https://doi.org/{{ paper.doi | escape }}">doi:{{ paper.doi | escape }}</a>
     </p>
   </header>
-  <h2 class="h4 mt-4">Abstract</h2>
-  <p>{{ paper.abstract | escape }}</p>
+  {% if paper.correction_of %}
+    {% assign original = site.data.publication_citations[paper.correction_of] %}
+    <p>{{ paper.description | escape }}</p>
+    <p>
+      <a href="{{ original.abstract_url | relative_url }}">Read the original article ({{ original.year }})</a>
+    </p>
+  {% else %}
+    <h2 class="h4 mt-4">Abstract</h2>
+    <p>{{ paper.abstract | escape }}</p>
+    {% if paper.correction %}
+      {% assign correction = site.data.publication_citations[paper.correction] %}
+      <p>
+        <a href="{{ correction.abstract_url | relative_url }}">Read the correction ({{ correction.year }})</a>
+      </p>
+    {% endif %}
+  {% endif %}
   {% include publication_links.liquid key=page.publication_key %}
   {% if paper.abstract_license %}
     <p class="small">

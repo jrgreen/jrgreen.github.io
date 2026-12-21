@@ -8,12 +8,20 @@ module PublicationCitations
     priority :normal
 
     def generate(site)
-      site.data.fetch("publication_citations").each do |key, paper|
+      papers = site.data.fetch("publication_citations")
+      papers.each do |key, paper|
         slug = paper["slug"]
         next unless slug
 
         raise "Invalid publication slug for #{key}" unless /\A[a-z0-9]+(-[a-z0-9]+)*\z/.match?(slug)
-        raise "Missing abstract for #{key}" if paper.fetch("abstract").strip.empty?
+        if paper["correction_of"]
+          original = papers.fetch(paper["correction_of"])
+          raise "Missing original article page for #{key}" unless original["slug"]
+
+          original["correction"] = key
+        elsif paper.fetch("abstract").strip.empty?
+          raise "Missing abstract for #{key}"
+        end
         raise "Inconsistent publication date for #{key}" unless Date.iso8601(paper.fetch("published_on")).year == paper.fetch("year")
 
         if paper["first_published_on"] && Date.iso8601(paper["first_published_on"]) > Date.iso8601(paper["published_on"])
@@ -32,7 +40,7 @@ module PublicationCitations
           "layout" => "publication",
           "publication_key" => key,
           "permalink" => path,
-          "title" => paper.fetch("title"),
+          "title" => paper["correction_of"] ? paper.fetch("list_title") : paper.fetch("title"),
           "meta_author" => paper["byline"],
           "meta_description" => paper.fetch("description"),
           "scholarly_article" => schema(paper, names, "#{site.config['url']}#{site.config['baseurl']}#{path}")
@@ -60,9 +68,10 @@ module PublicationCitations
         "isPartOf" => container,
         "pagination" => paper.fetch("pages"),
         "identifier" => "https://doi.org/#{paper.fetch('doi')}",
-        "abstract" => paper.fetch("abstract"),
+        "genre" => paper["correction_of"] ? "Correction" : nil,
+        "abstract" => paper["abstract"],
         "description" => paper.fetch("description")
-      }
+      }.compact
     end
   end
 end

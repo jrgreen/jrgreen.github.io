@@ -4,7 +4,11 @@
 {% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
 <p class="publication-links">
   {% if abstract_url and page.publication_key != include.key %}
-    <a href="{{ abstract_url | relative_url }}" aria-label="Abstract for {{ label }}">Abstract</a>
+    {% assign link_text = 'Abstract' %}
+    {% if paper.correction_of %}
+      {% assign link_text = 'Correction' %}
+    {% endif %}
+    <a href="{{ abstract_url | relative_url }}" aria-label="{{ link_text }} for {{ label }}">{{ link_text }}</a>
     {%- if paper.arxiv or include.compact != true %}&nbsp;·{% endif %}
   {% endif %}
   {% if paper.full_text and include.compact != true %}
