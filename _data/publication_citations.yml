@@ -174,6 +174,24 @@ sahbani2025contraction:
   full_text: "https://par.nsf.gov/servlets/purl/10595838"
   full_text_label: "Full text (PDF)"
   arxiv: "2502.09361"
+  slug: "phase-space-contraction-rate-for-classical-mixed-states"
+  published_on: "2025-05-22"
+  journal_label: "Phys. Rev. E"
+  description: >-
+    A classical density matrix connects the contraction of an ensemble of dissipative trajectories to entropy flow in
+    nonequilibrium steady states.
+  abstract_credit: "© 2025 American Physical Society."
+  abstract: >-
+    Physical systems with nonreciprocal or dissipative forces evolve according to a generalization of Liouville’s
+    equation that accounts for the expansion and contraction of phase space volume. Here we connect geometric
+    descriptions of these non-Hamiltonian dynamics to a recently established classical density matrix theory. In this
+    theory, the evolution of a “maximally mixed” classical density matrix is related to the well-known phase space
+    contraction rate that, when ensemble averaged, is the rate of entropy exchange with the surroundings. We extend the
+    definition of mixed states to include statistical and mechanical components, describing both the deformations of
+    local phase space regions and the evolution of ensembles within them. As a result, the equation of motion for this
+    mixed state represents the rate of contraction for an ensemble of dissipative trajectories. Recognizing this
+    density matrix as a covariance matrix, its contraction rate is another measure of entropy flow characterizing
+    nonequilibrium steady states.
 
 martin2025kauzmann:
   title: "Avoiding the Kauzmann Paradox via Interface-Driven Divergence in States"
@@ -188,6 +206,37 @@ martin2025kauzmann:
   pages: "e202502197"
   doi: "10.1002/anie.202502197"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124449/"
+  slug: "avoiding-the-kauzmann-paradox-via-interface-driven-divergence-in-states"
+  published_on: "2025-03-31"
+  journal_label: "Angew. Chem. Int. Ed."
+  list_title: "Avoiding the Kauzmann paradox via interface-driven divergence in states"
+  list_commas: true
+  description: >-
+    Experiments on supercooled metal particles and thermodynamic models show how an interfacial state can avert the
+    Kauzmann entropy paradox.
+  abstract_license:
+    label: "CC BY-NC-ND 4.0"
+    url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  abstract: >-
+    Kauzmann paradox (KP) suggests that deeply supercooled liquids can have a lower entropy than the corresponding
+    crystalline solids. While this entropy catastrophe has been thoroughly studied via equilibrium thermodynamics, the
+    solidification process occurs far-from-equilibrium. By analyzing this process experimentally and theoretically, we
+    show that surface chemical speciation (oxidation-driven generation and self-organization of different species of
+    the alloy components) in core-shell particles (CSPs) can perturb the entropy production to an extent that a
+    continuum equilibrium phase transition is not possible. Speciation of the surface causes divergence of associated
+    stress vectors that generate nonequilibrium fluxes and frustrates homogeneous nucleation hence deep undercooling.
+    The asymmetry of the speciation-derived surface tensor skews the minimum entropy production criterion. We analyze a
+    set of nonequilibrium models, one showing and one averting the entropy catastrophe. Applying thermodynamic speed
+    limits to these models, we show that the KP takes another form. Deviations from the speed limit diverge the
+    configurational entropy of the glass, but adding an interfacial state avoids the entropy catastrophe with
+    significantly large supercooling.
+  summary: >-
+    Complexity in surfaces due to compositional self-organization generates a thermodynamic stress tensor that
+    stretches the phase landscape, realizing previously inaccessible relaxation pathways. This surface driven control
+    over thermodynamic speed limit and momentum creates a potential resolution for the Kauzmann paradox through
+    divergence in entropy. More information can be found in the Research article by Martin Thuo, Andrew Martin, and
+    Jason R. Green (e202502197).
+  cover: "https://doi.org/10.1002/anie.202509577"
 
 ghosal2025dissipation:
   title: "Dissipation rates from experimental uncertainty"
@@ -237,6 +286,27 @@ das2025spectral:
   doi: "10.1088/1751-8121/ad8f06"
   full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/ad8f06"
   arxiv: "2501.04485"
+  slug: "spectral-bounds-on-the-entropy-flow-rate-and-lyapunov-exponents-in-differentiable-dynamical-systems"
+  published_on: "2025-01-06"
+  journal_label: "J. Phys. A: Math. Theor."
+  description: >-
+    Spectral properties of the local stability matrix bound entropy flow in thermostatted systems and constrain the
+    electrical conductivity of charged particles.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Some microscopic dynamics are also macroscopically irreversible, dissipating energy and producing entropy. For
+    many-particle systems interacting with deterministic thermostats, the rate of thermodynamic entropy dissipated to
+    the environment is the average rate at which phase space contracts. Here, we use this identity and the properties
+    of a classical density matrix to derive upper and lower bounds on the entropy flow rate from the spectral
+    properties of the local stability matrix. These bounds are an extension of more fundamental bounds on the Lyapunov
+    exponents and phase space contraction rate of continuous-time dynamical systems. They are maximal and minimal rates
+    of entropy production, heat transfer, and transport coefficients set by the underlying dynamics of the system and
+    deterministic thermostat. Because these limits on the macroscopic dissipation derive from the density matrix and
+    the local stability matrix, they are numerically computable from the molecular dynamics. As an illustration, we
+    show that these bounds are on the electrical conductivity for a system of charged particles subject to an electric
+    field.
 
 das2024maximum:
   title: "Maximum speed of dissipation"
