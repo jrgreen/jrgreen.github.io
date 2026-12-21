@@ -81,6 +81,8 @@ We have made several advances to develop the theory needed to design materials o
 
 Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
 
+[When fluctuations help materials assemble]({% link _news/when-fluctuations-help-materials-assemble.md %})
+
 <div class="publication-group">
   <article>
     <header>

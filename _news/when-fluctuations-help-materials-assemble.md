@@ -1,7 +1,7 @@
 ---
 layout: post
 title: When fluctuations help materials assemble
-date: 2026-12-21 09:00:00-0500
+date: 2026-03-18 09:00:00-0400
 inline: false
 related_posts: false
 ---
