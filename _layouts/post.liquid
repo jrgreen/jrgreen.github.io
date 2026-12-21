@@ -77,8 +77,13 @@ layout: default
     </div>
   </article>
 
-  {% if page.research_highlight %}
-    {% assign related_highlights = site.news | where: 'research_highlight', true | where_exp: 'item', 'item.url != page.url' | reverse %}
+  {% if page.research_highlight and page.highlight_topic %}
+    {% assign related_highlights = site.news
+      | where: 'research_highlight', true
+      | where: 'highlight_topic', page.highlight_topic
+      | where_exp: 'item', 'item.url != page.url'
+      | reverse
+    %}
     {% if related_highlights.size > 0 %}
       <section class="mt-4" aria-labelledby="related-highlights">
         <h2 id="related-highlights">Related highlights</h2>
