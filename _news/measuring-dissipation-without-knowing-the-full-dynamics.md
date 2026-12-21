@@ -3,6 +3,7 @@ layout: post
 title: "Speed limits allow us to measure dissipation without knowing the full dynamics"
 date: 2025-03-24 09:00:00-0400
 research_highlight: true
+highlight_topic: thermodynamic-speed-limits
 highlight_paper: ghosal2025dissipation
 highlight_summary: The fluctuations observed in an experiment can reveal how rapidly a physical system dissipates energy, even when its microscopic dynamics are unknown.
 inline: false

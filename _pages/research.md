@@ -96,6 +96,8 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 #### Research highlights from our group
 
+[Why do some droplets burst while others shrink?]({% link _news/why-do-some-droplets-burst-while-others-shrink.md %})
+
 [Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
 #### Selected publications
