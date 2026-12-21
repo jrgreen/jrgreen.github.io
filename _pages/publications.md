@@ -293,48 +293,28 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2017">2017</h2>
 
   <article>
-    <header>
-      <h3><a href="http://dx.doi.org/10.1039/C7CP04572G" target="_blank">Nonexponential kinetics of ion pair dissociation in electrofreezing water</a></h3>
-      <p>Mohammad Alaghemandi, Volkmar Koller, and Jason R. Green</p>
-      <p><em>Phys. Chem. Chem. Phys.</em> <strong>2017</strong> 19 (38) p. 26396-26402</p>
-    </header>
+    {% include publication_header.liquid key="alaghemandi2017nonexponential" %}
     {% include publication_links.liquid key="alaghemandi2017nonexponential" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.119.115502" target="_blank">Self-averaging fluctuations in the chaoticity of simple fluids</a></h3>
-      <p>Moupriya Das, Jason R. Green</p>
-      <p><em>Phys. Rev. Lett.</em> <strong>2017</strong> 119 (11), 115502</p>
-    </header>
+    {% include publication_header.liquid key="das2017averaging" %}
     {% include publication_links.liquid key="das2017averaging" %}
-    <p><strong><em>Featured on </em></strong><a href="http://physicsbuzz.physicscentral.com/2017/10/quantifying-chaos-to-understand-liquids.html" target="_blank"><strong><em>Physics Buzz</em></strong></a></p>
+    <p><strong><em>Featured on </em></strong><a href="https://web.archive.org/web/20171024185725/http://physicsbuzz.physicscentral.com:80/2017/10/quantifying-chaos-to-understand-liquids.html" target="_blank"><strong><em>Physics Buzz</em></strong></a></p>
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://aip.scitation.org/doi/full/10.1063/1.4994265" target="_blank">Nonequilibrium phase coexistence and criticality near the second explosion limit of hydrogen combustion</a></h3>
-      <p>Lucas B. Newcomb, Mohammad Alaghemandi, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2017</strong> 147 (3), 034108</p>
-    </header>
+    {% include publication_header.liquid key="newcomb2017coexistence" %}
     {% include publication_links.liquid key="newcomb2017coexistence" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.acs.org/doi/abs/10.1021/acs.jpca.7b00249" target="_blank">Ignition in an atomistic model of hydrogen oxidation</a></h3>
-      <p>Mohammad Alaghemandi, Lucas B. Newcomb, Jason R. Green</p>
-      <p><em>J. Phys. Chem. A</em> <strong>2017</strong> 121 (8) p. 1686-1692</p>
-    </header>
+    {% include publication_header.liquid key="alaghemandi2017ignition" %}
     {% include publication_links.liquid key="alaghemandi2017ignition" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://link.aps.org/doi/10.1103/PhysRevE.95.022102" target="_blank">Extensivity and additivity of the Kolmogorov-Sinai entropy for simple fluids</a></h3>
-      <p>Moupriya Das, Anthony B. Costa, Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2017</strong> 95 (2) 022102</p>
-    </header>
+    {% include publication_header.liquid key="das2017extensivity" %}
     {% include publication_links.liquid key="das2017extensivity" %}
   </article>
 </section>
@@ -343,20 +323,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2016">2016</h2>
 
   <article>
-    <header>
-      <h3><a href="http://scitation.aip.org/content/aip/journal/jcp/145/8/10.1063/1.4961485" target="_blank">Learning the mechanisms of chemical disequilibria</a></h3>
-      <p>Schuyler B. Nicholson, Mohammad Alaghemandi, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2016</strong> 145 (8) 084112</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2016mechanisms" %}
     {% include publication_links.liquid key="nicholson2016mechanisms" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.rsc.org/en/content/articlelanding/2015/cp/c5cp05125h#!divAbstract" target="_blank">Reactive symbol sequences for a model of hydrogen combustion</a></h3>
-      <p>Mohammad Alaghemandi, Jason R. Green</p>
-      <p><em>Phys. Chem. Chem. Phys.</em> <strong>2016</strong> 18 (4), p. 2810-2817</p>
-    </header>
+    {% include publication_header.liquid key="alaghemandi2016reactive" %}
     {% include publication_links.liquid key="alaghemandi2016reactive" %}
   </article>
 </section>
