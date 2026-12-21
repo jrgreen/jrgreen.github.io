@@ -3,6 +3,8 @@ layout: post
 title: "Highlight: How fast can a physical system dissipate energy?"
 date: 2024-05-10 09:00:00-0400
 research_highlight: true
+highlight_paper: das2024maximum
+highlight_summary: The microscopic dynamics of classical many-particle systems impose fundamental limits on the speed of irreversible processes.
 inline: false
 related_posts: false
 ---
