@@ -6,7 +6,7 @@ layout: page
     <h2>{{ group.title }}</h2>
     {% for profile in group.profiles %}
       <hr>
-      <article class="team-member">
+      <article class="team-member" id="{{ profile.name | slugify }}">
         {% if profile.image %}
           {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
           {% assign profile_alt = '' %}
@@ -31,6 +31,17 @@ layout: page
           {% if profile.content %}
             {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
             {{ profile_content | markdownify }}
+          {% endif %}
+          {% if profile.all_publications %}
+            <p><a href="{% link _pages/publications.md %}">All publications</a></p>
+          {% elsif profile.publication_name %}
+            <p>
+              <a
+                href="{% link _pages/publications.md %}?author={{ profile.publication_name | url_encode }}"
+                aria-label="Publications with our group by {{ profile.name | escape }}"
+                >Publications with our group</a
+              >
+            </p>
           {% endif %}
         </div>
       </article>
