@@ -2,6 +2,7 @@
 layout: distill
 permalink: /research/
 title: Research
+compact_byline: true
 compact_publication_authors: true
 meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
 nav: true
@@ -12,7 +13,7 @@ authors:
   - name: Jason R. Green
     url: "https://jasonrgreen.net"
     affiliations:
-      name: UMB
+      name: UMass Boston
 
 toc:
   - name: Research program
@@ -20,6 +21,33 @@ toc:
   - name: Thermodynamic speed limits on dissipation
 
 _styles: |
+  d-title .compact-byline {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 0;
+  }
+
+  d-title .compact-byline a {
+    color: var(--global-theme-color);
+  }
+
+  .compact-byline span {
+    display: inline-block;
+  }
+
+  @media (min-width: 576px) {
+    .compact-byline span::before {
+      content: "·";
+      margin-inline: 0.25em 0.5em;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .compact-byline span {
+      display: block;
+    }
+  }
+
   /* Keep the contents links inside Distill's left column on smaller laptops. */
   @media (min-width: 1025px) {
     d-article d-contents {
@@ -55,7 +83,7 @@ _styles: |
         opacity: 0.225;
       }
 
-      d-byline, d-article {
+      d-article {
         border-image: linear-gradient(to left, transparent calc(50% - 455px), var(--global-divider-color) calc(50% - 335px)) 1;
       }
     }
@@ -87,7 +115,7 @@ Can we control energy and information on the nanoscale to create new materials w
     </div>
 </div>
 <div class="caption">
-LPTEM image from Gibson et al.
+LPTEM image from <a href="{% link _news/can-a-material-accelerate-its-own-assembly.md %}">Gibson et al.</a>
 </div>
 
 We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
