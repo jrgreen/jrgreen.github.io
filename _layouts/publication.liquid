@@ -31,7 +31,7 @@ layout: default
     </p>
   {% endif %}
   {% if paper.summary %}
-    <h2 class="h4 mt-4">Summary</h2>
+    <h2 class="h4 mt-4">{{ paper.summary_label | default: 'Summary' | escape }}</h2>
     <p>{{ paper.summary | escape }}</p>
     {% if paper.cover %}
       <p class="small">

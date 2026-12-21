@@ -163,20 +163,12 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://www.nature.com/articles/s41567-020-0981-y" target="_blank">Time-information uncertainty relations in thermodynamics</a></h3>
-      <p>{% include publication_byline.liquid key="nicholson2020uncertainty" %}</p>
-      <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
-    </header>
-    {% include publication_links.liquid key="nicholson2020uncertainty" compact=true abstract_fallback="https://www.nature.com/articles/s41567-020-0981-y#Abs1" %}
+    {% include publication_header.liquid key="nicholson2020uncertainty" %}
+    {% include publication_links.liquid key="nicholson2020uncertainty" compact=true %}
   </article>
 
   <article>
-    <header>
-      <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevE.98.032106" target="_blank">Nonequilibrium uncertainty principle from information geometry</a></h3>
-      <p>{% include publication_byline.liquid key="nicholson2018geometry" %}</p>
-      <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
-    </header>
-    {% include publication_links.liquid key="nicholson2018geometry" compact=true abstract_fallback="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.98.032106" %}
+    {% include publication_header.liquid key="nicholson2018geometry" %}
+    {% include publication_links.liquid key="nicholson2018geometry" compact=true %}
   </article>
 </div>

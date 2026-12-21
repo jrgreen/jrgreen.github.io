@@ -204,59 +204,28 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2022">2022</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/5.0125479" target="_blank">Optimizing dynamical functions for speed with stochastic paths</a></h3>
-      <p>Rebecca A. Bone, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2022</strong> 157 (22) 224101</p>
-    </header>
+    {% include publication_header.liquid key="bone2022optimizing" %}
     {% include publication_links.liquid key="bone2022optimizing" %}
-    <p><a href="https://doi.org/10.5281/zenodo.6823319">Supporting code: <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823319.svg" alt="DOI 10.5281/zenodo.6823319"></a></p>
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.106.054151" target="_blank">Stochastic paths controlling speed and dissipation</a></h3>
-      <p>Rebecca A. Bone, Daniel J. Sharpe, David J. Wales, Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2022</strong> 106 (5) 054151</p>
-    </header>
+    {% include publication_header.liquid key="bone2022paths" %}
     {% include publication_links.liquid key="bone2022paths" %}
-    <p><a href="https://doi.org/10.5281/zenodo.6823402">Supporting code: <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.6823402.svg" alt="DOI 10.5281/zenodo.6823402"></a></p>
-{% details Summary %}
-Thermodynamic intuition suggests that fast, irreversible processes will dissipate more energy and entropy than slow, quasistatic processes connecting the same initial and final states. Here, we show that this intuition does not necessarily hold for stochastic processes when there are strong nonequilibrium currents.
-{% enddetails %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1063/5.0106714" target="_blank">Dynamic scaling of stochastic thermodynamic observables for chemical reactions at and away from equilibrium</a></h3>
-      <p>Shrabani Mondal, Jonah S. Greenberg, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2022</strong> 157 (19) 194105</p>
-    </header>
+    {% include publication_header.liquid key="mondal2022scaling" %}
     {% include publication_links.liquid key="mondal2022scaling" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://link.aps.org/doi/10.1103/PhysRevE.106.054135" target="_blank">Density matrix formulation of dynamical systems</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2022</strong> 106 (5) 054135</p>
-    </header>
+    {% include publication_header.liquid key="das2022density" %}
     {% include publication_links.liquid key="das2022density" %}
-{% details Summary %}
-We derive a theory for any classical dynamical system that is analogous to the density matrix formulation of quantum mechanics. Defining states in terms of a classical density matrix leads to generalizations of Liouville's theorem and Liouville's equation, establishing an alternative computationally-tractable foundation for nonequilibrium statistical mechanics.
-{% enddetails %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://journals.aps.org/prx/abstract/10.1103/PhysRevX.12.011038">Unifying quantum and classical speed limits on observables</a></h3>
-      <p>Luis Pedro García-Pintos, Schuyler B. Nicholson, Jason R. Green, Adolfo del Campo, Alexey V. Gorshkov</p>
-      <p><em>Phys. Rev. X</em> <strong>2022</strong> 12 (1) 011038</p>
-    </header>
+    {% include publication_header.liquid key="garciapintos2022unifying" %}
     {% include publication_links.liquid key="garciapintos2022unifying" %}
-{% details Summary %}
-We derive a bound on the speed with which observables of open quantum systems evolve. It divides into Mandelstam and Tamm's original time-energy uncertainty relation and a time-information uncertainty relation recently derived for classical systems, generalizing both to open quantum systems.
-{% enddetails %}
   </article>
 </section>
 
@@ -264,32 +233,17 @@ We derive a bound on the speed with which observables of open quantum systems ev
   <h2 id="2020">2020</h2>
 
   <article>
-    <header>
-      <h3><a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.2.043059" target="_blank">Non-normality and non-monotonic dynamics in complex reaction networks</a></h3>
-      <p>Zachary G. Nicolaou, Takashi Nishikawa, Schuyler B. Nicholson, Jason R. Green, Adilson E. Motter</p>
-      <p><em>Phys. Rev. Res.</em> <strong>2020</strong> 2 (4) 043059</p>
-    </header>
+    {% include publication_header.liquid key="nicolaou2020nonnormality" %}
     {% include publication_links.liquid key="nicolaou2020nonnormality" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://www.nature.com/articles/s41567-020-0981-y" target="_blank">Time-information uncertainty relations in thermodynamics</a></h3>
-      <p>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green</p>
-      <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2020uncertainty" %}
     {% include publication_links.liquid key="nicholson2020uncertainty" %}
-{% details Summary %}
-Editor summary: “A time–information uncertainty relation in thermodynamics has been derived, analogous to the time-energy uncertainty relation in quantum mechanics, imposing limits on the speed of energy and entropy exchange between a system and external reservoirs."
-{% enddetails %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://pubs.acs.org/doi/10.1021/acs.jpca.0c02734">Benchmarking the performance of the ReaxFF reactive force field on hydrogen combustion systems</a></h3>
-      <p>Luke W. Bertels, Lucas B. Newcomb, Mohammad Alaghemandi, Jason R. Green, Martin Head-Gordon</p>
-      <p><em>J. Phys. Chem. A</em> <strong>2020</strong> 124 (27) p.5631–5645</p>
-    </header>
+    {% include publication_header.liquid key="bertels2020reaxff" %}
     {% include publication_links.liquid key="bertels2020reaxff" %}
   </article>
 </section>
@@ -328,11 +282,7 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
   <h2 id="2018">2018</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1103/PhysRevE.98.032106" target="_blank">Nonequilibrium uncertainty principle from information geometry</a></h3>
-      <p>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2018geometry" %}
     {% include publication_links.liquid key="nicholson2018geometry" %}
   </article>
 

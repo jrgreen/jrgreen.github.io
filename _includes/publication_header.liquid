@@ -1,4 +1,5 @@
 {% assign paper = site.data.publication_citations[include.key] %}
+{% assign doi_url = paper.doi_base | default: 'https://doi.org/' | append: paper.doi %}
 {% assign list_title = paper.list_title | default: paper.title %}
 {% if paper.list_sentence_case %}
   {% assign list_title = list_title | capitalize %}
@@ -9,7 +10,7 @@
 {% endif %}
 <header>
   <h3 class="mt-0">
-    <a href="{{ paper.doi_base | default: 'https://doi.org/' | append: paper.doi | escape }}">{{ list_title | escape }}</a>
+    <a href="{{ paper.article_url | default: doi_url | escape }}">{{ list_title | escape }}</a>
   </h3>
   <p>{% include publication_byline.liquid key=include.key %}</p>
   <p>
