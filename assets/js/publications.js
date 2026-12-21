@@ -54,3 +54,36 @@ clear.addEventListener("click", () => {
 });
 updateResults();
 filters.hidden = false;
+
+// Decorate existing links without changing their text, accessible names, or tab order.
+function academicon(name) {
+  const icon = document.createElement("i");
+  icon.classList.add("ai", name);
+  icon.setAttribute("aria-hidden", "true");
+  return icon;
+}
+
+const resourceIcons = new Map([
+  ["arXiv", "ai-arxiv"],
+  ["ORCID", "ai-orcid"],
+  ["Open access", "ai-open-access"],
+  ["Open access (PDF)", "ai-open-access"],
+]);
+for (const link of document.querySelectorAll("#main-content p a")) {
+  const icon = resourceIcons.get(link.textContent.trim());
+  if (!icon) continue;
+  link.classList.add("publication-resource");
+  link.prepend(academicon(icon));
+}
+
+// Only published papers have a DOI mark. Keep it off a line of its own on narrow screens.
+for (const link of document.querySelectorAll(".publication-group > h2:not(#manuscripts) ~ article h3 a")) {
+  const text = link.lastChild;
+  if (text?.nodeType !== Node.TEXT_NODE) continue;
+  const start = text.data.search(/\S+\s*$/);
+  if (start < 0) continue;
+  const end = document.createElement("span");
+  end.className = "publication-title-end";
+  end.append(text.splitText(start), academicon("ai-doi"));
+  link.append(end);
+}

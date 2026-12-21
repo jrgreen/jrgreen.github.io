@@ -7,6 +7,38 @@ nav: true
 nav_order: 2
 
 _styles: |
+  /* Keep each Academicon with its label, or the last word of the paper title. */
+  .publication-resource, .publication-title-end {
+    white-space: nowrap;
+  }
+
+  .publication-title-end {
+    color: inherit;
+    font: inherit;
+  }
+
+  .publication-resource .ai {
+    margin-inline-end: 0.22em;
+    font-size: 1.04em;
+    vertical-align: -0.092em;
+  }
+
+  .publication-resource .ai-arxiv {
+    font-size: 1.08em;
+    vertical-align: -0.098em;
+  }
+
+  .publication-resource .ai-open-access {
+    margin-inline-end: 0.2em;
+    font-size: 1.19em;
+  }
+
+  .publication-title-end .ai-doi {
+    margin-inline-start: 0.32em;
+    font-size: 0.78em;
+    vertical-align: -0.008em;
+  }
+
   /* Keep the Lennard-Jones fluid outside the publication list and controls. */
   @media screen and (min-width: 1200px) and (min-height: 560px) {
     @supports (mask-composite: intersect) {
