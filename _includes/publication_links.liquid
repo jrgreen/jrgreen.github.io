@@ -18,7 +18,13 @@
     {% endif %}
   {% endif %}
   {% if paper.full_text and include.compact != true %}
-    <a href="{{ paper.full_text | escape }}">{{ paper.full_text_label | default: 'Open access' }}</a>&nbsp;·
+    {% comment %}Repository PDF addresses often end in an identifier rather than a file extension.{% endcomment %}
+    {% assign resource = 'article' %}
+    {% if paper.full_text_label contains '(PDF)' %}
+      {% assign resource = 'pdf' %}
+    {% endif %}
+    <a href="{{ paper.full_text | escape }}" data-publication-resource="{{ resource }}">{{ paper.full_text_label | default: 'Open access' }}</a
+    >&nbsp;·
   {% endif %}
   {% if paper.arxiv %}
     <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>
@@ -29,8 +35,16 @@
   {% endif %}
   {% unless include.compact %}
     <span class="text-nowrap">
-      <a href="{{ citation | append: '.bib' | relative_url }}" download aria-label="Download BibTeX for {{ label }}">BibTeX</a>&nbsp;·
-      <a href="{{ citation | append: '.ris' | relative_url }}" download aria-label="Download RIS for {{ label }}">RIS</a>
+      <a
+        href="{{ citation | append: '.bib' | relative_url }}"
+        download
+        data-publication-resource="bibtex"
+        aria-label="Download BibTeX for {{ label }}"
+        >BibTeX</a
+      >&nbsp;·
+      <a href="{{ citation | append: '.ris' | relative_url }}" download data-publication-resource="ris" aria-label="Download RIS for {{ label }}"
+        >RIS</a
+      >
     </span>
   {% endunless %}
 </p>

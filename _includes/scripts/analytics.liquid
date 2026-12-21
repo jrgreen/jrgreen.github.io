@@ -9,6 +9,37 @@
     gtag('js', new Date());
     gtag('config', '{{ site.google_analytics }}');
   </script>
+  {% if page.publication_key %}
+    {% assign publication_source = 'publication' %}
+  {% elsif page.research_highlight %}
+    {% assign publication_source = 'highlight' %}
+  {% elsif page.permalink == '/publications/' %}
+    {% assign publication_source = 'publications' %}
+  {% elsif page.permalink == '/research/' %}
+    {% assign publication_source = 'research' %}
+  {% endif %}
+  {% if publication_source %}
+    <script>
+      function trackPublicationClick(event) {
+        if (event.defaultPrevented || event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
+        const link = event.target.closest('a[data-publication-resource]');
+        if (!link || typeof window.gtag !== 'function') return;
+        const paper = link.closest('[data-doi]');
+        if (!paper || !paper.dataset.doi) return;
+
+        window.gtag('event', 'publication_click', {
+          paper_doi: paper.dataset.doi,
+          resource_type: link.dataset.publicationResource,
+          source_page: '{{ publication_source }}',
+          // Omit search terms and filters from the standard GA4 fields for this event.
+          page_location: location.origin + location.pathname,
+          page_referrer: document.referrer.split(/[?#]/)[0],
+        });
+      }
+      document.addEventListener('click', trackPublicationClick);
+      document.addEventListener('auxclick', trackPublicationClick);
+    </script>
+  {% endif %}
 {% endif %}
 {% if site.enable_cronitor_analytics %}
   <!-- Cronitor RUM -->

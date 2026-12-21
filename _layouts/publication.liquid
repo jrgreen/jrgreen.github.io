@@ -2,14 +2,14 @@
 layout: default
 ---
 {% assign paper = site.data.publication_citations[page.publication_key] %}
-<article class="mx-auto" style="max-width: 46rem">
+<article class="mx-auto" style="max-width: 46rem" data-doi="{{ paper.doi | escape }}">
   <header>
     <h1 class="h2">{{ page.title | escape }}</h1>
     <p class="mb-1">{{ paper.byline | escape }}</p>
     <p>
       <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
       <br>
-      <a href="https://doi.org/{{ paper.doi | escape }}">doi:{{ paper.doi | escape }}</a>
+      <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">doi:{{ paper.doi | escape }}</a>
     </p>
     {% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
     {% for highlight in highlights %}
@@ -38,13 +38,14 @@ layout: default
   {% include publication_links.liquid key=page.publication_key %}
   {% if paper.abstract_license %}
     <p class="small">
-      Abstract by {{ paper.byline | escape }}. Reproduced from the <a href="https://doi.org/{{ paper.doi | escape }}">published article</a> under
+      Abstract by {{ paper.byline | escape }}. Reproduced from the
+      <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">published article</a> under
       <a href="{{ paper.abstract_license.url | escape }}">{{ paper.abstract_license.label | escape }}</a>.
     </p>
   {% elsif paper.abstract_credit %}
     <p class="small">
       Abstract reproduced from
-      <a href="https://doi.org/{{ paper.doi | escape }}">
+      <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">
         {{- paper.journal_label | escape }}
         {{ paper.volume }}, {{ paper.pages }} ({{ paper.year }})</a
       >.
