@@ -8,12 +8,16 @@
 {% if paper.list_commas %}
   {% assign comma = ',' %}
 {% endif %}
+{% capture byline %}{% include publication_byline.liquid key=include.key %}{% endcapture %}
 <header>
   <h3 class="mt-0">
     <a href="{{ paper.article_url | default: doi_url | escape }}">{{ list_title | escape }}</a>
   </h3>
-  <p>{% include publication_byline.liquid key=include.key %}</p>
+  {% unless page.compact_publication_authors %}
+    <p>{{ byline | strip }}</p>
+  {% endunless %}
   <p>
+    {% if page.compact_publication_authors %}{{ byline | strip }}, {% endif %}
     <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong>{{ comma }}
     {{ paper.volume -}}
     {% if paper.issue %} ({{ paper.issue }}){% endif -%}
