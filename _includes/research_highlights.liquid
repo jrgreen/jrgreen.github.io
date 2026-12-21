@@ -1,4 +1,4 @@
-<ul class="list-unstyled{% if include.show_dates %} home-highlights{% endif %}">
+<ul class="list-unstyled{% if include.show_dates %} home-highlights{% endif %}{% if include.show_icons %} illustrated-highlights{% endif %}">
   {% for highlight in include.items reversed %}
     {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
     <li
@@ -8,7 +8,19 @@
       {% endif %}
     >
       {% if include.show_dates %}
-        <time datetime="{{ highlight.date | date: '%Y-%m-%d' }}">{{ highlight.date | date: '%b %d, %Y' }}</time>
+        {% assign highlight_icon = site.data.highlight_icons[highlight.highlight_paper] %}
+        <time datetime="{{ highlight.date | date: '%Y-%m-%d' }}">
+          {{ highlight.date | date: '%b %d, %Y' }}
+          {% if include.show_icons and highlight_icon %}
+            <img
+              class="highlight-icon"
+              src="{{ highlight_icon | prepend: '/assets/img/highlights/' | append: '.svg' | relative_url }}"
+              width="32"
+              height="32"
+              alt=""
+            >
+          {% endif %}
+        </time>
       {% endif %}
       <{{ include.heading }} class="h5 mb-1">
         <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
