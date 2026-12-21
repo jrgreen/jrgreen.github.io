@@ -130,7 +130,7 @@ We have shown that thermodynamic speed limits constrain the rates of energy and 
 For example, let $$\dot{Q}$$ denote the rate of heat flow and $$\Delta\epsilon$$ the standard deviation of the system’s energy. The normalized heat flow rate satisfies
 
 <!-- prettier-ignore -->
-<div class="overflow-auto">
+<div>
 \begin{equation}
 \tau_{Q}^{-1} := \frac{|\dot{Q}|}{\Delta\epsilon} \leq \sqrt{I_F} =: \tau^{-1}.
 \end{equation}
@@ -145,6 +145,8 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 #### Research highlights from our group
 
 [Highlight: Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
+
+[Highlight: Measuring dissipation without knowing the full dynamics]({% link _news/measuring-dissipation-without-knowing-the-full-dynamics.md %})
 
 [Highlight: How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
 
