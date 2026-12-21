@@ -153,7 +153,7 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
       <p>Aishani Ghosal, Jason R. Green</p>
       <p><em>Phys. Rev. Res. (Letter)</em> <strong>2025</strong> 7 (1) L012078</p>
     </header>
-    <p><a href="https://doi.org/10.48550/arXiv.2406.05333" target="_blank">arXiv</a></p>
+    <p><a href="https://arxiv.org/abs/2406.05333" target="_blank">arXiv</a></p>
   </article>
 
   <article>
