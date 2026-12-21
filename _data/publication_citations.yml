@@ -1620,6 +1620,23 @@ green2009vectors:
   doi: "10.1103/PhysRevE.80.066205"
   full_text: "https://www-wales.ch.cam.ac.uk/Telluride.papers/526.%20Green%2CJJ%20PRE%2710%20copy.pdf"
   full_text_label: "Full text (PDF)"
+  slug: "space-time-properties-of-gram-schmidt-vectors-in-classical-hamiltonian-evolution"
+  published_on: "2009-12-14"
+  journal_label: "Phys. Rev. E"
+  description: >-
+    Simulations of a three-atom Lennard-Jones cluster reveal where the most unstable directions localize and how
+    the onset of ergodicity varies across phase space.
+  abstract_credit: "© 2009 American Physical Society."
+  abstract: >-
+    Not all tangent space directions play equivalent roles in the local chaotic motions of classical Hamiltonian
+    many-body systems. These directions are numerically represented by basis sets of mutually orthogonal
+    Gram-Schmidt vectors, whose statistical properties may depend on the chosen phase space-time domain of a
+    trajectory. We examine the degree of stability and localization of Gram-Schmidt vector sets simulated with
+    trajectories of a model three-atom Lennard-Jones cluster. Distributions of finite-time Lyapunov exponent and
+    inverse participation ratio spectra formed from short-time histories reveal that ergodicity begins to emerge
+    on different time scales for trajectories spanning different phase-space regions, in a narrow range of total
+    energy and history length. Over a range of history lengths, the most localized directions were typically the
+    most unstable and corresponded to atomic configurations near potential landscape saddles.
 
 gologan2005ions:
   title: "Ion/surface reactions and ion soft-landing"
@@ -1635,6 +1652,32 @@ gologan2005ions:
   issue: "7"
   pages: "1490-1500"
   doi: "10.1039/B418056A"
+  slug: "ion-surface-reactions-and-ion-soft-landing"
+  published_on: "2005-04-07"
+  first_published_on: "2005-02-08"
+  journal_label: "Phys. Chem. Chem. Phys."
+  description: >-
+    This review examines how molecular ions fragment, change charge or land intact on a surface, and how soft
+    landing can preserve protein activity.
+  abstract_credit: "© 2005 The Owner Societies."
+  abstract: >-
+    Ion/surface collision phenomena in the hyperthermal collision energy regime (1–100 eV) are reviewed, with
+    emphasis on chemical processes associated with the impact of small organic and biological ions at
+    functionalized self-assembled monolayer surfaces. Inelastic collisions can lead to excitation of the
+    projectile ion and can result in fragmentation, a process known as surface-induced dissociation which is
+    useful in chemical analysis using tandem mass spectrometry. Changes in charge can accompany ion/surface
+    collisions and those associated with a change in polarity (positive to negative ions or vice versa) are an
+    attractive method for ion structural characterization and isomer differentiation. The surface-induced charge
+    inversion of nitrobenzene and other substituted aromatics is discussed. Reactive collisions occurring
+    between gaseous ions and surfaces depend on the chemical nature of the collision partners. These reactions
+    can be used for selected chemical modifications of surfaces as well as for surface analysis. Particular
+    emphasis is given here to ion soft-landing, another type of ion/surface interaction, in which the projectile
+    ion is landed intact at the surface, either as the corresponding neutral molecule or, interestingly but less
+    commonly, in the form of the ion itself. The ion soft-landing experiment allows for preparative mass
+    spectrometry; for example the preparation of pure biological compounds by using the mass spectrometer as a
+    separation device. After separation, the mass-selected ions are collected by soft-landing, at different
+    spatial points in an array. If the experiment is performed using a suitable liquid medium, in the case of
+    some proteins at least, biological activity is retained.
 
 green2005correction:
   title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
@@ -1648,6 +1691,14 @@ green2005correction:
   pages: "11338"
   doi: "10.1021/jp058296o"
   note: "Correction to the 2004 article (DOI 10.1021/jp046228g)"
+  slug: "correction-to-inverse-heavy-atom-kinetic-isotope-effects-in-chloroalkanes"
+  published_on: "2005-12-15"
+  first_published_on: "2005-12-08"
+  journal_label: "J. Phys. Chem. A"
+  list_title: "Correction to “Inverse heavy-atom kinetic isotope effects in chloroalkanes”"
+  correction_of: "green2004inverse"
+  description: >-
+    The 2005 correction supplies the numbered references missing from the original 2004 article.
 
 green2004inverse:
   title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
@@ -1660,6 +1711,35 @@ green2004inverse:
   issue: "46"
   pages: "10039-10043"
   doi: "10.1021/jp046228g"
+  slug: "inverse-heavy-atom-kinetic-isotope-effects-in-chloroalkanes"
+  published_on: "2004-11-18"
+  first_published_on: "2004-10-26"
+  journal_label: "J. Phys. Chem. A"
+  list_sentence_case: true
+  description: >-
+    Tandem mass spectrometry reveals an unusually strong preference for loss of the heavier chlorine isotope
+    when the chloride adduct of chloroform dissociates.
+  abstract_credit: "© 2004 American Chemical Society."
+  abstract: >-
+    Intramolecular heavy-atom kinetic isotope effects (KIEs) are reported for reactions of some gas-phase ions
+    relevant to atmospheric chemistry. The anionic complexes carbon tetrachloride/Cl⁻, chloroform/Cl⁻, and
+    methylene chloride/Cl⁻ (CHₙCl₅₋ₙ⁻; n = 0–2) were generated by various ionization methods and subjected to
+    single-stage and tandem mass spectrometric analysis in a variety of instruments. Strongly pressure
+    dependent, anomalous chloride abundances were observed in single-stage mass spectra under self-chemical
+    ionization conditions for CHCl₄⁻ and CCl₅⁻ in a triple quadrupole and for CHCl₄⁻ in a quadrupole ion trap.
+    Further examination of these complexes in triple quadrupole MS/MS experiments confirmed the presence of an
+    unusually large inverse kinetic isotope effect. We suggest that the selective loss of ³⁷Cl⁻ is simply due to
+    the difference in centrifugal barriers associated with the competitive reaction channels leading to the two
+    chloride isotopes. This effect is greatly magnified near the threshold for dissociation, and an extreme
+    value of an inverse kinetic isotope effect (0.026 ± 0.01) is displayed by the isotopomeric chloride adduct
+    of chloroform, CH³⁵Cl₃³⁷Cl⁻, under single-collision conditions with xenon at 27 eV lab collision energy. The
+    methylene chloride adduct, CH₂³⁵Cl₂³⁷Cl⁻, had a KIE close to unity (0.90 ± 0.05), and the carbon
+    tetrachloride adduct displayed no apparent KIE, under these same conditions. Remarkably, in addition to the
+    heavy-atom KIEs for chlorinated chloroform, (i) substantial H/D isotope effects are associated with chloride
+    loss, (ii) the chlorine KIE values are strongly dependent on the particular isotopomer selected for
+    examination, and (iii) the chlorine KIE for CHCl₄⁻ is not monotonic with collision energy. In sum, the
+    results are indicative of a complex potential energy surface and of a mixture of dissociating structures or
+    independent dissociation channels of the precursor.
 
 cooks2004collisions:
   title: "Collisions of organic ions at surfaces"
@@ -1672,3 +1752,21 @@ cooks2004collisions:
   volume: "231-232"
   pages: "13-21"
   doi: "10.1016/j.apsusc.2004.03.017"
+  slug: "collisions-of-organic-ions-at-surfaces"
+  published_on: "2004-06-15"
+  first_published_on: "2004-05-25"
+  journal_label: "Appl. Surf. Sci."
+  description: >-
+    This review traces how the energy of an ion striking a surface affects fragmentation, chemical reactions and
+    the deposition of intact proteins in arrays.
+  abstract_credit: "© 2004 Elsevier B.V. All rights reserved."
+  abstract: >-
+    Historical experiments in molecular (organic) secondary ion mass spectrometry (SIMS) at keV energies are
+    reviewed, including the first matrix experiments and the introduction of key mechanistic concepts. The paper
+    deals principally with the newer topic of ion/surface collisions at lower energies (hyperthermal energies,
+    1–100 eV). Chemically relevant processes occurring in this regime include surface-induced dissociation (SID)
+    as a means of activating and fragmenting organic ions, chemical sputtering used for surface analysis,
+    reactive collisions as a means of surface chemical modifications, and ion soft-landing at surfaces which
+    amongst other things allows preparative mass spectrometry. Fundamentals of great interest include studies of
+    energy partitioning during inelastic collisions and non-statistical dissociation mechanisms. Unique
+    applications of ion/surface collisions include the creation of protein arrays by ion soft-landing.

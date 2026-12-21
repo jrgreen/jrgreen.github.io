@@ -392,11 +392,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2009">2009</h2>
 
   <article>
-    <header>
-      <h3><a href="http://link.aps.org/doi/10.1103/PhysRevE.80.066205" target="_blank">Space-time properties of Gram-Schmidt vectors in classical Hamiltonian evolution</a></h3>
-      <p>Jason R. Green, Julius Jellinek, R. Stephen Berry</p>
-      <p><em>Phys. Rev. E</em> <strong>2009</strong> 80 (6) 066205</p>
-    </header>
+    {% include publication_header.liquid key="green2009vectors" %}
     {% include publication_links.liquid key="green2009vectors" %}
   </article>
 </section>
@@ -405,20 +401,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2005">2005</h2>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.rsc.org/en/Content/ArticleLanding/2005/CP/b418056a" target="_blank">Ion/surface reactions and ion soft-landing</a></h3>
-      <p>Bogdan Gologan, Jason R. Green, Jormarie Alvarez, Julia Laskin, R. Graham Cooks</p>
-      <p><em>Phys. Chem. Chem. Phys.</em> <strong>2005</strong> 7 p. 1490-1500</p>
-    </header>
+    {% include publication_header.liquid key="gologan2005ions" %}
     {% include publication_links.liquid key="gologan2005ions" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1021/jp058296o" target="_blank">Correction to “Inverse heavy-atom kinetic isotope effects in chloroalkanes”</a></h3>
-      <p>Jason R. Green, R. Graham Cooks</p>
-      <p><em>J. Phys. Chem. A</em> <strong>2005</strong> 109 (49) p. 11338</p>
-    </header>
+    {% include publication_header.liquid key="green2005correction" %}
     {% include publication_links.liquid key="green2005correction" %}
   </article>
 </section>
@@ -427,20 +415,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2004">2004</h2>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.acs.org/doi/abs/10.1021/jp046228g" target="_blank">Inverse heavy-atom kinetic isotope effects in chloroalkanes</a></h3>
-      <p>Jason R. Green, R. Graham Cooks</p>
-      <p><em>J. Phys. Chem. A</em> <strong>2004</strong> 108 (46) p. 10039-10043</p>
-    </header>
+    {% include publication_header.liquid key="green2004inverse" %}
     {% include publication_links.liquid key="green2004inverse" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://dx.doi.org/10.1016/j.apsusc.2004.03.017" target="_blank">Collisions of organic ions at surfaces</a></h3>
-      <p>R. Graham Cooks, Sung-Chan Jo, Jason R. Green</p>
-      <p><em>Appl. Surf. Sci.</em> <strong>2004</strong> 231-232 p. 13-21</p>
-    </header>
+    {% include publication_header.liquid key="cooks2004collisions" %}
     {% include publication_links.liquid key="cooks2004collisions" %}
   </article>
 </section>
