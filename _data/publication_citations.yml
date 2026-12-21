@@ -13,6 +13,25 @@ chen2026violation:
   pages: "035035"
   doi: "10.1088/2632-2153/ae6eb8"
   full_text: "https://iopscience.iop.org/article/10.1088/2632-2153/ae6eb8"
+  slug: "violation-of-thermodynamic-speed-limits-as-a-criterion-for-physical-model-selection"
+  published_on: "2026-05-28"
+  journal_label: "Mach. Learn.: Sci. Technol."
+  description: >-
+    Apparent violations of thermodynamic speed limits reveal when a model learned from data leaves out inertia or
+    active motion.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Machine learning algorithms are now being used to automate the discovery of physical equations from measurement
+    data. However, under or overfitting the dynamics can lead to model misspecification and unreliable predictions.
+    Here we show that thermodynamic speed limits–fundamental bounds on the rates of heat, entropy, and other
+    observables–provide a diagnostic: if essential dynamics are omitted, observable speeds can appear to exceed the
+    bound. These apparent violations signal missing physics and a structurally incomplete description of the dynamics.
+    Using an underdamped Langevin oscillator and an active Brownian particle as benchmarks, we prove that neglecting
+    inertia or activity leads to observable rates that exceed the limit, in some cases indefinitely. Because true
+    violations are impossible, speed-limit violations are a criterion for rejecting physically inconsistent
+    representations of nonequilibrium processes.
 
 zeinalvand2026nanoscale:
   title: "Nanoscale Interfacial Organization Governs Maturation and Collapse in Passive versus Active Condensates"
@@ -37,6 +56,25 @@ zeinalvand2026nanoscale:
   issue: "17"
   pages: "17967-17976"
   doi: "10.1021/jacs.6c00997"
+  slug: "nanoscale-interfacial-organization-governs-maturation-and-collapse-in-passive-versus-active-condensates"
+  published_on: "2026-04-24"
+  journal_label: "J. Am. Chem. Soc."
+  list_sentence_case: true
+  description: >-
+    Microscopy and simulations show how nanoscale interfaces stabilize aging peptide condensates and why chemically
+    driven droplets can burst.
+  abstract_credit: "© 2026 American Chemical Society."
+  abstract: >-
+    Peptide-based coacervates are model systems for membraneless organelles and protocells, which are central to
+    understanding intracellular organization and the origins of life. However, their functions rely on nanoscale
+    structural details and dynamics that are poorly understood. Using in situ liquid and cryogenic electron microscopy,
+    optical imaging, and computational modeling, we show how nanoscale reorganization drives distinct behaviors in
+    passive and active peptide condensates. Passive droplets form metastable multiphase intermediates with
+    membrane-like interfaces that stabilize and promote ordering during aging. Under active driving forces, these
+    interfaces destabilize, triggering spontaneous bursting. Simulations show that bursting occurs when interior
+    chemical conversion outpaces membrane deactivation, causing a rapid collapse. These findings identify the nanoscale
+    interfacial structure and stability as key determinants of condensate maturation and collapse, providing a
+    framework for designing programmable protocells.
 
 das2026volume:
   title: "Phase space volume preserving dynamics for deterministic dynamical systems"
@@ -50,6 +88,29 @@ das2026volume:
   pages: "043120"
   doi: "10.1063/5.0311056"
   arxiv: "2511.04960"
+  slug: "phase-space-volume-preserving-dynamics-for-deterministic-dynamical-systems"
+  published_on: "2026-04-15"
+  journal_label: "Chaos"
+  description: >-
+    A volume-preserving evolution of tangent vectors separates the effects of their alignment from the physical
+    compression of phase space in chaotic systems.
+  abstract_credit: "Published under an exclusive license by AIP Publishing."
+  abstract: >-
+    Infinitesimal volumes stretch and contract as they coevolve with classical phase space trajectories according to
+    linearized dynamics. Unless these tangent-space dynamics are modified, chaotic evolution causes the volume spanned
+    by evolving tangent vectors to collapse. However, this collapse is unphysical and due to their exponential
+    alignment along the most expanding direction, independent of the compressibility of the phase-space volume. Here,
+    we propose an alternative linearized dynamics and rectify the generalized Liouville equation to preserve phase
+    space volume, even for non-Hamiltonian systems. Within a classical density matrix theory, we define the
+    time-evolution operator from the anti-symmetric part of the stability matrix so that phase space volume is time
+    invariant. The operator generates orthogonal transformations without distorting volume elements, providing an
+    invariant measure for dissipative dynamics and an evolution equation for the density matrix akin to the quantum
+    mechanical Liouville–von Neumann equation. The compressibility of volume elements is determined by a nonorthogonal
+    operator made from the symmetric part of the stability matrix. We analyze complete sets of basis vectors for the
+    tangent space dynamics of chaotic systems, which may be dissipative, transient, or driven, without
+    re-orthogonalization of tangent vectors. The linear harmonic oscillator, the Lorenz–Fetter model, and the
+    Hénon–Heiles system demonstrate the computation of the instantaneous Lyapunov exponent spectrum and the local Gibbs
+    entropy flow rate using these bases and show that it is numerically convenient.
 
 ueon2026fluctuations:
   title: "Transiently amplified fluctuations assemble dissipative materials"
@@ -64,6 +125,39 @@ ueon2026fluctuations:
   pages: "e2531136123"
   doi: "10.1073/pnas.2531136123"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/"
+  slug: "transiently-amplified-fluctuations-assemble-dissipative-materials"
+  published_on: "2026-03-18"
+  journal_label: "Proc. Natl. Acad. Sci. USA"
+  description: >-
+    In a model of chemically driven self-assembly, small changes in reagent concentrations can briefly raise the yield
+    of assembled material above its steady-state value.
+  abstract_license:
+    label: "CC BY-NC-ND 4.0"
+    url: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  abstract: >-
+    Chemical reactions assemble supramolecular materials with finite lifetimes, responsiveness to stimuli, and the
+    capacity to self-heal after perturbation. These dynamic behaviors arise from a reaction cycle that switches a
+    molecule between associating and nonassociating states via two independent pathways, each driven by a distinct
+    chemical reagent. Here, we show that this same network architecture can transiently amplify small concentration
+    fluctuations, leading to a pronounced, spontaneous increase in the yield of assembled material. Following a small
+    perturbation in reagent supply, the chemical kinetics do not immediately relax toward a steady state; instead, they
+    initially evolve farther from equilibrium and promote the assembly of thermodynamically unstable products. For a
+    model supramolecular system, this dynamical effect produces a strong transient amplification of assembled material
+    above its steady-state level. By analyzing the conditions for transient growth and its maximum, we find that steady
+    states farther from detailed balance can exhibit stronger amplification and higher transient yields. Although these
+    excursions are short-lived, accumulating experimental evidence suggests that analogous dynamics already occur in
+    chemically active supramolecular materials. The mathematically precise conditions identified here suggest
+    opportunities to amplify fluctuations in the design of responsive materials.
+  summary: >-
+    Materials that assemble through chemical reactions are often designed with the expectation that fluctuations and
+    inhomogeneities will relax toward a steady state, reflecting the equilibrium intuition commonly associated with Le
+    Chatelier’s principle. Here, we show that dissipative chemical networks can instead transiently amplify small
+    concentration fluctuations, spontaneously producing more assembled material than expected from steady-state
+    behavior. This nonequilibrium phenomenon of transient growth lies outside the regime of formal equilibrium
+    thermodynamics and is governed by a precise mathematical condition derived from the linearized dynamics. Our
+    results provide a theoretical foundation for engineering responsive, energy-efficient, and selective soft
+    materials, with implications for synthetic active matter, stimuli-responsive systems, and chemically driven
+    networks that emulate biological adaptability.
 
 sahbani2025contraction:
   title: "Phase-space contraction rate for classical mixed states"

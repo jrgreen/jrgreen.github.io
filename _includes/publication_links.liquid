@@ -3,7 +3,8 @@
 {% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
 <p class="publication-links">
   {% if paper.abstract_url and page.publication_key != include.key %}
-    <a href="{{ paper.abstract_url | relative_url }}" aria-label="Abstract for {{ label }}">Abstract</a>&nbsp;·
+    <a href="{{ paper.abstract_url | relative_url }}" aria-label="Abstract for {{ label }}">Abstract</a>
+    {%- if paper.arxiv or include.compact != true %}&nbsp;·{% endif %}
   {% endif %}
   {% if paper.full_text and include.compact != true %}
     <a href="{{ paper.full_text | escape }}">{{ paper.full_text_label | default: 'Open access' }}</a>&nbsp;·
