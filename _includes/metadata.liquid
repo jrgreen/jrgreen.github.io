@@ -118,7 +118,38 @@
   {% endif %}
 {% endif %}
 
-{% if site.serve_schema_org %}
+{% if page.url == '/' %}
+  {% assign group_url = '/' | absolute_url %}
+  {% assign university_url = 'https://www.umb.edu/' %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ResearchOrganization",
+      "@id": {{ group_url | append: '#research-group' | jsonify }},
+      "name": {{ site_name | jsonify | replace: '<', '\u003c' }},
+      "url": {{ group_url | jsonify }},
+      "description": {{ meta_description | jsonify | replace: '<', '\u003c' }},
+      "parentOrganization": {
+        "@type": "CollegeOrUniversity",
+        "@id": {{ university_url | jsonify }},
+        "name": "University of Massachusetts Boston",
+        "alternateName": "UMass Boston",
+        "url": {{ university_url | jsonify }}
+      },
+      "member": {
+        "@type": "Person",
+        "@id": {{ group_url | append: '#jason-r-green' | jsonify }},
+        "name": {{ author_name | jsonify | replace: '<', '\u003c' }},
+        "jobTitle": "Professor of Chemistry and Physics",
+        "affiliation": { "@id": {{ university_url | jsonify }} },
+        "sameAs": [
+          {% if site.orcid_id %}{{ site.orcid_id | prepend: 'https://orcid.org/' | jsonify | replace: '<', '\u003c' }},{% endif %}
+          "https://www.umb.edu/directory/jasongreen/"
+        ]
+      }
+    }
+  </script>
+{% elsif site.serve_schema_org %}
   <!-- Schema.org -->
   {% comment %} Social links generator for "sameAs schema" {% endcomment %}
   {% assign sameaslinks = '' | split: ',' %}
