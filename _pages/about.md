@@ -18,11 +18,11 @@ news: true # includes a list of news items
 social: true # includes social icons at the bottom of the page
 ---
 
-We study how flows of matter and energy drive the organization, dynamics, and function of molecular systems.
+Our group investigates how flows of matter and energy shape the organization, dynamics, and function of molecular systems.
 
 While we can synthesize a remarkable variety of molecular structures, we have far less control over how they assemble, reorganize, and perform work. Living systems accomplish these tasks by continually consuming energy. How can we design synthetic materials with similar capabilities?
 
-We develop theory and computational methods grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Our research focuses on chemically driven self-assembly, thermodynamic speed limits, and the inference of physical mechanisms from experimental data. See our [research highlights](#research-highlights) below.
+We develop theory and computational methods grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Our research focuses on chemically driven self-assembly, thermodynamic speed limits, and the inference of physical mechanisms from experimental data.
 
 [Explore our research]({% link _pages/research.md %}) · [Publications]({% link _pages/publications.md %})
 
