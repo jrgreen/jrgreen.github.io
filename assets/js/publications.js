@@ -3,8 +3,9 @@ const search = filters.querySelector("input");
 const year = filters.querySelector("select");
 const status = filters.querySelector('[role="status"]');
 const clear = filters.querySelector("button");
-let linkedAuthor = new URLSearchParams(window.location.search).get("author");
-if (linkedAuthor) search.value = linkedAuthor;
+const params = new URLSearchParams(window.location.search);
+let linkedAuthor = params.get("author");
+search.value = linkedAuthor || params.get("q") || "";
 
 // Match accented names and journal abbreviations with or without punctuation.
 function normalize(text) {
@@ -51,6 +52,7 @@ const groups = Array.from(document.querySelectorAll(".publication-group"), (sect
   const entries = Array.from(section.querySelectorAll("article"), indexArticle);
   return { section, label, entries };
 });
+if (groups.some(({ label }) => label === params.get("year"))) year.value = params.get("year");
 
 function makeMatcher(value) {
   if (linkedAuthor) return ({ authors }) => authors.includes(linkedAuthor);
@@ -85,27 +87,31 @@ function updateResults() {
   status.classList.toggle("sr-only", clear.hidden);
 }
 
-function clearAuthorLink() {
-  if (!linkedAuthor) return;
-  linkedAuthor = null;
+// Keep shared searches reproducible without adding a history entry for every keystroke.
+function applyFilters() {
+  updateResults();
   const url = new URL(window.location.href);
-  url.searchParams.delete("author");
-  history.replaceState(history.state, "", url);
+  const values = { author: linkedAuthor, q: linkedAuthor ? "" : search.value.trim(), year: year.value };
+  for (const [key, value] of Object.entries(values)) {
+    if (value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  if (url.href !== window.location.href) history.replaceState(history.state, "", url);
 }
 
 filters.addEventListener("submit", (event) => event.preventDefault());
 search.addEventListener("input", () => {
-  clearAuthorLink();
-  updateResults();
+  linkedAuthor = null;
+  applyFilters();
 });
-year.addEventListener("change", updateResults);
+year.addEventListener("change", applyFilters);
 clear.addEventListener("click", () => {
-  clearAuthorLink();
+  linkedAuthor = null;
   filters.reset();
-  updateResults();
+  applyFilters();
   search.focus();
 });
-updateResults();
+applyFilters();
 filters.hidden = false;
 
 // Decorate existing links without changing their text, accessible names, or tab order.

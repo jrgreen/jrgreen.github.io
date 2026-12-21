@@ -72,9 +72,20 @@
     <main id="main-content" class="post distill" tabindex="-1">
       <d-title>
         <h1>{{ page.title }}</h1>
-        <p>{{ page.description }}</p>
+        {% if page.description %}
+          <p>{{ page.description }}</p>
+        {% endif %}
+        {% if page.compact_byline %}
+          {% assign author = page.authors.first %}
+          <p class="compact-byline">
+            <a href="{{ author.url | escape }}">{{ author.name | escape }}</a>, {{ author.affiliations.name | escape }}
+            <span
+              >Updated <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%B %-d, %Y' }}</time></span
+            >
+          </p>
+        {% endif %}
       </d-title>
-      {% if page.authors %}
+      {% if page.authors and page.compact_byline != true %}
         <d-byline></d-byline>
       {% endif %}
 
