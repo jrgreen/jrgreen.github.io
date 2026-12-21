@@ -278,10 +278,14 @@ $home-column-width: 800px;
   }
 }
 
+.news th[scope="row"],
+.home-highlights time {
+  font-weight: 400;
+}
+
 .home-highlights {
   time {
     display: block;
-    font-weight: bold;
     color: $grey-900;
 
     html[data-theme="dark"] & {
@@ -339,6 +343,22 @@ $home-column-width: 800px;
     margin: 0.45rem auto 0;
     max-width: 100%;
     height: auto;
+  }
+
+  // Keep the icon and date on one line when About stacks the entry.
+  @media (max-width: 575.98px) {
+    .home-navigation + main & time {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      width: auto;
+      margin-bottom: 0.25rem;
+    }
+
+    .home-navigation + main & .highlight-icon {
+      order: -1;
+      margin: 0;
+    }
   }
 }
 
