@@ -942,6 +942,46 @@ das2019critical:
   doi: "10.1038/s41467-019-10040-3"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6517405/"
   arxiv: "1808.03255"
+  slug: "critical-fluctuations-and-slowing-down-of-chaos"
+  published_on: "2019-05-14"
+  journal_label: "Nat. Commun."
+  article_url: "https://www.nature.com/articles/s41467-019-10040-3"
+  description: >-
+    Simulations show that some molecular motions become less sensitive to initial conditions as a fluid approaches its
+    liquid–vapor critical point.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Fluids cooled to the liquid–vapor critical point develop system-spanning fluctuations in density that transform
+    their visual appearance. Despite a rich phenomenology, however, there is not currently an explanation of the
+    mechanical instability in the molecular motion at this critical point. Here, we couple techniques from nonlinear
+    dynamics and statistical physics to analyze the emergence of this singular state. Numerical simulations and
+    analytical models show how the ordering mechanisms of critical dynamics are measurable through the hierarchy of
+    spatiotemporal Lyapunov vectors. A subset of unstable vectors soften near the critical point, with a marked
+    suppression in their characteristic exponents that reflects a weakened sensitivity to initial conditions.
+    Finite-time fluctuations in these exponents exhibit sharply peaked dynamical timescales and power law signatures of
+    the critical dynamics. Collectively, these results are symptomatic of a critical slowing down of chaos that sits at
+    the root of our statistical understanding of the liquid–vapor critical point.
+  editor_summary: >-
+    “It is well known that fluids become opaque at the liquid-vapor critical point, but a description of the underlying
+    mechanical instability is still missing. Das and Green leverage nonlinear dynamics to quantify the role of chaos in
+    the emergence of this critical phenomenon.”
+  summary_label: "Group summary"
+  summary: >-
+    In chemistry and physics, it is well known that cooling a fluid to its liquid-vapor critical point will cause a
+    striking transformation called critical opalescence – at this special set of conditions, the fluid suddenly appears
+    cloudy. The hard-earned explanation for this phenomenon is that as it is cooled, the fluid practices splitting into
+    liquid and gas by forming regions of low and high density. Fluctuations and correlations in these regions grow
+    precipitously to macroscopic length scales and scatter light, making the fluid appear opaque. This statistical
+    description has sufficed for towering advances in statistical physics including universal scaling laws and the
+    powerful theoretical machinery of the renormalization group (for which K. Wilson was awarded the Nobel Prize in
+    1982). Less understood, however, is what impact this critical phenomenon has on the motion of individual molecules.
+    Missing is a complete understanding of the mechanical instability driving the anomalous statistical features of
+    this singular state. That is, we do not currently have an understanding worthy of Gibbs’ name for this program –
+    statistical mechanics. Using theory and computer simulations, we have shed new light on this problem. We have shown
+    that the degree of chaos in the molecular motion is suppressed as the fluid approaches the critical point and
+    begins to practice splitting into liquid and gas.
 
 nicholson2019transient:
   title: "Typical Stochastic Paths in the Transient Assembly of Fibrous Materials"
@@ -955,6 +995,30 @@ nicholson2019transient:
   issue: "22"
   pages: "4792-4802"
   doi: "10.1021/acs.jpcb.9b02811"
+  slug: "typical-stochastic-paths-in-the-transient-assembly-of-fibrous-materials"
+  published_on: "2019-06-06"
+  first_published_on: "2019-05-07"
+  journal_label: "J. Phys. Chem. B"
+  list_sentence_case: true
+  description: >-
+    In a model of a transient hydrogel, fewer than 0.23% of possible assembly paths suffice to reproduce the mean
+    length of the fibers.
+  abstract_credit: "© 2019 American Chemical Society."
+  abstract: >-
+    When chemically fueled, molecular self-assembly can sustain dynamic aggregates of polymeric fibers—hydrogels—with
+    tunable properties. If the fuel supply is finite, the hydrogel is transient, as competing reactions switch
+    molecular subunits between active and inactive states, drive fiber growth and collapse, and dissipate energy.
+    Because the process is away from equilibrium, the structure and mechanical properties can reflect the history of
+    preparation. As a result, the formation of these active materials is not readily susceptible to a statistical
+    treatment in which the configuration and properties of the molecular building blocks specify the resulting material
+    structure. Here, we illustrate a stochastic–thermodynamic and information–theoretic framework for this purpose and
+    apply it to these self-annihilating materials. Among the possible paths, the framework variationally identifies
+    those that are typical—loosely, the minimum number with the majority of the probability. We derive these paths from
+    computer simulations of experimentally-informed stochastic chemical kinetics and a physical kinetics model for the
+    growth of an active hydrogel. The model reproduces features observed by confocal microscopy, including the fiber
+    length, lifetime, and abundance as well as the observation of fast fiber growth and stochastic fiber collapse. The
+    typical mesoscopic paths we extract are less than 0.23% of those possible, but they accurately reproduce material
+    properties such as mean fiber length.
 
 nicholson2018geometry:
   title: "Nonequilibrium uncertainty principle from information geometry"
@@ -998,6 +1062,24 @@ newcomb2018explosion:
   issue: "23"
   pages: "15746-15752"
   doi: "10.1039/C8CP00905H"
+  slug: "explosion-limits-of-hydrogen-oxygen-mixtures-from-nonequilibrium-critical-points"
+  published_on: "2018-06-13"
+  first_published_on: "2018-05-24"
+  journal_label: "Phys. Chem. Chem. Phys."
+  description: >-
+    Simulations of hydrogen oxidation recover all three explosion limits by identifying where a second reactive phase
+    emerges.
+  abstract_credit: "© the Owner Societies 2018."
+  abstract: >-
+    The explosion limits of hydrogen–oxygen mixtures are macroscopic, temperature–pressure boundaries that divide the
+    overall chemistry of hydrogen oxidation into slow-burning and explosive regimes. Here, we demonstrate that it is
+    possible to recover the three chemical explosion limits of H₂/O₂ mixtures from nonequilibrium stochastic
+    trajectories. This demonstration relies on the finding that, in explosive regimes, these trajectories have the
+    quantitative features of a dynamical phase transition. Through computer simulations for both a generic and a
+    reduced model for hydrogen oxidation, we find only one dominant reactive phase at temperatures below the explosion
+    limits. At temperatures above the limits, however, a second phase transiently emerges from the chemistry. By
+    locating the pseudo-critical temperature where two reactive phases are distinguishable, we construct all three
+    explosion-limit boundaries for model hydrogen–oxygen mixtures of finite size.
 
 nicholson2018entrance:
   title: "Entrance and escape dynamics for the typical set"
@@ -1011,6 +1093,27 @@ nicholson2018entrance:
   issue: "1"
   pages: "012146"
   doi: "10.1103/PhysRevE.97.012146"
+  slug: "entrance-and-escape-dynamics-for-the-typical-set"
+  published_on: "2018-01-29"
+  journal_label: "Phys. Rev. E"
+  doi_base: "https://link.aps.org/doi/"
+  description: >-
+    A geometric map calculates the size and probability of the typical set for finite sequences using a number of
+    points that grows linearly with sequence length.
+  abstract_credit: "© 2018 American Physical Society."
+  abstract: >-
+    According to the asymptotic equipartition property, sufficiently long sequences of random variables converge to a
+    set that is typical. While the size and probability of this set are central to information theory and statistical
+    mechanics, they can often only be estimated accurately in the asymptotic limit due to the exponential growth in
+    possible sequences. Here we derive a time-inhomogeneous dynamics that constructs the properties of the typical set
+    for all finite length sequences of independent and identically distributed random variables. These dynamics link
+    the finite properties of the typical set to asymptotic results and allow the typical set to be applied to small and
+    transient systems. The main result is a geometric mapping—the triangle map—relating sequences of random variables
+    of length n to those of length n + 1. We show that the number of points in this map needed to quantify the
+    properties of the typical set grows linearly with sequence length, despite the exponential growth in the number of
+    typical sequences. We illustrate the framework for the Bernoulli process and the Schlögl model for autocatalytic
+    chemical reactions and demonstrate both the convergence to asymptotic limits and the ability to reproduce exact
+    calculations.
 
 nicholson2018sequences:
   title: "Effects of temperature and mass conservation on the typical chemical sequences of hydrogen oxidation"
@@ -1024,6 +1127,27 @@ nicholson2018sequences:
   issue: "4"
   pages: "044102"
   doi: "10.1063/1.5012760"
+  slug: "effects-of-temperature-and-mass-conservation-on-the-typical-chemical-sequences-of-hydrogen-oxidation"
+  published_on: "2018-01-28"
+  first_published_on: "2018-01-22"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    In simulations of hydrogen oxidation, enforcing mass conservation helps identify the chemical sequences most likely
+    to occur at different temperatures.
+  abstract_credit: "Published by AIP Publishing."
+  abstract: >-
+    Macroscopic properties of reacting mixtures are necessary to design synthetic strategies, determine yield, and
+    improve the energy and atom efficiency of many chemical processes. The set of time-ordered sequences of chemical
+    species are one representation of the evolution from reactants to products. However, only a fraction of the
+    possible sequences is typical, having the majority of the joint probability and characterizing the succession of
+    chemical nonequilibrium states. Here, we extend a variational measure of typicality and apply it to atomistic
+    simulations of a model for hydrogen oxidation over a range of temperatures. We demonstrate an information-theoretic
+    methodology to identify typical sequences under the constraints of mass conservation. Including these constraints
+    leads to an improved ability to learn the chemical sequence mechanism from experimentally accessible data. From
+    these typical sequences, we show that two quantities defining the variational typical set of sequences—the joint
+    entropy rate and the topological entropy rate—increase linearly with temperature. These results suggest that, away
+    from explosion limits, data over a narrow range of thermodynamic parameters could be sufficient to extrapolate
+    these typical features of combustion chemistry to other conditions.
 
 alaghemandi2017nonexponential:
   title: "Nonexponential kinetics of ion pair dissociation in electrofreezing water"

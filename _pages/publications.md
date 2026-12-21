@@ -252,27 +252,13 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2019">2019</h2>
 
   <article>
-    <header>
-      <h3><a href="https://www.nature.com/articles/s41467-019-10040-3" target="_blank">Critical fluctuations and slowing down of chaos</a></h3>
-      <p>Moupriya Das, Jason R. Green</p>
-      <p><em>Nat. Commun.</em> <strong>2019</strong> 10 (1) 2155</p>
-    </header>
+    {% include publication_header.liquid key="das2019critical" %}
     {% include publication_links.liquid key="das2019critical" %}
     <!-- It is well known that cooling a fluid to its liquid-vapor critical point will cause a striking transformation -- the fluid will suddenly appear cloudy. But, what happens to the degree of chaos in the molecular motion as the fluid approaches the critical point and begins to practice splitting into liquid and gas? -->
-{% details Editor Summary %}
-"It is well known that fluids become opaque at the liquid-vapor critical point, but a description of the underlying mechanical instability is still missing. Das and Green leverage nonlinear dynamics to quantify the role of chaos in the emergence of this critical phenomenon."
-{% enddetails %}
-{% details Summary %}
-In chemistry and physics, it is well known that cooling a fluid to its liquid-vapor critical point will cause a striking transformation called critical opalescence -- at this special set of conditions, the fluid suddenly appears cloudy. The hard-earned explanation for this phenomenon is that as it is cooled, the fluid practices splitting into liquid and gas by forming regions of low and high density. Fluctuations and correlations in these regions grow precipitously to macroscopic length scales and scatter light, making the fluid appear opaque. This statistical description has sufficed for towering advances in statistical physics including universal scaling laws and the powerful theoretical machinery of the renormalization group (for which K. Wilson was awarded the Nobel Prize in 1982). Less understood, however, is what impact this critical phenomenon has on the motion of individual molecules. Missing is a complete understanding of the mechanical instability driving the anomalous statistical features of this singular state. That is, we do not currently have an understanding worthy of Gibbs' name for this program -- statistical mechanics. Using theory and computer simulations, we have shed new light on this problem. We have shown that the degree of chaos in the molecular motion is suppressed as the fluid approaches the critical point and begins to practice splitting into liquid and gas.
-{% enddetails %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1021/acs.jpcb.9b02811" target="_blank">Typical stochastic paths in the transient assembly of fibrous materials</a></h3>
-      <p>Schuyler B. Nicholson, Rebecca A. Bone, Jason R. Green</p>
-      <p><em>J. Phys. Chem. B</em> <strong>2019</strong> 123 (22) p. 4792-4802</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2019transient" %}
     {% include publication_links.liquid key="nicholson2019transient" %}
     <p><strong><em>Invited submission to the "Deciphering Molecular Complexity in Dynamics and Kinetics - From the Single Molecule to the Single Cell Level" </em></strong><a href="https://pubs.acs.org/page/jpcbfk/vsi/molecular-complexity" target="_blank">issue</a></p>
   </article>
@@ -287,30 +273,18 @@ In chemistry and physics, it is well known that cooling a fluid to its liquid-va
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://pubs.rsc.org/en/content/articlelanding/2018/cp/c8cp00905h#!divAbstract" target="_blank">Explosion limits of hydrogen-oxygen mixtures from nonequilibrium critical points</a></h3>
-      <p>Lucas B. Newcomb, Michael E. Marucci, Jason R. Green</p>
-      <p><em>Phys. Chem. Chem. Phys.</em> <strong>2018</strong> 20 (23) p. 15746-15752</p>
-    </header>
+    {% include publication_header.liquid key="newcomb2018explosion" %}
     {% include publication_links.liquid key="newcomb2018explosion" %}
     <p><strong><em>Selected as a 2018 PCCP HOT Article.</em></strong></p>
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://link.aps.org/doi/10.1103/PhysRevE.97.012146" target="_blank">Entrance and escape dynamics for the typical set</a></h3>
-      <p>Schuyler B. Nicholson, Jonah S. Greenberg, and Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2018</strong> 97 (1) 012146</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2018entrance" %}
     {% include publication_links.liquid key="nicholson2018entrance" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="http://scitation.aip.org/content/aip/journal/jcp/148/4/10.1063/1.5012760" target="_blank">Effects of temperature and mass conservation on the typical chemical sequences of hydrogen oxidation</a></h3>
-      <p>Schuyler B. Nicholson, Mohammad Alaghemandi, Jason R. Green</p>
-      <p><em>J. Chem. Phys.</em> <strong>2018</strong> 148 (4) 044102</p>
-    </header>
+    {% include publication_header.liquid key="nicholson2018sequences" %}
     {% include publication_links.liquid key="nicholson2018sequences" %}
   </article>
 </section>
