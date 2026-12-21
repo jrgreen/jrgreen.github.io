@@ -96,7 +96,7 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 #### Research highlights from our group
 
-[Highlight: Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
+[Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
 #### Selected publications
 
@@ -147,11 +147,11 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 
 #### Research highlights from our group
 
-[Highlight: Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
+[Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
 
-[Highlight: Speed limits allow us to measure dissipation without knowing the full dynamics]({% link _news/measuring-dissipation-without-knowing-the-full-dynamics.md %})
+[Speed limits allow us to measure dissipation without knowing the full dynamics]({% link _news/measuring-dissipation-without-knowing-the-full-dynamics.md %})
 
-[Highlight: How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
+[How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
 
 #### Selected publications
 
