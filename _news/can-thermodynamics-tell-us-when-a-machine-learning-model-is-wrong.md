@@ -25,12 +25,8 @@ An apparent violation provides sufficient grounds for rejecting a proposed model
 
 This distinction opens a route to incorporating fundamental physical constraints into the automated discovery of equations from experimental data.
 
-**Original publication**
+## Original publication
 
-[Violation of thermodynamic speed limits as a criterion for physical model selection](https://doi.org/10.1088/2632-2153/ae6eb8)<br>
-Shiqi Chen, Jason R. Green<br>
-_Mach. Learn.: Sci. Technol._ **2026** 7 (3) 035035
-
-[Open-access article](https://iopscience.iop.org/article/10.1088/2632-2153/ae6eb8)
+{% include highlight_publication.liquid %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).

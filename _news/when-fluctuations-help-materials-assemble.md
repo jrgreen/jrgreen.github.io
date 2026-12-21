@@ -22,12 +22,8 @@ The chemical driving provides a means of controlling this response. By varying t
 
 These findings suggest a design strategy for responsive materials in which fluctuations become a resource for controlling molecular assembly.
 
-**Original publication**
+## Original publication
 
-[Transiently amplified fluctuations assemble dissipative materials](https://doi.org/10.1073/pnas.2531136123)<br>
-Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green<br>
-_Proc. Natl. Acad. Sci. USA_ **2026** 123 (12) e2531136123
-
-[Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/)
+{% include highlight_publication.liquid %}
 
 Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

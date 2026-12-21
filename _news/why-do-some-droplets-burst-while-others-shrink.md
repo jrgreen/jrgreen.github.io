@@ -35,10 +35,6 @@ These findings suggest that controlling the spatial distribution and rates of ch
 
 ## Original publication
 
-[Nanoscale interfacial organization governs maturation and collapse in passive versus active condensates](https://doi.org/10.1021/jacs.6c00997)
-
-Lilian Zeinalvand, Dipankar Barpuzary, Tae Hyun Ueon, Walter B. Lai, Yuanming Song, Zhaoxu Li, Rakia Dhaoui, Nehal S. Idris, Karthik Reddy Peddireddy, Rae M. Robertson-Anderson, Douglas J. Tobias, Zhibin Guan, Jason R. Green, Joseph P. Patterson
-
-_J. Am. Chem. Soc._ **2026** 148 (17) 17967–17976
+{% include highlight_publication.liquid %}
 
 Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

@@ -30,12 +30,8 @@ The simulations also suggested that maintaining an assembled structure may requi
 
 These findings suggest a strategy for designing materials with structures that would ordinarily appear only fleetingly during assembly or disassembly. By controlling the kinetics of competing reactions, we may be able to sustain these structures and exploit their properties.
 
-**Original publication**
+## Original publication
 
-[CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel](https://doi.org/10.1039/D3SC05790A)<br>
-Paul Joshua Hurst, Justin T. Mulvey, Rebecca A. Bone, Serxho Selmani, Redford F. Hudson, Zhibin Guan, Jason R. Green, Joseph P. Patterson<br>
-_Chem. Sci._ **2024** 15 (3) 1106–1116
-
-[Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC10793653/)
+{% include highlight_publication.liquid journal="Chem. Sci." %}
 
 Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

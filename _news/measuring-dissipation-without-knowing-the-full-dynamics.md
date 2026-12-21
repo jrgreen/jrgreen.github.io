@@ -22,12 +22,8 @@ Consider a Brownian particle pulled through a viscous fluid. Its pulling speed, 
 
 The accuracy of these estimates depends on how strongly the measured observables are correlated with the underlying dissipative processes. This dependence suggests a strategy for designing experiments to infer energetic costs from measurements of fluctuations.
 
-**Original publication**
+## Original publication
 
-[Dissipation rates from experimental uncertainty](https://doi.org/10.1103/PhysRevResearch.7.L012078)<br>
-Aishani Ghosal, Jason R. Green<br>
-_Phys. Rev. Research_ **2025** 7 (1) L012078
-
-[Open-access article](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.7.L012078/fulltext)
+{% include highlight_publication.liquid journal="Phys. Rev. Research" %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).

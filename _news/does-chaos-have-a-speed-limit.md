@@ -28,12 +28,8 @@ We investigated these limits in the Lorenz model of fluid convection under condi
 
 These findings reveal a fundamental connection between uncertainty and dynamical instability that extends to both conservative and dissipative systems.
 
-**Original publication**
+## Original publication
 
-[Speed limits on deterministic chaos and dissipation](https://doi.org/10.1103/PhysRevResearch.5.L012016)<br>
-Swetamber Das, Jason R. Green<br>
-_Phys. Rev. Research_ **2023** 5 (1) L012016
-
-[Open-access article](https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.5.L012016/fulltext)
+{% include highlight_publication.liquid journal="Phys. Rev. Research" %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).
