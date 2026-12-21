@@ -468,6 +468,11 @@ $home-column-width: 800px;
 
   .team-portrait {
     flex: 0 0 20%;
+
+    img {
+      aspect-ratio: 1;
+      object-fit: contain;
+    }
   }
 
   .team-bio {

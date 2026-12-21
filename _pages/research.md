@@ -96,7 +96,7 @@ We have made several advances to develop the theory needed to design materials o
 
 Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
 
-#### Research highlights from our group
+#### Research highlights {#research-highlights-from-our-group}
 
 [Why do some droplets burst while others shrink?]({% link _news/why-do-some-droplets-burst-while-others-shrink.md %})
 
@@ -153,7 +153,7 @@ Here, $$I_F$$ is the Fisher information with respect to time. Its square root se
 
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
 
-#### Research highlights from our group
+#### Research highlights {#research-highlights-from-our-group-1}
 
 [Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
 
