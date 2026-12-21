@@ -1,7 +1,11 @@
 {% assign paper = site.data.publication_citations[include.key] %}
-{% assign list_title = paper.title %}
+{% assign list_title = paper.list_title | default: paper.title %}
 {% if paper.list_sentence_case %}
   {% assign list_title = list_title | capitalize %}
+{% endif %}
+{% assign comma = '' %}
+{% if paper.list_commas %}
+  {% assign comma = ',' %}
 {% endif %}
 <header>
   <h3 class="mt-0">
@@ -9,8 +13,10 @@
   </h3>
   <p>{{ paper.byline | escape }}</p>
   <p>
-    <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong> {{ paper.volume -}}
-    {% if paper.issue %} ({{ paper.issue }}){% endif %}
+    <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong>{{ comma }}
+    {{ paper.volume -}}
+    {% if paper.issue %} ({{ paper.issue }}){% endif -%}
+    {{ comma }}
     {% if paper.pages contains '-' %}p. {% endif -%}
     {{ paper.pages }}
   </p>

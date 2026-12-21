@@ -132,25 +132,14 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
   <h2 id="2025">2025</h2>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1103/PhysRevE.111.054130">Phase space contraction rate for classical mixed states</a></h3>
-      <p>Mohamed Sahbani, Swetamber Das, Jason R. Green</p>
-      <p><em>Phys. Rev. E</em> <strong>2025</strong> 111 (5) 054130</p>
-    </header>
+    {% include publication_header.liquid key="sahbani2025contraction" %}
     {% include publication_links.liquid key="sahbani2025contraction" %}
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1002/anie.202502197">Avoiding the Kauzmann paradox via interface-driven divergence in states</a></h3>
-      <p>Andrew Martin, Jason R. Green, Martin M. Thuo</p>
-      <p><em>Angew. Chem. Int. Ed.</em> <strong>2025</strong>, 64 (23), e202502197</p>
-    </header>
+    {% include publication_header.liquid key="martin2025kauzmann" %}
     {% include publication_links.liquid key="martin2025kauzmann" %}
-    <p><a href="https://doi.org/10.1002/anie.202509577">Inside Front Cover</a></p>
-{% details Summary %}
-Complexity in surfaces due to compositional self-organization generates a thermodynamic stress tensor that stretches the phase landscape, realizing previously inaccessible relaxation pathways. This surface driven control over thermodynamic speed limit and momentum creates a potential resolution for the Kauzmann paradox through divergence in entropy. More information can be found in the Research article by Martin Thuo, Andrew Martin, and Jason R. Green (e202502197).
-{% enddetails %}
+    <p><a href="{{ site.data.publication_citations.martin2025kauzmann.cover | escape }}">Inside Front Cover</a></p>
   </article>
 
   <article>
@@ -159,11 +148,7 @@ Complexity in surfaces due to compositional self-organization generates a thermo
   </article>
 
   <article>
-    <header>
-      <h3><a href="https://doi.org/10.1088/1751-8121/ad8f06">Spectral bounds on the entropy flow rate and Lyapunov exponents in differentiable dynamical systems</a></h3>
-      <p>Swetamber Das, Jason R. Green</p>
-      <p><em>J. Phys. A: Math. Theor.</em> <strong>2025</strong> 58 (3) 035003</p>
-    </header>
+    {% include publication_header.liquid key="das2025spectral" %}
     {% include publication_links.liquid key="das2025spectral" %}
   </article>
 </section>
