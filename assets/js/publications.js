@@ -40,8 +40,8 @@ function indexArticle(article) {
   const preprint = article.querySelector('a[href*="arxiv.org/abs/"], a[href*="doi.org/10.48550/"]');
   const identifiers = normalize([doi, preprint ? preprint.href : ""].join(" "));
   const text = normalize([...header, journal].join(" "));
-  // Only published entries have a citation record and a full author byline.
-  const authors = links ? header[1].trim().split(", ") : [];
+  // Both manuscripts and published papers list authors. Ignore equal-contribution marks.
+  const authors = header[1].split(",").map((name) => name.replace(/\*/g, "").trim());
   return { article, journal, identifiers, text, authors };
 }
 
