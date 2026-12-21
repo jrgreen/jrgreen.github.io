@@ -12,7 +12,7 @@
   <h3 class="mt-0">
     <a href="{{ paper.article_url | default: doi_url | escape }}">{{ list_title | escape }}</a>
   </h3>
-  <p>{{ paper.byline | escape }}</p>
+  <p>{% include publication_byline.liquid key=include.key %}</p>
   <p>
     <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong>{{ comma }}
     {{ paper.volume -}}

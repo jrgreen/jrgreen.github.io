@@ -1,0 +1,12 @@
+{% assign entry = site.data.publication_citations[include.key] %}
+{% assign byline = entry.byline %}
+{% if page.compact_publication_authors %}
+  {% assign byline = entry.authors.first | split: ', ' | first %}
+  {% if entry.authors.size == 2 %}
+    {% assign second_author = entry.authors.last | split: ', ' | first %}
+    {% assign byline = byline | append: ' and ' | append: second_author %}
+  {% elsif entry.authors.size > 2 %}
+    {% assign byline = byline | append: ' et al.' %}
+  {% endif %}
+{% endif %}
+{{- byline | escape -}}

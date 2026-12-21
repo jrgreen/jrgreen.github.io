@@ -2,6 +2,7 @@
 layout: distill
 permalink: /research/
 title: Research
+compact_publication_authors: true
 meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
 nav: true
 nav_order: 3
