@@ -14,6 +14,9 @@
     <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>
     {%- unless include.compact %}&nbsp;·{% endunless %}
   {% endif %}
+  {% if paper.code_doi and page.publication_key == include.key %}
+    <a href="https://doi.org/{{ paper.code_doi | escape }}">Supporting code</a>&nbsp;·
+  {% endif %}
   {% unless include.compact %}
     <span class="text-nowrap">
       <a href="{{ citation | append: '.bib' | relative_url }}" download aria-label="Download BibTeX for {{ label }}">BibTeX</a>&nbsp;·
@@ -23,4 +26,11 @@
 </p>
 {% if paper.cover and include.compact != true and page.publication_key != include.key %}
   <p><a href="{{ paper.cover | escape }}">Inside Front Cover</a></p>
+{% endif %}
+{% if paper.code_doi and include.compact != true and page.publication_key != include.key %}
+  <p>
+    <a href="https://doi.org/{{ paper.code_doi | escape }}"
+      >Supporting code: <img src="https://zenodo.org/badge/DOI/{{ paper.code_doi | escape }}.svg" alt="DOI {{ paper.code_doi | escape }}"
+    ></a>
+  </p>
 {% endif %}

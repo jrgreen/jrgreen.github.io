@@ -619,6 +619,28 @@ bone2022optimizing:
   doi: "10.1063/5.0125479"
   full_text: "https://par.nsf.gov/servlets/purl/10440779"
   full_text_label: "Full text (PDF)"
+  slug: "optimizing-dynamical-functions-for-speed-with-stochastic-paths"
+  published_on: "2022-12-08"
+  journal_label: "J. Chem. Phys."
+  code_doi: "10.5281/zenodo.6823319"
+  description: >-
+    Models of clocks, ratchets, replicators and self-assembling systems reveal when faster operation can improve
+    performance while reducing dissipation.
+  abstract_credit: "Published under an exclusive license by AIP Publishing."
+  abstract: >-
+    Living systems are built from microscopic components that function dynamically; they generate work with molecular
+    motors, assemble and disassemble structures such as microtubules, keep time with circadian clocks, and catalyze the
+    replication of DNA. How do we implement these functions in synthetic nanostructured materials to execute them
+    before the onset of dissipative losses? Answering this question requires a quantitative understanding of when we
+    can improve performance and speed while minimizing the dissipative losses associated with operating in a
+    fluctuating environment. Here, we show that there are four modalities for optimizing dynamical functions that can
+    guide the design of nanoscale systems. We analyze Markov models that span the design space: a clock, ratchet,
+    replicator, and self-assembling system. Using stochastic thermodynamics and an exact expression for path
+    probabilities, we classify these models of dynamical functions based on the correlation of speed with dissipation
+    and with the chosen performance metric. We also analyze random networks to identify the model features that affect
+    their classification and the optimization of their functionality. Overall, our results show that the possible
+    nonequilibrium paths can determine our ability to optimize the performance of dynamical functions, despite
+    ever-present dissipation, when there is a need for speed.
 
 bone2022paths:
   title: "Stochastic paths controlling speed and dissipation"
@@ -636,6 +658,32 @@ bone2022paths:
   full_text: "https://par.nsf.gov/servlets/purl/10440778"
   full_text_label: "Full text (PDF)"
   arxiv: "2109.12202"
+  slug: "stochastic-paths-controlling-speed-and-dissipation"
+  published_on: "2022-11-23"
+  journal_label: "Phys. Rev. E"
+  doi_base: "https://journals.aps.org/pre/abstract/"
+  code_doi: "10.5281/zenodo.6823402"
+  description: >-
+    Strong nonequilibrium currents can make faster stochastic paths dissipate less energy than slower paths between the
+    same states.
+  abstract_credit: "© 2022 American Physical Society."
+  abstract: >-
+    Natural processes occur in a finite amount of time and dissipate energy, entropy, and matter. Near equilibrium,
+    thermodynamic intuition suggests that fast irreversible processes will dissipate more energy and entropy than slow
+    quasistatic processes connecting the same initial and final states. For small systems, recently discovered
+    thermodynamic speed limits suggest that faster processes will dissipate more than slower processes. Here, we test
+    the hypothesis that this relationship between speed and dissipation holds for stochastic paths far from
+    equilibrium. To analyze stochastic paths on finite timescales, we derive an exact expression for the path
+    probabilities of continuous-time Markov chains from the path summation solution to the master equation. We present
+    a minimal model for a driven system in which relative energies of the initial and target states control the speed,
+    and the nonequilibrium currents of a cycle control the dissipation. Although the hypothesis holds near equilibrium,
+    we find that faster processes can dissipate less under far-from-equilibrium conditions because of strong currents.
+    This model serves as a minimal prototype for designing kinetics to sculpt the nonequilibrium path space so that
+    faster paths produce less dissipation.
+  summary: >-
+    Thermodynamic intuition suggests that fast, irreversible processes will dissipate more energy and entropy than
+    slow, quasistatic processes connecting the same initial and final states. Here, we show that this intuition does
+    not necessarily hold for stochastic processes when there are strong nonequilibrium currents.
 
 mondal2022scaling:
   title: "Dynamic scaling of stochastic thermodynamic observables for chemical reactions at and away from equilibrium"
@@ -652,6 +700,28 @@ mondal2022scaling:
   full_text: "https://par.nsf.gov/servlets/purl/10442629"
   full_text_label: "Full text (PDF)"
   arxiv: "2101.01613"
+  slug: "dynamic-scaling-of-stochastic-thermodynamic-observables-for-chemical-reactions-at-and-away-from-equilibrium"
+  published_on: "2022-11-16"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Scaling laws connect fluctuations in entropy production and reaction activity to chemical mechanisms, reaction
+    conditions and feedback.
+  abstract_credit: "Published under an exclusive license by AIP Publishing."
+  abstract: >-
+    Physical kinetic roughening processes are well-known to exhibit universal scaling of observables that fluctuate in
+    space and time. Are there analogous dynamic scaling laws that are unique to the chemical reaction mechanisms
+    available synthetically and occurring naturally? Here, we formulate an approach to the dynamic scaling of
+    stochastic fluctuations in thermodynamic observables at and away from equilibrium. Both analytical expressions and
+    numerical simulations confirm our dynamic scaling ansatz with associated scaling exponents, function, and law. A
+    survey of common chemical mechanisms reveals classes that organize according to the molecularity of the reactions
+    involved, the nature of the reaction vessel and external reservoirs, (non)equilibrium conditions, and the extent of
+    autocatalysis in the reaction network. Varying experimental parameters, such as temperature, can cause coupled
+    reactions capable of chemical feedback to transition between these classes. While path observables, such as the
+    dynamical activity, have scaling exponents that are time-independent, the variance in the entropy production and
+    flow can have time-dependent scaling exponents and self-averaging properties as a result of temporal correlations
+    that emerge during thermodynamically irreversible processes. Altogether, these results establish dynamic
+    universality classes in the nonequilibrium fluctuations of thermodynamic observables for well-mixed chemical
+    reactions.
 
 das2022density:
   title: "Density matrix formulation of dynamical systems"
@@ -667,6 +737,32 @@ das2022density:
   full_text: "https://par.nsf.gov/servlets/purl/10428017"
   full_text_label: "Author manuscript (PDF)"
   arxiv: "2106.05911"
+  slug: "density-matrix-formulation-of-dynamical-systems"
+  published_on: "2022-11-14"
+  journal_label: "Phys. Rev. E"
+  doi_base: "https://link.aps.org/doi/"
+  description: >-
+    A classical density matrix built from Lyapunov vectors generalizes Liouville’s equation to driven and dissipative
+    dynamical systems.
+  abstract_credit: "© 2022 American Physical Society."
+  abstract: >-
+    Physical systems that are dissipating, mixing, and developing turbulence also irreversibly transport statistical
+    density. However, predicting the evolution of density from atomic and molecular scale dynamics is challenging for
+    nonsteady, open, and driven nonequilibrium processes. Here, we establish a theory to address this challenge for
+    classical dynamical systems that is analogous to the density matrix formulation of quantum mechanics. We show that
+    a classical density matrix is similar to the phase-space metric and evolves in time according to generalizations of
+    Liouville’s theorem and Liouville’s equation for non-Hamiltonian systems. The traditional Liouvillian forms are
+    recovered in the absence of dissipation or driving by imposing trace preservation or by considering Hamiltonian
+    dynamics. Local measures of dynamical instability and chaos are embedded in classical commutators and
+    anticommutators and directly related to Poisson brackets when the dynamics are Hamiltonian. Because the classical
+    density matrix is built from the Lyapunov vectors that underlie classical chaos, it offers an alternative
+    computationally tractable basis for the statistical mechanics of nonequilibrium processes that applies to systems
+    that are driven, transient, dissipative, regular, and chaotic.
+  summary: >-
+    We derive a theory for any classical dynamical system that is analogous to the density matrix formulation of
+    quantum mechanics. Defining states in terms of a classical density matrix leads to generalizations of Liouville’s
+    theorem and Liouville’s equation, establishing an alternative computationally-tractable foundation for
+    nonequilibrium statistical mechanics.
 
 garciapintos2022unifying:
   title: "Unifying Quantum and Classical Speed Limits on Observables"
@@ -685,6 +781,31 @@ garciapintos2022unifying:
   full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevX.12.011038/fulltext"
   full_text_label: "Open access (PDF)"
   arxiv: "2108.04261"
+  slug: "unifying-quantum-and-classical-speed-limits-on-observables"
+  published_on: "2022-02-28"
+  journal_label: "Phys. Rev. X"
+  doi_base: "https://journals.aps.org/prx/abstract/"
+  list_sentence_case: true
+  description: >-
+    Separating coherent and incoherent dynamics reveals how fast observables can change in an open quantum system.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    The presence of noise or the interaction with an environment can radically change the dynamics of observables of an
+    otherwise isolated quantum system. We derive a bound on the speed with which observables of open quantum systems
+    evolve. This speed limit is divided into Mandelstam and Tamm’s original time-energy uncertainty relation and a
+    time-information uncertainty relation recently derived for classical systems, and both are generalized to open
+    quantum systems. By isolating the coherent and incoherent contributions to the system dynamics, we derive both
+    lower and upper bounds on the speed of evolution. We prove that the latter provide tighter limits on the speed of
+    observables than previously known quantum speed limits and that a preferred basis of speed operators serves to
+    completely characterize the observables that saturate the speed limits. We use this construction to bound the
+    effect of incoherent dynamics on the evolution of an observable and to find the Hamiltonian that gives the maximum
+    coherent speedup to the evolution of an observable.
+  summary: >-
+    We derive a bound on the speed with which observables of open quantum systems evolve. It divides into Mandelstam
+    and Tamm’s original time-energy uncertainty relation and a time-information uncertainty relation recently derived
+    for classical systems, generalizing both to open quantum systems.
 
 nicolaou2020nonnormality:
   title: "Non-normality and non-monotonic dynamics in complex reaction networks"
@@ -703,6 +824,32 @@ nicolaou2020nonnormality:
   full_text: "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevResearch.2.043059/fulltext"
   full_text_label: "Open access (PDF)"
   arxiv: "2008.09616"
+  slug: "non-normality-and-non-monotonic-dynamics-in-complex-reaction-networks"
+  published_on: "2020-10-12"
+  journal_label: "Phys. Rev. Res."
+  doi_base: "https://journals.aps.org/prresearch/abstract/"
+  description: >-
+    In chemical reaction networks, concentrations can rise and fall without non-normality, while non-monotonic changes
+    in Rényi entropy require it.
+  abstract_license:
+    label: "CC BY 4.0"
+    url: "https://creativecommons.org/licenses/by/4.0/"
+  abstract: >-
+    Complex chemical reaction networks, which underlie many industrial and biological processes, often exhibit
+    non-monotonic changes in chemical species concentrations. Such non-monotonic dynamics are in principle possible
+    even in a linear model if the matrix defining the model is non-normal, as characterized by a necessarily
+    non-orthogonal set of eigenvectors. However, the extent to which non-normality is responsible for non-monotonic
+    behavior remains an open question. Here, using a master equation to model the reaction dynamics, we derive a
+    general condition for observing non-monotonic dynamics of individual species, establishing that non-normality
+    promotes non-monotonicity but is not a requirement for it. In contrast, we show that non-normality is a requirement
+    for non-monotonic dynamics to be observed in the Rényi entropy. Using hydrogen combustion as an example
+    application, we demonstrate that non-monotonic dynamics under experimental conditions are supported by a linear
+    chain of connected components, at variance with the dominance of a single giant component observed in typical
+    random reaction networks. The exact linearity of the master equation enables development of a rigorous theory and
+    simulations for dynamical networks of unprecedented sizes (approaching 10⁵ dynamical variables, even for a network
+    of only 20 reactions and involving less than 100 atoms). Our conclusions are expected to hold for other combustion
+    processes, and the general theory we develop is applicable to all chemical reaction networks, including biological
+    ones.
 
 nicholson2020uncertainty:
   title: "Time–information uncertainty relations in thermodynamics"
@@ -720,6 +867,32 @@ nicholson2020uncertainty:
   full_text: "https://par.nsf.gov/servlets/purl/10228035"
   full_text_label: "Full text (PDF)"
   arxiv: "2001.05418"
+  slug: "time-information-uncertainty-relations-in-thermodynamics"
+  published_on: "2020-09-21"
+  journal_label: "Nat. Phys."
+  article_url: "https://www.nature.com/articles/s41567-020-0981-y"
+  summary_label: "Editor’s summary"
+  description: >-
+    A time–information uncertainty relation links the speed of heat, work and entropy exchange to fluctuations in the
+    information content of a system.
+  abstract_credit: "© The Author(s), under exclusive licence to Springer Nature Limited 2020."
+  abstract: >-
+    Physical systems powering motion and creating structure in a fixed amount of time dissipate energy and produce
+    entropy. Whether living, synthetic or engineered, systems performing these dynamic functions must balance
+    dissipation and speed. Here, we show that rates of energy and entropy exchange are subject to a speed limit—a
+    time–information uncertainty relation—imposed by the rates of change in the information content of the system. This
+    uncertainty relation bounds the time that elapses before the change in a thermodynamic quantity has the same
+    magnitude as its s.d. From this general bound, we establish a family of speed limits for heat, dissipated/chemical
+    work and entropy depending on the experimental constraints on the system and its environment. In all of these
+    inequalities, the timescale of transient dynamical fluctuations is universally bounded by the Fisher information.
+    Moreover, they all have a mathematical form that mirrors the Mandelstam–Tamm version of the time–energy uncertainty
+    relation in quantum mechanics. These bounds on the speed of arbitrary observables apply to transient systems away
+    from thermodynamic equilibrium, independent of the physical constraints on the stochastic dynamics or their
+    function.
+  summary: >-
+    “A time–information uncertainty relation in thermodynamics has been derived, analogous to the time-energy
+    uncertainty relation in quantum mechanics, imposing limits on the speed of energy and entropy exchange between a
+    system and external reservoirs.”
 
 bertels2020reaxff:
   title: "Benchmarking the Performance of the ReaxFF Reactive Force Field on Hydrogen Combustion Systems"
@@ -737,6 +910,24 @@ bertels2020reaxff:
   doi: "10.1021/acs.jpca.0c02734"
   full_text: "https://www.osti.gov/biblio/1779248"
   full_text_label: "Accepted manuscript"
+  slug: "benchmarking-the-performance-of-the-reaxff-reactive-force-field-on-hydrogen-combustion-systems"
+  published_on: "2020-06-05"
+  journal_label: "J. Phys. Chem. A"
+  doi_base: "https://pubs.acs.org/doi/"
+  list_title: "Benchmarking the performance of the ReaxFF reactive force field on hydrogen combustion systems"
+  description: >-
+    Comparisons with quantum calculations identify reactions in hydrogen combustion that common ReaxFF models describe
+    incorrectly.
+  abstract_credit: "© 2020 American Chemical Society."
+  abstract: >-
+    A thorough understanding of the kinetics and dynamics of combusting mixtures is of considerable interest,
+    especially in regimes beyond the reach of current experimental validation. The ReaxFF reactive force field method
+    has provided a way to simulate large-scale systems of hydrogen combustion via a parametrized potential that can
+    simulate bond breaking. This modeling approach has been applied to hydrogen combustion, as well as myriad other
+    reactive chemical systems. In this work, we benchmark the performance of several common parametrizations of this
+    potential against higher-level quantum mechanical (QM) approaches. We demonstrate instances where these
+    parametrizations of the ReaxFF potential fail both quantitatively and qualitatively to describe reactive events
+    relevant for hydrogen combustion systems.
 
 das2019critical:
   title: "Critical fluctuations and slowing down of chaos"
@@ -778,6 +969,22 @@ nicholson2018geometry:
   pages: "032106"
   doi: "10.1103/PhysRevE.98.032106"
   arxiv: "1801.02242"
+  slug: "nonequilibrium-uncertainty-principle-from-information-geometry"
+  published_on: "2018-09-05"
+  journal_label: "Phys. Rev. E"
+  description: >-
+    A geometric measure of uncertainty bounds entropy production and flow rates and increases with the speed of erasing
+    a bit of information.
+  abstract_credit: "© 2018 American Physical Society."
+  abstract: >-
+    With a statistical measure of distance, we derive a classical uncertainty relation for processes traversing
+    nonequilibrium states both transiently and irreversibly. The geometric uncertainty associated with dynamical
+    histories that we define is an upper bound for the entropy production and flow rates, but it does not necessarily
+    correlate with the shortest distance to equilibrium. For slowly driven systems, we show that our uncertainty lower
+    bounds the rate of energy fluctuations. For a model one-bit memory device, we find that expediting the erasure
+    protocol increases the maximum dissipated heat and geometric uncertainty. A driven version of Onsager's three-state
+    model shows that a set of dissipative, high-uncertainty initial conditions, some of which are near equilibrium,
+    scar the state space.
 
 newcomb2018explosion:
   title: "Explosion limits of hydrogen–oxygen mixtures from nonequilibrium critical points"
