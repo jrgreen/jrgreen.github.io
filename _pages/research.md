@@ -167,7 +167,7 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
       <p>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green</p>
       <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
     </header>
-    <p><a href="https://arxiv.org/abs/2001.05418" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="nicholson2020uncertainty" compact=true abstract_fallback="https://www.nature.com/articles/s41567-020-0981-y#Abs1" %}
   </article>
 
   <article>
@@ -176,6 +176,6 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
       <p>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green</p>
       <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
     </header>
-    <p><a href="https://arxiv.org/abs/1801.02242" target="_blank">arXiv</a></p>
+    {% include publication_links.liquid key="nicholson2018geometry" compact=true abstract_fallback="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.98.032106" %}
   </article>
 </div>

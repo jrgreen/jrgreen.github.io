@@ -28,3 +28,5 @@ Shiqi Chen, Jason R. Green<br>
 _Mach. Learn.: Sci. Technol._ **2026** 7 (3) 035035
 
 [Open-access article](https://iopscience.iop.org/article/10.1088/2632-2153/ae6eb8)
+
+Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).

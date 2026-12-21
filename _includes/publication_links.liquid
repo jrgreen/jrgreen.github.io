@@ -1,9 +1,10 @@
 {% assign paper = site.data.publication_citations[include.key] %}
+{% assign abstract_url = paper.abstract_url | default: include.abstract_fallback %}
 {% assign citation = '/assets/citations/' | append: include.key %}
 {% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
 <p class="publication-links">
-  {% if paper.abstract_url and page.publication_key != include.key %}
-    <a href="{{ paper.abstract_url | relative_url }}" aria-label="Abstract for {{ label }}">Abstract</a>
+  {% if abstract_url and page.publication_key != include.key %}
+    <a href="{{ abstract_url | relative_url }}" aria-label="Abstract for {{ label }}">Abstract</a>
     {%- if paper.arxiv or include.compact != true %}&nbsp;·{% endif %}
   {% endif %}
   {% if paper.full_text and include.compact != true %}

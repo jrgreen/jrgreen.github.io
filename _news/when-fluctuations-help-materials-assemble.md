@@ -26,3 +26,5 @@ Tae Hyun Ueon, Joseph P. Patterson, Jason R. Green<br>
 _Proc. Natl. Acad. Sci. USA_ **2026** 123 (12) e2531136123
 
 [Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/)
+
+Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

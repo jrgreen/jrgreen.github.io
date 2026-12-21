@@ -26,3 +26,5 @@ Swetamber Das, Jason R. Green<br>
 _Phys. Rev. E (Letter)_ **2024** 109 (5) L052104
 
 [Open-access preprint](https://arxiv.org/abs/2305.12047)
+
+Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).
