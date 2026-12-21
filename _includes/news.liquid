@@ -20,7 +20,8 @@
               hidden
             {% endif %}
           >
-            <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
+            {% assign short_date = item.date | date: '%b %d, %Y' %}
+            <th scope="row" style="width: 20%">{{ item.date_label | default: short_date }}</th>
             <td>
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
