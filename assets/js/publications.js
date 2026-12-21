@@ -79,7 +79,7 @@ for (const link of document.querySelectorAll("#main-content p a")) {
 // Only published papers have a DOI mark. Keep it off a line of its own on narrow screens.
 for (const link of document.querySelectorAll(".publication-group > h2:not(#manuscripts) ~ article h3 a")) {
   const text = link.lastChild;
-  if (text?.nodeType !== Node.TEXT_NODE) continue;
+  if (!text || text.nodeType !== Node.TEXT_NODE) continue;
   const start = text.data.search(/\S+\s*$/);
   if (start < 0) continue;
   const end = document.createElement("span");
