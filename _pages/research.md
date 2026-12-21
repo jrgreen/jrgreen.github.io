@@ -81,7 +81,11 @@ We have made several advances to develop the theory needed to design materials o
 
 Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
 
-[When fluctuations help materials assemble]({% link _news/when-fluctuations-help-materials-assemble.md %})
+#### Research highlights from our group
+
+[Highlight: When fluctuations help materials assemble]({% link _news/when-fluctuations-help-materials-assemble.md %})
+
+#### Selected publications
 
 <div class="publication-group">
   <article>
@@ -140,7 +144,11 @@ Here, $$I_F$$ is the Fisher information with respect to time. Its square root se
 
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
 
-[How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
+#### Research highlights from our group
+
+[Highlight: How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
+
+#### Selected publications
 
 <div class="publication-group">
   <article>
