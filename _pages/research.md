@@ -83,7 +83,7 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 #### Research highlights from our group
 
-[Highlight: When fluctuations help materials assemble]({% link _news/when-fluctuations-help-materials-assemble.md %})
+[Highlight: Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
 #### Selected publications
 
