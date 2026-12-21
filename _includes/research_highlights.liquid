@@ -1,8 +1,21 @@
+{% if include.filter_topics %}
+  {% assign archive_url = page.url | relative_url %}
+  <nav id="highlight-topics" aria-label="Filter research highlights by topic" hidden>
+    <a href="{{ archive_url }}">All</a>
+    <a href="{{ archive_url }}?topic=active-materials">Chemically active materials</a>
+    <a href="{{ archive_url }}?topic=thermodynamic-speed-limits">Thermodynamic speed limits</a>
+    <span class="sr-only" role="status"></span>
+  </nav>
+  <script type="module" src="{{ '/assets/js/highlight-topics.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
 <ul class="list-unstyled{% if include.show_dates %} home-highlights{% endif %}{% if include.show_icons %} illustrated-highlights{% endif %}">
   {% for highlight in include.items reversed %}
     {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
     <li
       class="mb-3"
+      {% if include.filter_topics %}
+        data-topic="{{ highlight.highlight_topic | escape }}"
+      {% endif %}
       {% if include.visible and forloop.index > include.visible %}
         hidden
       {% endif %}
