@@ -27,7 +27,8 @@ groups:
         content: about_moghassemi.md
       - name: Rajasekar Ramachandran
         role: Ph.D. Student, Physics
-        image: blank.png
+        image: rajasekar-ramachandran-circle.png
+        content: about_ramachandran.md
       - name: Malachi Randolph-Benson
         role: Undergraduate Researcher, Chemistry and Computer Science
         image: blank.png

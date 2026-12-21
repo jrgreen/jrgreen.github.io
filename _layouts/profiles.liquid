@@ -6,31 +6,33 @@ layout: page
     <h2>{{ group.title }}</h2>
     {% for profile in group.profiles %}
       <hr>
-      <article class="clearfix">
+      <article class="team-member">
         {% if profile.image %}
           {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
           {% assign profile_alt = '' %}
           {% unless profile.image == 'blank.png' %}
             {% assign profile_alt = profile.name | prepend: 'Portrait of ' %}
           {% endunless %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.2 }}px, (min-width: 376px) 20vw, 95vw{% endcapture %}
-          <div class="profile float-left">
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.2 }}px, 20vw{% endcapture %}
+          <div class="team-portrait">
             {% include figure.liquid loading="eager" path=profile_image_path class="img-fluid" sizes=sizes alt=profile_alt %}
           </div>
         {% endif %}
-        <h3 class="team-member-name h5 mb-1">{{ profile.name }}</h3>
-        <p class="mb-2">
-          {{ profile.role }}
-          {% if profile.position %}
-            <span class="d-block font-italic">
-              {{ profile.position }}, <a href="{{ profile.url }}">{{ profile.institution }}</a>
-            </span>
+        <div class="team-bio">
+          <h3 class="team-member-name h5 mb-1">{{ profile.name }}</h3>
+          <p>
+            {{ profile.role }}
+            {% if profile.position %}
+              <span class="d-block font-italic">
+                {{ profile.position }}, <a href="{{ profile.url }}">{{ profile.institution }}</a>
+              </span>
+            {% endif %}
+          </p>
+          {% if profile.content %}
+            {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
+            {{ profile_content | markdownify }}
           {% endif %}
-        </p>
-        {% if profile.content %}
-          {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
-          {{ profile_content | markdownify }}
-        {% endif %}
+        </div>
       </article>
     {% endfor %}
   </section>
