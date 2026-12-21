@@ -76,7 +76,7 @@ Under revision
 
   <article>
     <header>
-      <h3><em><a href="https://doi.org/10.48550/arXiv.2607.12093">Harvesting steers dynamical populations</a></em></h3>
+      <h3><em><a href="https://doi.org/10.48550/arXiv.2607.12093">Harvesting reshapes dynamical populations</a></em></h3>
       <p>R. K. Singh, Michael Assaf, Jason R. Green, Erez Aghion</p>
       <p>Submitted</p>
     </header>
@@ -163,7 +163,7 @@ Materials that assemble through chemical reactions are often designed with the e
     <header>
       <h3><a href="https://doi.org/10.1002/anie.202502197">Avoiding the Kauzmann paradox via interface-driven divergence in states</a></h3>
       <p>Andrew Martin, Jason R. Green, Martin M. Thuo</p>
-      <p><em>Angew. Chem. Int. Ed.</em> <strong>2025</strong> e202502197</p>
+      <p><em>Angew. Chem. Int. Ed.</em> <strong>2025</strong>, 64 (23), e202502197</p>
     </header>
     {% include publication_links.liquid key="martin2025kauzmann" %}
     <p><a href="https://doi.org/10.1002/anie.202509577">Inside Front Cover</a></p>
