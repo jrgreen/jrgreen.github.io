@@ -1161,6 +1161,24 @@ alaghemandi2017nonexponential:
   issue: "38"
   pages: "26396-26402"
   doi: "10.1039/C7CP04572G"
+  slug: "nonexponential-kinetics-of-ion-pair-dissociation-in-electrofreezing-water"
+  published_on: "2017-10-04"
+  journal_label: "Phys. Chem. Chem. Phys."
+  description: >-
+    Simulations suggest why ion pairs dissociate at a changing rate when an electric field freezes the surrounding
+    water on the same time scale.
+  abstract_credit: "© the Owner Societies 2017."
+  abstract: >-
+    Temporally- or spatially-heterogeneous environments can participate in many kinetic processes, from chemical
+    reactions and self-assembly to the forced dissociation of biomolecules. Here, we simulate the molecular dynamics of
+    a model ion pair forced to dissociate in an explicit, aqueous solution. Triggering dissociation with an external
+    electric field causes the surrounding water to electrofreeze and the ion pair population to decay nonexponentially.
+    To further probe the role of the aqueous environment in the kinetics, we also simulate dissociation events under a
+    purely mechanical force on the ion pair. In this case, regardless of whether the surrounding water is a liquid or
+    already electrofrozen, the ion pair population decays exponentially with a well-defined rate constant that is
+    specific to the medium and applied force. These simulation data, and the rate parameters we extract, suggest the
+    disordered kinetics in an electrofreezing medium are a result of the comparable time scales of two concurrent
+    processes, electrofreezing and dissociation.
 
 das2017averaging:
   title: "Self-Averaging Fluctuations in the Chaoticity of Simple Fluids"
@@ -1174,6 +1192,25 @@ das2017averaging:
   pages: "115502"
   doi: "10.1103/PhysRevLett.119.115502"
   arxiv: "1705.10901"
+  slug: "self-averaging-fluctuations-in-the-chaoticity-of-simple-fluids"
+  published_on: "2017-09-14"
+  journal_label: "Phys. Rev. Lett."
+  doi_base: "https://journals.aps.org/prl/abstract/"
+  list_sentence_case: true
+  description: >-
+    Attractive forces slow the decline in fluctuations of the largest Lyapunov exponent as the number of particles in a
+    liquid increases.
+  abstract_credit: "© 2017 American Physical Society."
+  abstract: >-
+    Bulk properties of equilibrium liquids are a manifestation of intermolecular forces. Here, we show how these forces
+    imprint on dynamical fluctuations in the Lyapunov exponents for simple fluids with and without attractive forces.
+    While the bulk of the spectrum is strongly self-averaging, the first Lyapunov exponent self-averages only weakly
+    and at a rate that depends on the length scale of the intermolecular forces; short-range repulsive forces
+    quantitatively dominate longer-range attractive forces, which act as a weak perturbation that slows the convergence
+    to the thermodynamic limit. Regardless of intermolecular forces, the fluctuations in the Kolmogorov-Sinai entropy
+    rate diverge, as one expects for an extensive quantity, and the spontaneous fluctuations of these dynamical
+    observables obey fluctuation-dissipation-like relationships. Together, these results are a representation of the
+    van der Waals picture of fluids and another lens through which we can view the liquid state.
 
 newcomb2017coexistence:
   title: "Nonequilibrium phase coexistence and criticality near the second explosion limit of hydrogen combustion"
@@ -1187,6 +1224,25 @@ newcomb2017coexistence:
   issue: "3"
   pages: "034108"
   doi: "10.1063/1.4994265"
+  slug: "nonequilibrium-phase-coexistence-and-criticality-near-the-second-explosion-limit-of-hydrogen-combustion"
+  published_on: "2017-07-21"
+  first_published_on: "2017-07-19"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Simulations of hydrogen combustion reveal a critical point where the distinction between spontaneous ignition and
+    slow burning disappears.
+  abstract_credit: "Published by AIP Publishing."
+  abstract: >-
+    While hydrogen is a promising source of clean energy, the safety and optimization of hydrogen technologies rely on
+    controlling ignition through explosion limits: pressure-temperature boundaries separating explosive behavior from
+    comparatively slow burning. Here, we show that the emergent nonequilibrium chemistry of combustible mixtures can
+    exhibit the quantitative features of a phase transition. With stochastic simulations of the chemical kinetics for a
+    model mechanism of hydrogen combustion, we show that the boundaries marking explosive domains of kinetic behavior
+    are nonequilibrium critical points. Near the pressure of the second explosion limit, these critical points
+    terminate the transient coexistence of dynamical phases—one that autoignites and another that progresses slowly.
+    Below the critical point temperature, the chemistry of these phases is indistinguishable. In the large system
+    limit, the pseudo-critical temperature converges to the temperature of the second explosion limit derived from
+    mass-action kinetics.
 
 alaghemandi2017ignition:
   title: "Ignition in an Atomistic Model of Hydrogen Oxidation"
@@ -1200,6 +1256,27 @@ alaghemandi2017ignition:
   issue: "8"
   pages: "1686-1692"
   doi: "10.1021/acs.jpca.7b00249"
+  slug: "ignition-in-an-atomistic-model-of-hydrogen-oxidation"
+  published_on: "2017-03-02"
+  first_published_on: "2017-02-16"
+  journal_label: "J. Phys. Chem. A"
+  list_sentence_case: true
+  description: >-
+    Molecular simulations identify the fastest-igniting hydrogen–oxygen mixture and a peak in hydrogen peroxide that
+    precedes ignition at high pressure.
+  abstract_credit: "© 2017 American Chemical Society."
+  abstract: >-
+    Hydrogen is a potential substitute for fossil fuels that would reduce the combustive emission of carbon dioxide.
+    However, the low ignition energy needed to initiate oxidation imposes constraints on the efficiency and safety of
+    hydrogen-based technologies. Microscopic details of the combustion processes, ephemeral transient species, and
+    complex reaction networks are necessary to control and optimize the use of hydrogen as a commercial fuel. Here, we
+    report estimates of the ignition time of hydrogen–oxygen mixtures over a wide range of equivalence ratios from
+    extensive reactive molecular dynamics simulations. These data show that the shortest ignition time corresponds to a
+    fuel-lean mixture with an equivalence ratio of 0.5, where the number of hydrogen and oxygen molecules in the
+    initial mixture are identical, in good agreement with a recent chemical kinetic model. We find two signatures in
+    the simulation data precede ignition at pressures above 200 MPa. First, there is a peak in hydrogen peroxide that
+    signals ignition is imminent in about 100 ps. Second, we find a strong anticorrelation between the ignition time
+    and the rate of energy dissipation, suggesting the role of thermal feedback in stimulating ignition.
 
 das2017extensivity:
   title: "Extensivity and additivity of the Kolmogorov-Sinai entropy for simple fluids"
@@ -1213,6 +1290,28 @@ das2017extensivity:
   issue: "2"
   pages: "022102"
   doi: "10.1103/PhysRevE.95.022102"
+  slug: "extensivity-and-additivity-of-the-kolmogorov-sinai-entropy-for-simple-fluids"
+  published_on: "2017-02-03"
+  journal_label: "Phys. Rev. E"
+  description: >-
+    Simulations of simple fluids show that the Kolmogorov-Sinai entropy rate grows linearly with particle number while
+    the largest Lyapunov exponent stays intensive.
+  abstract_credit: "© 2017 American Physical Society."
+  abstract: >-
+    According to the van der Waals picture, attractive and repulsive forces play distinct roles in the structure of
+    simple fluids. Here, we examine their roles in dynamics; specifically, in the degree of deterministic chaos using
+    the Kolmogorov-Sinai (KS) entropy rate and the spectra of Lyapunov exponents. With computer simulations of
+    three-dimensional Lennard-Jones and Weeks-Chandler-Andersen fluids, we find repulsive forces dictate these
+    dynamical properties, with attractive forces reducing the KS entropy at a given thermodynamic state. Regardless of
+    interparticle forces, the maximal Lyapunov exponent is intensive for systems ranging from 200 to 2000 particles.
+    Our finite-size scaling analysis also shows that the KS entropy is both extensive (a linear function of
+    system-size) and additive. Both temperature and density control the “dynamical chemical potential,” the rate of
+    linear growth of the KS entropy with system size. At fixed system-size, both the KS entropy and the largest
+    exponent exhibit a maximum as a function of density. We attribute the maxima to the competition between two
+    effects: as particles are forced to be in closer proximity, there is an enhancement from the sharp curvature of the
+    repulsive potential and a suppression from the diminishing free volume and particle mobility. The extensivity and
+    additivity of the KS entropy and the intensivity of the largest Lyapunov exponent, however, hold over a range of
+    temperatures and densities across the liquid and liquid-vapor coexistence regimes.
 
 nicholson2016mechanisms:
   title: "Learning the mechanisms of chemical disequilibria"
@@ -1226,6 +1325,25 @@ nicholson2016mechanisms:
   issue: "8"
   pages: "084112"
   doi: "10.1063/1.4961485"
+  slug: "learning-the-mechanisms-of-chemical-disequilibria"
+  published_on: "2016-08-28"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    In simulations of hydrogen oxidation, less than 1% of possible chemical sequences account for more than 95% of the
+    probability.
+  abstract_credit: "Published by AIP Publishing."
+  abstract: >-
+    When at equilibrium, large-scale systems obey thermodynamics because they have microscopic configurations that are
+    typical. “Typical” states are a fraction of those possible with the majority of the probability. A more precise
+    definition of typical states underlies the transmission, coding, and compression of information. However, this
+    definition does not apply to natural systems that are transiently away from equilibrium. Here, we introduce a
+    variational measure of typicality and apply it to atomistic simulations of a model for hydrogen oxidation. While a
+    gaseous mixture of hydrogen and oxygen combusts, reactant molecules transform through a variety of ephemeral
+    species en route to the product, water. Out of the exponentially growing number of possible sequences of chemical
+    species, we find that greater than 95% of the probability concentrates in less than 1% of the possible sequences.
+    Overall, these results extend the notion of typicality across the nonequilibrium regime and suggest that typical
+    sequences are a route to learning mechanisms from experimental measurements. They also open up the possibility of
+    constructing ensembles for computing the macroscopic observables of systems out of equilibrium.
 
 alaghemandi2016reactive:
   title: "Reactive symbol sequences for a model of hydrogen combustion"
@@ -1238,6 +1356,27 @@ alaghemandi2016reactive:
   issue: "4"
   pages: "2810-2817"
   doi: "10.1039/C5CP05125H"
+  slug: "reactive-symbol-sequences-for-a-model-of-hydrogen-combustion"
+  published_on: "2016-01-28"
+  first_published_on: "2015-11-26"
+  journal_label: "Phys. Chem. Chem. Phys."
+  description: >-
+    Tracking atoms through hydrogen combustion reveals how temperature affects the predictability of reaction chain
+    lengths for hydrogen and oxygen.
+  abstract_credit: "© the Owner Societies 2016."
+  abstract: >-
+    Transient, macroscopic states of chemical disequilibrium are born out of the microscopic dynamics of molecules. As
+    a reaction mixture evolves, the temporal patterns of chemical species encodes some of this dynamical information,
+    while their statistics are a manifestation of the bulk kinetics. Here, we define a chemically-informed symbolic
+    dynamics as a coarse-grained representation of classical molecular dynamics, and analyze the sequences of chemical
+    species for a model of hydrogen combustion. We use reactive molecular dynamics simulations to generate the
+    sequences and derive probability distributions for sequence observables: the reaction time scales and the chain
+    length – the total number of reactions between initiation of a reactant and termination at products. The time
+    scales and likelihood of the sequences depend strongly on the chain length, temperature, and density. Temperature
+    suppresses the uncertainty in chain length for hydrogen sequences, but enhances the uncertainty in oxygen sequence
+    chain lengths. This method of analyzing a surrogate chemical symbolic dynamics reduces the complexity of the
+    chemistry from the atomistic to the molecular level and has the potential for extension to more complicated
+    reaction systems.
 
 nichols2015order:
   title: "Order and disorder in irreversible decay processes"
