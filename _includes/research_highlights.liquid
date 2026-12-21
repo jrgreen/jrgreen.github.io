@@ -1,0 +1,28 @@
+<ul class="list-unstyled">
+  {% for highlight in include.items reversed %}
+    {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
+    <li class="mb-3">
+      <{{ include.heading }} class="h5 mb-1">
+        <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
+      </{{ include.heading }}>
+      {% if highlight.highlight_summary or paper %}
+        <p class="mb-0">
+          {{ highlight.highlight_summary | escape }}
+          {% if paper %}
+            {% capture citation %}<em style="color: inherit">{{ paper.journal | escape }}</em>,&nbsp;{{ paper.year }}{% endcapture %}
+            {% if paper.abstract_url %}
+              (<a
+                href="{{ paper.abstract_url | relative_url }}"
+                aria-label="{{ paper.journal | escape }}, {{ paper.year }}. {{ paper.title | escape }}"
+              >
+                {{- citation -}}</a
+              >)
+            {% else %}
+              ({{ citation }})
+            {% endif %}
+          {% endif %}
+        </p>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
