@@ -1391,6 +1391,28 @@ nichols2015order:
   pages: "064113"
   doi: "10.1063/1.4907629"
   arxiv: "1502.02697"
+  slug: "order-and-disorder-in-irreversible-decay-processes"
+  published_on: "2015-02-14"
+  first_published_on: "2015-02-12"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Fluctuations in the rate coefficient can help identify the order of an irreversible reaction. Higher reaction order
+    can either increase or decrease disorder.
+  abstract_credit: "© 2015 AIP Publishing LLC."
+  abstract: >-
+    Dynamical disorder motivates fluctuating rate coefficients in phenomenological, mass-action rate equations. The
+    reaction order in these rate equations is the fixed exponent controlling the dependence of the rate on the number
+    of species. Here, we clarify the relationship between these notions of (dis)order in irreversible decay, \(n\,A \to
+    B\), \(n = 1, 2, 3, \ldots\), by extending a theoretical measure of fluctuations in the rate coefficient. The
+    measure, \(\mathcal{J}_n - \mathcal{L}_n^2 \geq 0\), is the magnitude of the inequality between \(\mathcal{J}_n\),
+    the time-integrated square of the rate coefficient multiplied by the time interval of interest, and
+    \(\mathcal{L}_n^2\), the square of the time-integrated rate coefficient. Applying the inequality to empirical
+    models for non-exponential relaxation, we demonstrate that it quantifies the cumulative deviation in a rate
+    coefficient from a constant, and so the degree of dynamical disorder. The equality is a bound satisfied by
+    traditional kinetics where a single rate constant is sufficient. For these models, we show how increasing the
+    reaction order can increase or decrease dynamical disorder and how, in either case, the inequality \(\mathcal{J}_n
+    - \mathcal{L}_n^2 \geq 0\) can indicate the ability to deduce the reaction order in dynamically disordered
+    kinetics.
 
 flynn2014disorder:
   title: "Measuring disorder in irreversible decay processes"
@@ -1407,6 +1429,20 @@ flynn2014disorder:
   full_text: "https://www.osti.gov/biblio/1387772"
   full_text_label: "Accepted manuscript"
   arxiv: "1409.2566"
+  slug: "measuring-disorder-in-irreversible-decay-processes"
+  published_on: "2014-09-14"
+  first_published_on: "2014-09-11"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Fisher information connects fluctuations in a decay rate to a measure of disorder that vanishes when the rate
+    coefficient is uniform in space and time.
+  abstract_credit: "© 2014 AIP Publishing LLC."
+  abstract: >-
+    Rate coefficients can fluctuate in statically and dynamically disordered kinetics. Here, we relate the rate
+    coefficient for an irreversibly decaying population to the Fisher information. From this relationship we define
+    kinetic versions of statistical-length squared and divergence that measure cumulative fluctuations in the rate
+    coefficient. We show the difference between these kinetic quantities measures the amount of disorder, and is zero
+    when the rate coefficient is temporally and spatially unique.
 
 green2013relationship:
   title: "Relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium"
@@ -1422,6 +1458,24 @@ green2013relationship:
   pages: "16339-16343"
   doi: "10.1073/pnas.1312165110"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3799336/"
+  slug: "relationship-between-dynamical-entropy-and-energy-dissipation-far-from-thermodynamic-equilibrium"
+  published_on: "2013-10-08"
+  first_published_on: "2013-09-24"
+  journal_label: "Proc. Natl. Acad. Sci. USA"
+  description: >-
+    Simulations link changes in the dynamical entropy of a system far from equilibrium to changes in the heat it
+    dissipates into its surroundings.
+  abstract_credit: "Published by the National Academy of Sciences."
+  abstract: >-
+    Connections between microscopic dynamical observables and macroscopic nonequilibrium (NE) properties have been
+    pursued in statistical physics since Boltzmann, Gibbs, and Maxwell. The simulations we describe here establish a
+    relationship between the Kolmogorov–Sinai entropy and the energy dissipated as heat from a NE system to its
+    environment. First, we show that the Kolmogorov–Sinai or dynamical entropy can be separated into system and bath
+    components and that the entropy of the system \(h_{\mathrm{sys}}\) characterizes the dynamics of energy
+    dissipation. Second, we find that the average change in the system dynamical entropy is linearly related to the
+    average change in the energy dissipated to the bath. The constant energy and time scales of the bath fix the
+    dynamical relationship between these two quantities. These results provide a link between microscopic dynamical
+    variables and the macroscopic energetics of NE processes.
 
 costa2013extending:
   title: "Extending the length and time scales of Gram–Schmidt Lyapunov vector computations"
@@ -1433,6 +1487,25 @@ costa2013extending:
   volume: "246"
   pages: "113-122"
   doi: "10.1016/j.jcp.2013.03.051"
+  slug: "extending-the-length-and-time-scales-of-gram-schmidt-lyapunov-vector-computations"
+  published_on: "2013-08-01"
+  first_published_on: "2013-04-06"
+  journal_label: "J. Comp. Phys."
+  description: >-
+    A comparison of GPU and distributed CPU algorithms shows how to compute Gram–Schmidt Lyapunov vectors for larger
+    fluids over longer times.
+  abstract_credit: "© 2013 Elsevier Inc. All rights reserved."
+  abstract: >-
+    Lyapunov vectors have found growing interest recently due to their ability to characterize systems out of
+    thermodynamic equilibrium. The computation of orthogonal Gram–Schmidt vectors requires multiplication and QR
+    decomposition of large matrices, which grow as N² (with the particle count). This expense has limited such
+    calculations to relatively small systems and short time scales. Here, we detail two implementations of an algorithm
+    for computing Gram–Schmidt vectors. The first is a distributed-memory message-passing method using Scalapack. The
+    second uses the newly-released MAGMA library for GPUs. We compare the performance of both codes for Lennard–Jones
+    fluids from N = 100 to 1300 between Intel Nahalem/Infiniband DDR and NVIDIA C2050 architectures. To our best
+    knowledge, these are the largest systems for which the Gram–Schmidt Lyapunov vectors have been computed, and the
+    first time their calculation has been GPU-accelerated. We conclude that Lyapunov vector calculations can be
+    significantly extended in length and time by leveraging the power of GPU-accelerated linear algebra.
 
 green2012chaotic:
   title: "Chaotic dynamics near steep transition states"
@@ -1447,6 +1520,24 @@ green2012chaotic:
   issue: "15-16"
   pages: "1839-1848"
   doi: "10.1080/00268976.2012.684894"
+  slug: "chaotic-dynamics-near-steep-transition-states"
+  published_on: "2012-08-10"
+  first_published_on: "2012-05-11"
+  journal_label: "Mol. Phys."
+  description: >-
+    Simulations of water and a Lennard-Jones trimer show how three-body interactions and reaction path curvature affect
+    chaos near transition states.
+  abstract_credit: "© 2012 Taylor & Francis."
+  abstract: >-
+    Classical molecular motion near potential energy saddles can be more or less chaotic relative to motion near
+    minima. The relative degree of chaos depends on the extent of coupling between the degrees of freedom and on the
+    curvature of the potential energy landscape. Here, we explore these effects using constant energy molecular
+    dynamics simulations and independent criteria associated with locally chaotic behavior – namely, the constancy of
+    the local mode action and the magnitude of finite-time Lyapunov exponents. These criteria reconcile the chaotic
+    basins and relatively ordered saddles of the Lennard-Jones trimer, with the chaotic saddles and ordered basins for
+    reactive, all-atom H₂O described by the Garofalini H₂O potential. By modifying the Garofalini and Lennard-Jones
+    models we separate the compounding effects of nonlinear three-body interactions and steep reaction path curvature
+    on the local degree of chaos near saddles and minima.
 
 green2011motion:
   title: "Characterizing molecular motion in H2O and H3O+ with dynamical instability statistics"
@@ -1461,6 +1552,22 @@ green2011motion:
   issue: "18"
   pages: "184307"
   doi: "10.1063/1.3658642"
+  slug: "characterizing-molecular-motion-in-h2o-and-h3o-plus-with-dynamical-instability-statistics"
+  published_on: "2011-11-14"
+  journal_label: "J. Chem. Phys."
+  description: >-
+    Distributions of finite-time Lyapunov exponents distinguish molecular motions in water and hydronium and reveal
+    stronger chaos near isomerization saddles.
+  abstract_credit: "© 2011 American Institute of Physics."
+  abstract: >-
+    Sets of finite-time Lyapunov exponents characterize the stability and instability of classically chaotic dynamical
+    trajectories. Here we show that their sample distributions can contain subpopulations identifying different types
+    of dynamics. In small isolated molecules these dynamics correspond to distinct elementary motions, such as
+    isomerizations. Exponents are calculated from constant total energy molecular dynamics simulations of H₂O and H₃O⁺,
+    modelled with a classical, reactive, all-atom potential. Over a range of total energy, exponent distributions for
+    these systems reveal that phase space exploration is more chaotic near saddles corresponding to isomerization and
+    less chaotic near potential energy minima. This finding contrasts with previous results for Lennard-Jones clusters,
+    and is explained in terms of the potential energy landscape.
 
 green2011bowls:
   title: "When Do Molecular Bowls Encapsulate Metal Cations?"
@@ -1473,6 +1580,31 @@ green2011bowls:
   issue: "19"
   pages: "4968-4975"
   doi: "10.1021/jp111843r"
+  slug: "when-do-molecular-bowls-encapsulate-metal-cations"
+  published_on: "2011-05-19"
+  first_published_on: "2011-04-20"
+  journal_label: "J. Phys. Chem. A"
+  list_sentence_case: true
+  description: >-
+    Calculations on three curved carbon molecules show how ion size, charge and polarization determine whether metal
+    cations bind inside or outside a molecular bowl.
+  abstract_credit: "© 2011 American Chemical Society."
+  abstract: >-
+    Curved carbon π surfaces have chemical and physical properties suitable for exploitation for chemical
+    microencapsulation and the self-assembly of nanoscale materials. Advances will greatly benefit from more
+    understanding of their host–guest interactions with guests such as metal cations. Here, quantitative predictions
+    are made for the binding of metal cations to three prototypical surfaces using density functional theory
+    calculations: the buckybowls C₂₀H₁₀, C₃₀H₁₀, and C₄₀H₁₀. The focus was on finding the most favorable binding sites,
+    assessing whether binding is more favorable inside or outside the bowl, and exploring factors influencing the
+    binding site preference. Classes of cations studied included small and large monocations and cations with multiple
+    charges: Na⁺, Cs⁺, NH₄⁺, Ba⁺, Ba²⁺, and La³⁺. Factors found to favor inside binding were large ion size and high
+    ion charge, suggesting that polarization interactions as well as short-range interactions are important in
+    determining the preferred binding sites inside and outside these buckybowls. Unlike monocations, which at best have
+    only a weak tendency toward encapsulation, the multiply charged cations Ba²⁺ and La³⁺ were found to have a strong
+    driving force toward containment inside the bowls. Coulomb potentials were found to favor cation binding on the
+    outside surface of the bowls, but cation microsolvation through polarization interactions presents a compensating
+    factor that can tip the balance in favor of encapsulation. Knowledge of these factors will be a valuable tool in
+    the design of nanocontainers and the diverse architecture possible with these structural elements.
 
 green2009vectors:
   title: "Space-time properties of Gram-Schmidt vectors in classical Hamiltonian evolution"
