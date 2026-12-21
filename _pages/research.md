@@ -114,8 +114,8 @@ Can we control energy and information on the nanoscale to create new materials w
         {% include figure.liquid loading="eager" path="assets/img/wave-rectangle.png" alt="Liquid-phase transmission electron micrograph showing a curved band of bright yellow and green regions against a dark purple background." class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-<div class="caption">
-LPTEM image from <a href="{% link _news/can-a-material-accelerate-its-own-assembly.md %}">Gibson et al.</a>
+<div class="caption" markdown="span">
+LPTEM image from [Gibson et al.]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
 </div>
 
 We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
