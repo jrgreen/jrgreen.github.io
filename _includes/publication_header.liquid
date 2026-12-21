@@ -9,7 +9,7 @@
 {% endif %}
 <header>
   <h3 class="mt-0">
-    <a href="https://doi.org/{{ paper.doi | escape }}">{{ list_title | escape }}</a>
+    <a href="{{ paper.doi_base | default: 'https://doi.org/' | append: paper.doi | escape }}">{{ list_title | escape }}</a>
   </h3>
   <p>{{ paper.byline | escape }}</p>
   <p>

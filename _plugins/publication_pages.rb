@@ -16,6 +16,10 @@ module PublicationCitations
         raise "Missing abstract for #{key}" if paper.fetch("abstract").strip.empty?
         raise "Inconsistent publication date for #{key}" unless Date.iso8601(paper.fetch("published_on")).year == paper.fetch("year")
 
+        if paper["first_published_on"] && Date.iso8601(paper["first_published_on"]) > Date.iso8601(paper["published_on"])
+          raise "First publication is after the issue date for #{key}"
+        end
+
         path = "/publications/#{slug}/"
         raise "Duplicate publication URL #{path}" if site.pages.any? { |p| p.url == path }
 
@@ -43,6 +47,8 @@ module PublicationCitations
       journal = { "@type" => "Periodical", "name" => paper.fetch("journal") }
       volume = { "@type" => "PublicationVolume", "volumeNumber" => paper.fetch("volume"), "isPartOf" => journal }
       container = paper["issue"] ? { "@type" => "PublicationIssue", "issueNumber" => paper["issue"], "isPartOf" => volume } : volume
+      # When an article appears online before its issue, keep the issue date for the journal citation.
+      container["datePublished"] = paper.fetch("published_on") if paper["first_published_on"]
       {
         "@context" => "https://schema.org",
         "@type" => "ScholarlyArticle",
@@ -50,7 +56,7 @@ module PublicationCitations
         "name" => paper.fetch("title"),
         "headline" => paper.fetch("title"),
         "author" => names.map { |name| { "@type" => "Person", "name" => name } },
-        "datePublished" => paper.fetch("published_on"),
+        "datePublished" => paper.fetch("first_published_on", paper.fetch("published_on")),
         "isPartOf" => container,
         "pagination" => paper.fetch("pages"),
         "identifier" => "https://doi.org/#{paper.fetch('doi')}",
