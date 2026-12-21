@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Highlight: Measuring dissipation without knowing the full dynamics"
+title: "Highlight: Speed limits allow us to measure dissipation without knowing the full dynamics"
 date: 2025-03-24 09:00:00-0400
 research_highlight: true
 highlight_paper: ghosal2025dissipation
