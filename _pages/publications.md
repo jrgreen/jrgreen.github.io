@@ -2,6 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
+show_highlights: true
 meta_description: Research publications from the Green Research Group at the University of Massachusetts Boston.
 nav: true
 nav_order: 2

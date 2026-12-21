@@ -35,12 +35,8 @@ This feedback could give us a way to direct growth. By controlling where fibers 
 
 ## Original publication
 
-[Observing the dynamics of an electrochemically driven active material with liquid electron microscopy](https://doi.org/10.1021/acsnano.4c01524)
+{% include highlight_publication.liquid %}
 
-Wyeth Gibson, Justin T. Mulvey, Swetamber Das, Serxho Selmani, Jovany G. Merham, Alexander M. Rakowski, Eric Schwartz, Allon I. Hochbaum, Zhibin Guan, Jason R. Green, Joseph P. Patterson
-
-_ACS Nano_ **2024** 18 (18) 11898–11909
-
-[Open-access article](https://par.nsf.gov/servlets/purl/10507000) · [Published correction](https://doi.org/10.1021/acsnano.4c13820)
+[Published correction](https://doi.org/10.1021/acsnano.4c13820)
 
 Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

@@ -26,12 +26,8 @@ The generality of these limits is particularly striking. They apply to systems a
 
 These results establish a connection between statistical distinguishability and the speed of thermodynamic processes, providing a common framework for understanding the energetic constraints on molecular assembly, motion, and other dynamical functions.
 
-**Original publication**
+## Original publication
 
-[Time–information uncertainty relations in thermodynamics](https://doi.org/10.1038/s41567-020-0981-y)<br>
-Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green<br>
-_Nat. Phys._ **2020** 16 (12) 1211–1215
-
-[Open-access preprint](https://arxiv.org/abs/2001.05418)
+{% include highlight_publication.liquid %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).

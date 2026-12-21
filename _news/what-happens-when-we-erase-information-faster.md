@@ -28,12 +28,8 @@ In a model memory device, we found that accelerating the erasure process increas
 
 These findings suggest that the timing of a thermodynamic process provides an additional means of controlling dissipation, with implications for the design of energy-efficient information processing devices.
 
-**Original publication**
+## Original publication
 
-[Nonequilibrium uncertainty principle from information geometry](https://doi.org/10.1103/PhysRevE.98.032106)<br>
-Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green<br>
-_Phys. Rev. E_ **2018** 98 (3) 032106
-
-[Open-access preprint](https://arxiv.org/abs/1801.02242)
+{% include highlight_publication.liquid %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).

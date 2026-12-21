@@ -11,6 +11,12 @@
     <a href="{{ abstract_url | relative_url }}" aria-label="{{ link_text }} for {{ label }}">{{ link_text }}</a>
     {%- if paper.arxiv or include.compact != true %}&nbsp;·{% endif %}
   {% endif %}
+  {% if page.show_highlights %}
+    {% assign highlight = site.news | where: 'research_highlight', true | where: 'highlight_paper', include.key | first %}
+    {% if highlight %}
+      <a href="{{ highlight.url | relative_url }}" aria-label="Highlight for {{ label }}">Highlight</a>&nbsp;·
+    {% endif %}
+  {% endif %}
   {% if paper.full_text and include.compact != true %}
     <a href="{{ paper.full_text | escape }}">{{ paper.full_text_label | default: 'Open access' }}</a>&nbsp;·
   {% endif %}

@@ -22,12 +22,8 @@ For systems exchanging heat with a thermal reservoir, this relationship has a pa
 
 These results extend to experimentally accessible quantities, including electrical conductivity, and provide a framework for understanding the thermodynamic constraints on the speed of physical processes away from equilibrium.
 
-**Original publication**
+## Original publication
 
-[Maximum speed of dissipation](https://doi.org/10.1103/PhysRevE.109.L052104)<br>
-Swetamber Das, Jason R. Green<br>
-_Phys. Rev. E (Letter)_ **2024** 109 (5) L052104
-
-[Open-access preprint](https://arxiv.org/abs/2305.12047)
+{% include highlight_publication.liquid %}
 
 Read more about [our research on thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation).
