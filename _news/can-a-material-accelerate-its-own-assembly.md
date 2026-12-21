@@ -37,6 +37,6 @@ This feedback could give us a way to direct growth. By controlling where fibers 
 
 {% include highlight_publication.liquid %}
 
-[Published correction](https://doi.org/10.1021/acsnano.4c13820)
+[Published correction](https://doi.org/10.1021/acsnano.4c13820){: data-publication-resource="article" data-doi="10.1021/acsnano.4c13820"}
 
 Read more about [our research on chemically active materials]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials).

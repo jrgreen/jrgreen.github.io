@@ -4,7 +4,9 @@
   {% assign paper_title = paper_title | capitalize %}
 {% endif %}
 <p>
-  <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper_title | escape }}</a><br>
+  <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article" data-doi="{{ paper.doi | escape }}">
+    {{- paper_title | escape -}}</a
+  ><br>
   {{ paper.byline | escape -}}
   <br>
   <em>{{ include.journal | default: paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong>

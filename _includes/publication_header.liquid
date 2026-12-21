@@ -11,7 +11,9 @@
 {% capture byline %}{% include publication_byline.liquid key=include.key %}{% endcapture %}
 <header>
   <h3 class="mt-0">
-    <a href="{{ paper.article_url | default: doi_url | escape }}">{{ list_title | escape }}</a>
+    <a href="{{ paper.article_url | default: doi_url | escape }}" data-publication-resource="article" data-doi="{{ paper.doi | escape }}">
+      {{- list_title | escape -}}
+    </a>
   </h3>
   {% unless page.compact_publication_authors %}
     <p>{{ byline | strip }}</p>
