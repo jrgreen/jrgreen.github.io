@@ -2,6 +2,7 @@
 layout: distill
 permalink: /research/
 title: Research
+compact_publication_authors: true
 meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
 nav: true
 nav_order: 3
@@ -164,7 +165,7 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   <article>
     <header>
       <h3 class="mt-0"><a href="https://www.nature.com/articles/s41567-020-0981-y" target="_blank">Time-information uncertainty relations in thermodynamics</a></h3>
-      <p>Schuyler B. Nicholson, Luis Pedro García-Pintos, Adolfo del Campo, Jason R. Green</p>
+      <p>{% include publication_byline.liquid key="nicholson2020uncertainty" %}</p>
       <p><em>Nat. Phys. </em><strong>2020</strong> 16 (12) p. 1211-1215</p>
     </header>
     {% include publication_links.liquid key="nicholson2020uncertainty" compact=true abstract_fallback="https://www.nature.com/articles/s41567-020-0981-y#Abs1" %}
@@ -173,7 +174,7 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   <article>
     <header>
       <h3 class="mt-0"><a href="https://doi.org/10.1103/PhysRevE.98.032106" target="_blank">Nonequilibrium uncertainty principle from information geometry</a></h3>
-      <p>Schuyler B. Nicholson, Adolfo del Campo, Jason R. Green</p>
+      <p>{% include publication_byline.liquid key="nicholson2018geometry" %}</p>
       <p><em>Phys. Rev. E</em> <strong>2018</strong> 98 (3) 032106</p>
     </header>
     {% include publication_links.liquid key="nicholson2018geometry" compact=true abstract_fallback="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.98.032106" %}
