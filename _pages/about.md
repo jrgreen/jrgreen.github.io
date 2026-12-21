@@ -18,11 +18,11 @@ news: true # includes a list of news items
 social: true # includes social icons at the bottom of the page
 ---
 
-Our group investigates how flows of matter and energy shape the organization, dynamics, and function of molecular systems.
+Led by [Jason R. Green]({% link _pages/profiles.md %}#jason-r-green) at UMass Boston, our group investigates how flows of matter and energy shape the organization, dynamics, and function of molecular systems.
 
 While we can synthesize a remarkable variety of molecular structures, we have far less control over how they assemble, reorganize, and perform work. Living systems accomplish these tasks by continually consuming energy. How can we design synthetic materials with similar capabilities?
 
-We develop theory and computational methods grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Our research focuses on chemically driven self-assembly, thermodynamic speed limits, and the inference of physical mechanisms from experimental data.
+We develop theory and computational methods grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Our research focuses on [chemically driven self-assembly]({% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials), [thermodynamic speed limits]({% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation), and the [inference of physical mechanisms from experimental&nbsp;data]({% link _pages/research.md %}#recent-research-1).
 
 <!--The problems in this direction have an overarching question: how do nonequilibrium flows of matter and energy set the limits and design rules for dynamical function?-->
 
