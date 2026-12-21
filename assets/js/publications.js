@@ -14,27 +14,63 @@ function normalize(text) {
     .trim();
 }
 
-// Use the headings and citations already on the page as the search index.
+// Match short journal names exactly so "PRE" doesn't also find "preprint".
+const journalNames = new Map([
+  ["pnas", "Proceedings of the National Academy of Sciences"],
+  ["jacs", "Journal of the American Chemical Society"],
+  ["pre", "Physical Review E"],
+  ["prl", "Physical Review Letters"],
+  ["prr", "Physical Review Research"],
+  ["prx", "Physical Review X"],
+  ["jcp", "The Journal of Chemical Physics"],
+  ["jpca", "The Journal of Physical Chemistry A"],
+  ["jpcb", "The Journal of Physical Chemistry B"],
+  ["pccp", "Physical Chemistry Chemical Physics"],
+  ["mlst", "Machine Learning: Science and Technology"],
+]);
+
+// Manuscripts can link directly to arXiv or through an arXiv DOI.
+function indexArticle(article) {
+  const header = Array.from(article.querySelector("header").children, (line) => line.textContent);
+  const links = article.querySelector(".publication-links");
+  const { doi, journal } = links ? links.dataset : {};
+  if (journal) journalNames.set(normalize(journal), journal);
+  const preprint = article.querySelector('a[href*="arxiv.org/abs/"], a[href*="doi.org/10.48550/"]');
+  const identifiers = normalize([doi, preprint ? preprint.href : ""].join(" "));
+  const text = normalize([...header, journal].join(" "));
+  return { article, journal, identifiers, text };
+}
+
 const groups = Array.from(document.querySelectorAll(".publication-group"), (section) => {
   const label = section.querySelector("h2").textContent.trim();
   year.add(new Option(label, label));
-  const entries = Array.from(section.querySelectorAll("article"), (article) => ({
-    article,
-    text: normalize(Array.from(article.querySelector("header").children, (line) => line.textContent).join(" ")),
-  }));
+  const entries = Array.from(section.querySelectorAll("article"), indexArticle);
   return { section, label, entries };
 });
 
-function updateResults() {
-  const query = normalize(search.value);
+function makeMatcher(value) {
+  const input = value
+    .trim()
+    .replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, "")
+    .replace(/^(?:https?:\/\/arxiv\.org\/(?:abs|pdf)\/|arxiv:\s*)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/i, "$1");
+  const query = normalize(input);
+  // A DOI can itself contain a journal abbreviation, such as "jcp".
+  if (/^(?:10\.\d+\/|\d{4}\.\d+)/.test(input)) return ({ identifiers }) => identifiers.includes(query);
+  if (journalNames.has(query)) return ({ journal }) => journal === journalNames.get(query);
   const terms = query.split(" ");
+  return ({ text, journal, identifiers }) =>
+    terms.every((term) => (journalNames.has(term) ? journal === journalNames.get(term) : text.includes(term) || identifiers.includes(term)));
+}
+
+function updateResults() {
+  const matchesQuery = makeMatcher(search.value);
   let count = 0;
   for (const { section, label, entries } of groups) {
     const inYear = !year.value || year.value === label;
     let matches = 0;
-    for (const { article, text } of entries) {
-      article.hidden = !inYear || !terms.every((term) => text.includes(term));
-      if (!article.hidden) matches++;
+    for (const entry of entries) {
+      entry.article.hidden = !inYear || !matchesQuery(entry);
+      if (!entry.article.hidden) matches++;
     }
     section.hidden = matches === 0;
     count += matches;

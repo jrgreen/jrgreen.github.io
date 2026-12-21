@@ -2,7 +2,7 @@
 {% assign abstract_url = paper.abstract_url | default: include.abstract_fallback %}
 {% assign citation = '/assets/citations/' | append: include.key %}
 {% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
-<p class="publication-links">
+<p class="publication-links" data-doi="{{ paper.doi | escape }}" data-journal="{{ paper.journal | escape }}">
   {% if abstract_url and page.publication_key != include.key %}
     {% assign link_text = 'Abstract' %}
     {% if paper.correction_of %}
