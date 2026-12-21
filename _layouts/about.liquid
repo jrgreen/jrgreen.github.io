@@ -45,7 +45,7 @@ layout: default
               {% assign paper = site.data.publication_citations[highlight.highlight_paper] %}
               <li class="mb-3">
                 <h3 class="h5 mb-1">
-                  <a href="{{ highlight.url | relative_url }}">{{ highlight.title | remove_first: 'Highlight: ' | escape_once }}</a>
+                  <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
                 </h3>
                 {% if highlight.highlight_summary %}
                   <p class="mb-0">{{ highlight.highlight_summary | escape }}</p>

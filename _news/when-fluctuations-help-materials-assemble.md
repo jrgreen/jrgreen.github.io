@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Highlight: Can fluctuations help materials assemble?"
+title: "Can fluctuations help materials assemble?"
 date: 2026-03-18 09:00:00-0400
 research_highlight: true
 highlight_paper: ueon2026fluctuations
