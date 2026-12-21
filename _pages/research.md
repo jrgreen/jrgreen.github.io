@@ -161,7 +161,11 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 
 [How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
 
+[Does chaos have a speed limit?]({% link _news/does-chaos-have-a-speed-limit.md %})
+
 [What sets the speed limit for a thermodynamic process?]({% link _news/what-sets-the-speed-limit-for-a-thermodynamic-process.md %})
+
+[What happens when we erase information faster?]({% link _news/what-happens-when-we-erase-information-faster.md %})
 
 #### Selected publications
 
