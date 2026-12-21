@@ -289,20 +289,29 @@ $home-column-width: 800px;
     }
   }
 
-  @media (min-width: 576px) {
-    // Match the date column and cell padding of the News table.
-    li {
-      display: grid;
-      grid-template-columns: 20% minmax(0, 1fr);
-      align-items: baseline;
+  // Match the date column and cell padding of the News table.
+  li {
+    display: grid;
+    grid-template-columns: 20% minmax(0, 1fr);
+    align-items: baseline;
+
+    > * {
+      padding: 0 0.3rem;
+    }
+  }
+
+  p {
+    grid-column: 2;
+  }
+
+  // About keeps its stacked layout on small screens.
+  @media (max-width: 575.98px) {
+    .home-navigation + main & li {
+      display: block;
 
       > * {
-        padding: 0 0.3rem;
+        padding: 0;
       }
-    }
-
-    p {
-      grid-column: 2;
     }
   }
 }

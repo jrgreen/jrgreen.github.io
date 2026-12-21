@@ -102,6 +102,10 @@ Small fluctuations in reagent concentrations can transiently increase the amount
 
 [Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
 
+[Can a material accelerate its own assembly?]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
+
+[Can chemical reactions sustain structures that would otherwise dissipate?]({% link _news/can-chemical-reactions-sustain-structures-that-would-otherwise-dissipate.md %})
+
 #### Selected publications
 
 <div class="publication-group">
@@ -156,6 +160,8 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
 [Speed limits allow us to measure dissipation without knowing the full dynamics]({% link _news/measuring-dissipation-without-knowing-the-full-dynamics.md %})
 
 [How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
+
+[What sets the speed limit for a thermodynamic process?]({% link _news/what-sets-the-speed-limit-for-a-thermodynamic-process.md %})
 
 #### Selected publications
 
