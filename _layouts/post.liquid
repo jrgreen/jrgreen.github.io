@@ -41,6 +41,9 @@ layout: default
       <p class="post-meta mb-4" style="color: inherit">
         Paper published <time datetime="{{ published | date: '%Y-%m-%d' }}">{{ published | date: '%B %-d, %Y' }}</time>.
       </p>
+    {% elsif page.archived_event %}
+      {% assign event_date = page.date | date: '%B %-d, %Y' %}
+      <p class="post-meta">{{ page.date_label | default: event_date }}</p>
     {% else %}
       <p class="post-meta">
         Created in {{ page.date | date: '%B %d, %Y' }}
