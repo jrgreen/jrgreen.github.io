@@ -14,6 +14,7 @@ chen2026violation:
   doi: "10.1088/2632-2153/ae6eb8"
   full_text: "https://iopscience.iop.org/article/10.1088/2632-2153/ae6eb8"
   slug: "violation-of-thermodynamic-speed-limits-as-a-criterion-for-physical-model-selection"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2026-05-28"
   journal_label: "Mach. Learn.: Sci. Technol."
   description: >-
@@ -57,6 +58,7 @@ zeinalvand2026nanoscale:
   pages: "17967-17976"
   doi: "10.1021/jacs.6c00997"
   slug: "nanoscale-interfacial-organization-governs-maturation-and-collapse-in-passive-versus-active-condensates"
+  research_topic: "active-materials"
   published_on: "2026-04-24"
   journal_label: "J. Am. Chem. Soc."
   list_sentence_case: true
@@ -126,6 +128,7 @@ ueon2026fluctuations:
   doi: "10.1073/pnas.2531136123"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/"
   slug: "transiently-amplified-fluctuations-assemble-dissipative-materials"
+  research_topic: "active-materials"
   published_on: "2026-03-18"
   journal_label: "Proc. Natl. Acad. Sci. USA"
   description: >-
@@ -254,6 +257,7 @@ ghosal2025dissipation:
   arxiv: "2406.05333"
   # A stable slug opts this record into a standalone abstract page.
   slug: "dissipation-rates-from-experimental-uncertainty"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2025-03-24"
   journal_label: "Phys. Rev. Res. (Letter)"
   description: "Aishani Ghosal and Jason R. Green use measurable fluctuations to estimate heat and entropy production rates in systems driven away from equilibrium."
@@ -323,6 +327,7 @@ das2024maximum:
   full_text_label: "Full text (PDF)"
   arxiv: "2305.12047"
   slug: "maximum-speed-of-dissipation"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2024-05-10"
   journal_label: "Phys. Rev. E (Letter)"
   doi_base: "https://journals.aps.org/pre/abstract/"
@@ -364,6 +369,7 @@ gibson2024observing:
   full_text: "https://par.nsf.gov/servlets/purl/10507000"
   full_text_label: "Full text (PDF)"
   slug: "observing-the-dynamics-of-an-electrochemically-driven-active-material-with-liquid-electron-microscopy"
+  research_topic: "active-materials"
   published_on: "2024-04-22"
   journal_label: "ACS Nano"
   list_sentence_case: true
@@ -403,6 +409,7 @@ hurst2024cryoem:
   doi: "10.1039/D3SC05790A"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10793653/"
   slug: "cryoem-reveals-the-complex-self-assembly-of-a-chemically-driven-disulfide-hydrogel"
+  research_topic: "active-materials"
   published_on: "2024-01-17"
   first_published_on: "2023-12-18"
   journal_label: "Chemical Science"
@@ -584,6 +591,7 @@ das2023chaos:
   full_text_label: "Open access (PDF)"
   arxiv: "2110.06993"
   slug: "speed-limits-on-deterministic-chaos-and-dissipation"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2023-02-10"
   journal_label: "Phys. Rev. Res. (Letter)"
   doi_base: "https://link.aps.org/doi/"
@@ -868,6 +876,7 @@ nicholson2020uncertainty:
   full_text_label: "Full text (PDF)"
   arxiv: "2001.05418"
   slug: "time-information-uncertainty-relations-in-thermodynamics"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2020-09-21"
   journal_label: "Nat. Phys."
   article_url: "https://www.nature.com/articles/s41567-020-0981-y"
@@ -1034,6 +1043,7 @@ nicholson2018geometry:
   doi: "10.1103/PhysRevE.98.032106"
   arxiv: "1801.02242"
   slug: "nonequilibrium-uncertainty-principle-from-information-geometry"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2018-09-05"
   journal_label: "Phys. Rev. E"
   description: >-

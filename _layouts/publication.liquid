@@ -64,6 +64,19 @@ layout: default
       </p>
     {% endif %}
   {% endif %}
+  {% case paper.research_topic %}
+    {% when 'active-materials' %}
+      <p>
+        Read more about
+        <a href="{% link _pages/research.md %}#controlling-the-dynamics-of-chemically-active-materials">our research on chemically active materials</a
+        >.
+      </p>
+    {% when 'thermodynamic-speed-limits' %}
+      <p>
+        Read more about
+        <a href="{% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation">our research on thermodynamic speed limits</a>.
+      </p>
+  {% endcase %}
   <hr>
   <a href="{{ '/publications/' | relative_url }}">All publications</a>
 </article>
