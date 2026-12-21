@@ -12,6 +12,13 @@ layout: default
       <a href="https://doi.org/{{ paper.doi | escape }}">doi:{{ paper.doi | escape }}</a>
     </p>
   </header>
+  {% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
+  {% for highlight in highlights %}
+    <p>
+      <strong>Research highlight</strong><br>
+      <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
+    </p>
+  {% endfor %}
   <h2 class="h4 mt-4">Abstract</h2>
   <p>{{ paper.abstract | escape }}</p>
   {% include publication_links.liquid key=page.publication_key %}
