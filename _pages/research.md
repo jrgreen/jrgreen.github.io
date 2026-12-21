@@ -140,6 +140,8 @@ Here, $$I_F$$ is the Fisher information with respect to time. Its square root se
 
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
 
+[How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
+
 <div class="publication-group">
   <article>
     <header>
