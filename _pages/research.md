@@ -73,6 +73,8 @@ Examples include self-assembling structures in active materials and molecular sw
 We build coarse-grained models and theory grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Using these models and data-driven inference, we quantify tradeoffs between speed, accuracy, stability, and energy use and infer mechanisms from experimental data.
 Our goal is to deliver predictive frameworks that guide experiments and enable the rational design of energy-efficient synthetic materials.
 
+[Browse all research highlights]({% link _pages/research_highlights.md %})
+
 ## Controlling the dynamics of chemically active materials
 
 Several questions motivate our research: How do we design atom- and energy-efficient syntheses of dynamic forms of matter with tailored functionality?
