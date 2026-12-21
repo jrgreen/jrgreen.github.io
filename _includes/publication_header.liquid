@@ -1,0 +1,12 @@
+{% assign paper = site.data.publication_citations[include.key] %}
+<header>
+  <h3 class="mt-0">
+    <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.title | escape }}</a>
+  </h3>
+  <p>{{ paper.byline | escape }}</p>
+  <p>
+    <em>{{ paper.journal_label | default: paper.journal | escape }}</em> <strong>{{ paper.year }}</strong> {{ paper.volume -}}
+    {% if paper.issue %} ({{ paper.issue }}){% endif %}
+    {{ paper.pages }}
+  </p>
+</header>
