@@ -1,0 +1,78 @@
+{% assign paper = site.data.publication_citations[page.highlight_paper] %}
+{% assign first_author = paper.authors | first | split: ',' | first %}
+<figure class="experiments {{ page.movie_layout }}" id="watch-the-experiments" aria-label="{{ page.movie_label | escape }}">
+  {% assign downloads = '' %}
+  {% capture players %}
+    {% for movie in page.movies %}
+      {% assign base = '/assets/video/highlights/' | append: movie.file %}
+      {% capture download %}
+        <a class="film-download" data-for="{{ movie.file }}" href="https://ndownloader.figshare.com/files/{{ movie.figshare }}"
+          aria-label="Download Movie {{ movie.number }}, {{ movie.title | escape }} from Figshare" title="Download Movie {{ movie.number }} from Figshare">
+          Movie {{ movie.number }}
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
+          </svg>
+        </a>
+      {% endcapture %}
+      {% if page.movie_layout == 'wide' %}
+        {% assign downloads = downloads | append: download %}
+      {% endif %}
+      <div class="cinema {{ movie.file }}" id="view-{{ movie.file }}" data-name="{{ movie.title | escape }}" data-start="{{ movie.data_start | default: 0 }}">
+        {% if page.movie_layout == 'paired' %}
+          <div class="movie-label"><h3>{{ movie.title | escape }}</h3>{{ download }}</div>
+        {% endif %}
+        <div class="screen">
+          <video controls muted playsinline preload="none"
+            aria-label="{{ movie.title | escape }}, Movie {{ movie.number }}" aria-describedby="desc-{{ movie.file }}"
+            src="{{ base | append: '.mp4' | relative_url }}" poster="{{ base | append: '.png' | relative_url }}">
+          </video>
+        </div>
+        <div class="film-controls" hidden>
+          <button type="button" class="play-film" aria-label="Play {{ movie.title | escape }}">
+            <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4 20 12 7 20Z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.4" aria-hidden="true"><path d="M8 4v16m8-16v16"/></svg>
+          </button>
+          <input aria-label="Seek in {{ movie.title | escape }}" type="range" min="0" max="{{ movie.seconds }}" step="0.05" value="0">
+          <span class="timer" aria-hidden="true"></span>
+          <button type="button" class="expand-film" aria-label="Full screen for {{ movie.title | escape }}" title="Full screen">
+            <svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+            </svg>
+          </button>
+        </div>
+        <span class="sr-only" id="desc-{{ movie.file }}">{{ movie.description | escape }}</span>
+      </div>
+    {% endfor %}
+  {% endcapture %}
+  {% if page.movie_layout == 'wide' %}
+    <div class="film-options">
+      <div class="film-choices" role="group" aria-label="Choose an experiment" hidden>
+        {% for movie in page.movies %}
+          <button type="button" aria-controls="view-{{ movie.file }}" data-view="{{ movie.file }}">{{ movie.title | escape }}</button>
+        {% endfor %}
+      </div>
+      <div class="download-place">{{ downloads }}</div>
+    </div>
+    {{ players }}
+  {% else %}
+    <div class="two-movies">{{ players }}</div>
+  {% endif %}
+  <figcaption>
+    {% if page.movie_caption %}
+      {{ page.movie_caption | escape }}
+    {% else %}
+      {% for movie in page.movies %}
+        <span data-for="{{ movie.file }}">{{ movie.caption | escape }}</span>
+      {% endfor %}
+    {% endif %}
+    <a href="https://doi.org/{{ paper.doi }}" data-publication-resource="article" data-doi="{{ paper.doi }}">
+      {{- first_author | escape }} et al., <i>{{ paper.journal_label | escape }}</i> ({{ paper.year }})</a
+    >
+    ·
+    <a
+      href="https://creativecommons.org/licenses/by-nc/4.0/"
+      title="Original movies and extracted stills. Blank margins are hidden in the inline view."
+      >CC BY-NC 4.0</a
+    >
+  </figcaption>
+</figure>
