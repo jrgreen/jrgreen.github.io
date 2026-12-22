@@ -14,17 +14,15 @@ _Chemical reactions that simultaneously assemble and disassemble a material can 
 
 In the hydrogel we studied, molecules assemble into long fibers that form a network capable of holding water. One chemical reaction drives the formation of these fibers, while a second reaction drives their disassembly.
 
-When we allowed the hydrogel to form and then initiated its disassembly, we observed something unexpected. As the fibers broke apart, they formed short rods that arranged themselves into ordered stacks. Within ten minutes, these stacks had largely disappeared.
+In collaboration with [Joe Patterson’s group](https://www.thepattersonlab.com/) at the University of California, Irvine, we investigated how the timing of these competing reactions influences the structures that form. Our joint study, published in _Chemical Science_, combined time-resolved cryogenic electron microscopy experiments performed by the Patterson group with kinetic Monte Carlo simulations developed in our group at UMass Boston.
 
-When we allowed both chemical reactions to proceed simultaneously, the stacked structures persisted for approximately six hours.
+We found that initiating disassembly after the hydrogel had formed produced an unexpected intermediate structure. As the fibers broke apart, they formed short rods that arranged themselves into ordered stacks. Within ten minutes, these stacks had largely disappeared.
+
+When both chemical reactions proceeded simultaneously, however, the stacked structures persisted for approximately six hours.
 
 How can competing chemical reactions sustain an otherwise transient structure?
 
-In collaboration with [Joe Patterson and his group](https://www.thepattersonlab.com/) at the University of California, Irvine, we investigated this question in a chemically driven hydrogel.
-
-In a study published in _Chemical Science_, we used time-resolved cryogenic electron microscopy to follow the evolution of molecular structures as oxidation and reduction reactions drove the formation and breakdown of nanofibers.
-
-Our kinetic Monte Carlo simulations revealed that simultaneous chemical driving allows molecules to undergo repeated cycles of assembly and disassembly. These cycles prolong the period over which intermediate structures can persist.
+Our simulations revealed that simultaneous chemical driving allows molecules to undergo repeated cycles of assembly and disassembly. These cycles prolong the period over which intermediate structures can persist.
 
 The simulations also suggested that maintaining an assembled structure may require substantially less chemical fuel than forming it initially.
 

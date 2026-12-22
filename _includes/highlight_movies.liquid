@@ -65,6 +65,10 @@
         <span data-for="{{ movie.file }}">{{ movie.caption | escape }}</span>
       {% endfor %}
     {% endif %}
+    {% if include.microscopy == 'patterson' %}
+      <br>
+      Microscopy by the <a href="https://www.thepattersonlab.com/">Patterson Lab</a>, UC Irvine.
+    {% endif %}
     <a href="https://doi.org/{{ paper.doi }}" data-publication-resource="article" data-doi="{{ paper.doi }}">
       {{- first_author | escape }} et al., <i>{{ paper.journal_label | escape }}</i> ({{ paper.year }})</a
     >

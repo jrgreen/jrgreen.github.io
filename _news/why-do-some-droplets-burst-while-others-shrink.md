@@ -28,15 +28,13 @@ related_posts: false
 
 _The nanoscale organization of a droplet’s interface can determine whether it gradually dissolves or suddenly collapses._
 
-Some peptide droplets gradually shrink as they dissolve. Others burst spontaneously, disappearing within a second after maintaining a nearly constant size for tens of seconds.
+Using liquid-phase electron microscopy, [Joe Patterson’s group](https://www.thepattersonlab.com/) at the University of California, Irvine, captured two distinct ways in which peptide droplets dissolve. Some gradually shrink. Others burst spontaneously, disappearing within a second after maintaining a nearly constant size for tens of seconds.
 
-{% include highlight_movies.liquid %}
+{% include highlight_movies.liquid microscopy="patterson" %}
 
 What determines whether a droplet shrinks or bursts?
 
-We investigated this question in collaboration with [Joe Patterson and his group](https://www.thepattersonlab.com/) at the University of California, Irvine.
-
-In a study published in the _Journal of the American Chemical Society_, we combined liquid and cryogenic electron microscopy, optical imaging, and computational modeling to investigate the internal organization and dynamics of peptide condensates.
+We investigated this question in collaboration with the Patterson group. In our joint study, published in the _Journal of the American Chemical Society_, we combined liquid-phase and cryogenic electron microscopy, optical imaging, and computational modeling to investigate the internal organization and dynamics of peptide condensates.
 
 We found that passive droplets develop membrane-like interfaces as they age. These interfaces stabilize distinct internal phases and promote the formation of increasingly ordered structures. Droplets that readily fuse when freshly prepared can lose this ability within an hour.
 
