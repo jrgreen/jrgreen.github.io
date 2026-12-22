@@ -36,15 +36,31 @@ layout: page
             {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
             {{ profile_content | markdownify }}
           {% endif %}
-          {% if profile.all_publications %}
-            <p><a href="{% link _pages/publications.md %}">All publications</a></p>
-          {% elsif profile.publication_name %}
-            <p>
-              <a
-                href="{% link _pages/publications.md %}?author={{ profile.publication_name | url_encode }}"
-                aria-label="Publications with our group by {{ profile.name | escape }}"
-                >Publications with our group</a
-              >
+          {% if profile.all_publications or profile.publication_name or profile.orcid_id or profile.umb_profile %}
+            <p class="d-flex flex-column flex-sm-row flex-wrap align-items-start">
+              {% if profile.all_publications %}
+                <a href="{% link _pages/publications.md %}">All publications</a>
+              {% elsif profile.publication_name %}
+                <a
+                  href="{% link _pages/publications.md %}?author={{ profile.publication_name | url_encode }}"
+                  aria-label="Publications with our group by {{ profile.name | escape }}"
+                  >Publications with our group</a
+                >
+              {% endif %}
+              {% if profile.orcid_id %}
+                {% if profile.all_publications or profile.publication_name %}
+                  <span class="d-none d-sm-inline mx-1" aria-hidden="true">·</span>
+                {% endif %}
+                <a class="text-nowrap" href="https://orcid.org/{{ profile.orcid_id }}" aria-label="ORCID for {{ profile.name | escape }}"
+                  ><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a
+                >
+              {% endif %}
+              {% if profile.umb_profile %}
+                {% if profile.all_publications or profile.publication_name or profile.orcid_id %}
+                  <span class="d-none d-sm-inline mx-1" aria-hidden="true">·</span>
+                {% endif %}
+                <a href="{{ profile.umb_profile | escape }}">UMass Boston profile</a>
+              {% endif %}
             </p>
           {% endif %}
         </div>
