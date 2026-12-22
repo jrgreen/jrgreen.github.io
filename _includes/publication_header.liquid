@@ -9,12 +9,13 @@
   {% assign comma = ',' %}
 {% endif %}
 {% capture byline %}{% include publication_byline.liquid key=include.key %}{% endcapture %}
+{% assign heading = include.heading | default: 'h3' %}
 <header>
-  <h3 class="mt-0">
+  <{{ heading }} class="mt-0">
     <a href="{{ paper.article_url | default: doi_url | escape }}" data-publication-resource="article" data-doi="{{ paper.doi | escape }}">
       {{- list_title | escape -}}
     </a>
-  </h3>
+  </{{ heading }}>
   {% unless page.compact_publication_authors %}
     <p>{{ byline | strip }}</p>
   {% endunless %}
