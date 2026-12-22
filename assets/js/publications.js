@@ -1,11 +1,14 @@
 const filters = document.getElementById("publication-filters");
 const search = filters.querySelector("input");
-const year = filters.querySelector("select");
+const subject = filters.querySelector("#publication-subject");
+const year = filters.querySelector("#publication-year");
 const status = filters.querySelector('[role="status"]');
 const clear = filters.querySelector("button");
 const params = new URLSearchParams(window.location.search);
 let linkedAuthor = params.get("author");
 search.value = linkedAuthor || params.get("q") || "";
+const topic = params.get("topic");
+if (Array.from(subject.options).some((option) => option.value === topic)) subject.value = topic;
 
 // Match accented names and journal abbreviations with or without punctuation.
 function normalize(text) {
@@ -43,7 +46,8 @@ function indexArticle(article) {
   const text = normalize([...header, journal].join(" "));
   // Both manuscripts and published papers list authors. Ignore equal-contribution marks.
   const authors = header[1].split(",").map((name) => name.replace(/\*/g, "").trim());
-  return { article, journal, identifiers, text, authors };
+  const subjects = (article.dataset.subjects || "").split(/\s+/);
+  return { article, journal, identifiers, text, authors, subjects };
 }
 
 const groups = Array.from(document.querySelectorAll(".publication-group"), (section) => {
@@ -76,14 +80,15 @@ function updateResults() {
     const inYear = !year.value || year.value === label;
     let matches = 0;
     for (const entry of entries) {
-      entry.article.hidden = !inYear || !matchesQuery(entry);
+      const inSubject = !subject.value || entry.subjects.includes(subject.value);
+      entry.article.hidden = !inYear || !inSubject || !matchesQuery(entry);
       if (!entry.article.hidden) matches++;
     }
     section.hidden = matches === 0;
     count += matches;
   }
-  status.textContent = count ? `${count} ${count === 1 ? "entry" : "entries"}` : "No matches. Try another search or year.";
-  clear.hidden = !search.value && !year.value;
+  status.textContent = count ? `${count} ${count === 1 ? "entry" : "entries"}` : "No matches. Try another search, subject or year.";
+  clear.hidden = !search.value && !subject.value && !year.value;
   status.classList.toggle("sr-only", clear.hidden);
 }
 
@@ -91,7 +96,7 @@ function updateResults() {
 function applyFilters() {
   updateResults();
   const url = new URL(window.location.href);
-  const values = { author: linkedAuthor, q: linkedAuthor ? "" : search.value.trim(), year: year.value };
+  const values = { author: linkedAuthor, q: linkedAuthor ? "" : search.value.trim(), topic: subject.value, year: year.value };
   for (const [key, value] of Object.entries(values)) {
     if (value) url.searchParams.set(key, value);
     else url.searchParams.delete(key);
@@ -104,6 +109,7 @@ search.addEventListener("input", () => {
   linkedAuthor = null;
   applyFilters();
 });
+subject.addEventListener("change", applyFilters);
 year.addEventListener("change", applyFilters);
 clear.addEventListener("click", () => {
   linkedAuthor = null;

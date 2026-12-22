@@ -1046,8 +1046,16 @@ footer.sticky-bottom {
 
   .publication-controls {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 12rem;
+    grid-template-columns: minmax(0, 1fr) 22rem 10.5rem;
     gap: 1rem;
+
+    @media (max-width: 991px) {
+      grid-template-columns: minmax(0, 1fr) 9rem;
+
+      > :first-child {
+        grid-column: 1 / -1;
+      }
+    }
 
     @media (max-width: 575px) {
       grid-template-columns: minmax(0, 1fr);
@@ -1075,6 +1083,18 @@ footer.sticky-bottom {
   input::placeholder {
     color: inherit;
     opacity: 0.7;
+  }
+
+  // Keep long subject names visible inside the native menu on small phones.
+  @media (max-width: 389px) {
+    select {
+      padding-inline: 0.5rem;
+    }
+
+    select,
+    input::placeholder {
+      font-size: clamp(0.8125rem, 5vw - 0.1875rem, 1rem);
+    }
   }
 
   :focus-visible {

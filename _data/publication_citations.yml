@@ -1,5 +1,8 @@
 # Use the same key in the publication_links include and both citation downloads.
 # Keep volume, issue, pages and arXiv IDs as strings to preserve leading zeros.
+# For new papers, use code_url for public software and data_url for public data.
+# Supply a full HTTPS URL, preferably a DOI link to the version used in the paper.
+# Omit either field when unavailable. Older code_doi badges remain when code_url is absent.
 
 chen2026violation:
   title: "Violation of thermodynamic speed limits as a criterion for physical model selection"
