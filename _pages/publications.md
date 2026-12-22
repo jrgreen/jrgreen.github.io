@@ -81,7 +81,7 @@ Under revision
 <section class="publication-group">
   <h2 id="manuscripts">Manuscripts</h2>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
     <header>
       <h3><em>Deterministic transient growth amplifies excess fluctuations in chemical Fokker-Planck dynamics</em></h3>
       <p>Shiqi Chen<sup>*</sup>, Tae Hyun Ueon<sup>*</sup>, Jason R. Green</p>
@@ -90,7 +90,7 @@ Under revision
     <p><sup>*</sup> These authors contributed equally.</p>
   </article>
 
-  <article>
+  <article data-subjects="stochastic-processes-and-thermodynamics">
     <header>
       <h3><em>Entropy production bounds for linear Langevin dynamics with anisotropic diffusion</em></h3>
       <p>Shiqi Chen, Jason R. Green</p>
@@ -98,7 +98,7 @@ Under revision
     </header>
   </article>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
     <header>
       <h3><em><a href="https://arxiv.org/abs/2607.24163">Dynamic hysteresis in an autocatalytic reaction network</a></em></h3>
       <p>Sheela Yadav, Jason R. Green, Moupriya Das</p>
@@ -107,7 +107,7 @@ Under revision
     <p><a href="https://arxiv.org/abs/2607.24163" target="_blank">arXiv</a></p>
   </article>
 
-  <article>
+  <article data-subjects="stochastic-processes-and-thermodynamics">
     <header>
       <h3><em><a href="https://doi.org/10.48550/arXiv.2607.12093">Harvesting reshapes dynamical populations</a></em></h3>
       <p>R. K. Singh, Michael Assaf, Jason R. Green, Erez Aghion</p>
@@ -116,7 +116,7 @@ Under revision
     <p><a href="https://doi.org/10.48550/arXiv.2607.12093" target="_blank">arXiv</a></p>
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials">
     <header>
       <h3><em>Reciprocity-breaking via nanoscale surface asymmetries stabilizes metastable phases in metal particles</em></h3>
       <p>Andrew Martin, Jason R. Green, Martin M. Thuo</p>
@@ -124,7 +124,7 @@ Under revision
     </header>
   </article>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits inference-and-model-selection">
     <header>
       <h3><em>Thermodynamic speed limits from the regression of information</em></h3>
       <p>Schuyler B. Nicholson, Jason R. Green</p>
@@ -140,22 +140,22 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2026">2026</h2>
 
-  <article>
+  <article data-subjects="inference-and-model-selection thermodynamic-speed-limits">
     {% include publication_header.liquid key="chen2026violation" %}
     {% include publication_links.liquid key="chen2026violation" %}
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials">
     {% include publication_header.liquid key="zeinalvand2026nanoscale" %}
     {% include publication_links.liquid key="zeinalvand2026nanoscale" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2026volume" %}
     {% include publication_links.liquid key="das2026volume" %}
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="ueon2026fluctuations" %}
     {% include publication_links.liquid key="ueon2026fluctuations" %}
   </article>
@@ -164,22 +164,22 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2025">2025</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="sahbani2025contraction" %}
     {% include publication_links.liquid key="sahbani2025contraction" %}
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials thermodynamic-speed-limits">
     {% include publication_header.liquid key="martin2025kauzmann" %}
     {% include publication_links.liquid key="martin2025kauzmann" %}
   </article>
 
-  <article>
+  <article data-subjects="inference-and-model-selection thermodynamic-speed-limits">
     {% include publication_header.liquid key="ghosal2025dissipation" %}
     {% include publication_links.liquid key="ghosal2025dissipation" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems thermodynamic-speed-limits">
     {% include publication_header.liquid key="das2025spectral" %}
     {% include publication_links.liquid key="das2025spectral" %}
   </article>
@@ -188,17 +188,17 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2024">2024</h2>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2024maximum" %}
     {% include publication_links.liquid key="das2024maximum" %}
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="gibson2024observing" %}
     {% include publication_links.liquid key="gibson2024observing" %}
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="hurst2024cryoem" %}
     {% include publication_links.liquid key="hurst2024cryoem" %}
   </article>
@@ -207,27 +207,27 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2023">2023</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="sahbani2023fisher" %}
     {% include publication_links.liquid key="sahbani2023fisher" %}
   </article>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks chaos-and-dynamical-systems">
     {% include publication_header.liquid key="nicolaou2023multistability" %}
     {% include publication_links.liquid key="nicolaou2023multistability" %}
   </article>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="aghion2023timescales" %}
     {% include publication_links.liquid key="aghion2023timescales" %}
   </article>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="aghion2023mechanical" %}
     {% include publication_links.liquid key="aghion2023mechanical" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems thermodynamic-speed-limits">
     {% include publication_header.liquid key="das2023chaos" %}
     {% include publication_links.liquid key="das2023chaos" %}
   </article>
@@ -236,27 +236,27 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2022">2022</h2>
 
-  <article>
+  <article data-subjects="stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="bone2022optimizing" %}
     {% include publication_links.liquid key="bone2022optimizing" %}
   </article>
 
-  <article>
+  <article data-subjects="stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="bone2022paths" %}
     {% include publication_links.liquid key="bone2022paths" %}
   </article>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="mondal2022scaling" %}
     {% include publication_links.liquid key="mondal2022scaling" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2022density" %}
     {% include publication_links.liquid key="das2022density" %}
   </article>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits">
     {% include publication_header.liquid key="garciapintos2022unifying" %}
     {% include publication_links.liquid key="garciapintos2022unifying" %}
   </article>
@@ -265,17 +265,17 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2020">2020</h2>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks combustion">
     {% include publication_header.liquid key="nicolaou2020nonnormality" %}
     {% include publication_links.liquid key="nicolaou2020nonnormality" %}
   </article>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="nicholson2020uncertainty" %}
     {% include publication_links.liquid key="nicholson2020uncertainty" %}
   </article>
 
-  <article>
+  <article data-subjects="combustion">
     {% include publication_header.liquid key="bertels2020reaxff" %}
     {% include publication_links.liquid key="bertels2020reaxff" %}
   </article>
@@ -284,13 +284,13 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2019">2019</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2019critical" %}
     {% include publication_links.liquid key="das2019critical" %}
     <!-- It is well known that cooling a fluid to its liquid-vapor critical point will cause a striking transformation -- the fluid will suddenly appear cloudy. But, what happens to the degree of chaos in the molecular motion as the fluid approaches the critical point and begins to practice splitting into liquid and gas? -->
   </article>
 
-  <article>
+  <article data-subjects="self-assembly-and-materials stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="nicholson2019transient" %}
     {% include publication_links.liquid key="nicholson2019transient" %}
     <p><strong><em>Invited submission to the "Deciphering Molecular Complexity in Dynamics and Kinetics - From the Single Molecule to the Single Cell Level" </em></strong><a href="https://pubs.acs.org/page/jpcbfk/vsi/molecular-complexity" target="_blank">issue</a></p>
@@ -300,23 +300,23 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2018">2018</h2>
 
-  <article>
+  <article data-subjects="thermodynamic-speed-limits stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="nicholson2018geometry" %}
     {% include publication_links.liquid key="nicholson2018geometry" %}
   </article>
 
-  <article>
+  <article data-subjects="combustion chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="newcomb2018explosion" %}
     {% include publication_links.liquid key="newcomb2018explosion" %}
     <p><strong><em>Selected as a 2018 PCCP HOT Article.</em></strong></p>
   </article>
 
-  <article>
+  <article data-subjects="stochastic-processes-and-thermodynamics">
     {% include publication_header.liquid key="nicholson2018entrance" %}
     {% include publication_links.liquid key="nicholson2018entrance" %}
   </article>
 
-  <article>
+  <article data-subjects="combustion inference-and-model-selection">
     {% include publication_header.liquid key="nicholson2018sequences" %}
     {% include publication_links.liquid key="nicholson2018sequences" %}
   </article>
@@ -325,28 +325,28 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2017">2017</h2>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks ion-chemistry-and-mass-spectrometry">
     {% include publication_header.liquid key="alaghemandi2017nonexponential" %}
     {% include publication_links.liquid key="alaghemandi2017nonexponential" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2017averaging" %}
     {% include publication_links.liquid key="das2017averaging" %}
     <p><strong><em>Featured on </em></strong><a href="https://web.archive.org/web/20171024185725/http://physicsbuzz.physicscentral.com:80/2017/10/quantifying-chaos-to-understand-liquids.html" target="_blank"><strong><em>Physics Buzz</em></strong></a></p>
   </article>
 
-  <article>
+  <article data-subjects="combustion chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="newcomb2017coexistence" %}
     {% include publication_links.liquid key="newcomb2017coexistence" %}
   </article>
 
-  <article>
+  <article data-subjects="combustion chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="alaghemandi2017ignition" %}
     {% include publication_links.liquid key="alaghemandi2017ignition" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="das2017extensivity" %}
     {% include publication_links.liquid key="das2017extensivity" %}
   </article>
@@ -355,12 +355,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2016">2016</h2>
 
-  <article>
+  <article data-subjects="inference-and-model-selection combustion">
     {% include publication_header.liquid key="nicholson2016mechanisms" %}
     {% include publication_links.liquid key="nicholson2016mechanisms" %}
   </article>
 
-  <article>
+  <article data-subjects="combustion chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="alaghemandi2016reactive" %}
     {% include publication_links.liquid key="alaghemandi2016reactive" %}
   </article>
@@ -369,7 +369,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2015">2015</h2>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks inference-and-model-selection">
     {% include publication_header.liquid key="nichols2015order" %}
     {% include publication_links.liquid key="nichols2015order" %}
   </article>
@@ -378,7 +378,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2014">2014</h2>
 
-  <article>
+  <article data-subjects="chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="flynn2014disorder" %}
     {% include publication_links.liquid key="flynn2014disorder" %}
   </article>
@@ -387,12 +387,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2013">2013</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="green2013relationship" %}
     {% include publication_links.liquid key="green2013relationship" %}
   </article>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="costa2013extending" %}
     {% include publication_links.liquid key="costa2013extending" %}
   </article>
@@ -401,7 +401,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2012">2012</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="green2012chaotic" %}
     {% include publication_links.liquid key="green2012chaotic" %}
   </article>
@@ -410,12 +410,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2011">2011</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="green2011motion" %}
     {% include publication_links.liquid key="green2011motion" %}
   </article>
 
-  <article>
+  <article data-subjects="ion-chemistry-and-mass-spectrometry">
     {% include publication_header.liquid key="green2011bowls" %}
     {% include publication_links.liquid key="green2011bowls" %}
   </article>
@@ -424,7 +424,7 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2009">2009</h2>
 
-  <article>
+  <article data-subjects="chaos-and-dynamical-systems">
     {% include publication_header.liquid key="green2009vectors" %}
     {% include publication_links.liquid key="green2009vectors" %}
   </article>
@@ -433,12 +433,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2005">2005</h2>
 
-  <article>
+  <article data-subjects="ion-chemistry-and-mass-spectrometry">
     {% include publication_header.liquid key="gologan2005ions" %}
     {% include publication_links.liquid key="gologan2005ions" %}
   </article>
 
-  <article>
+  <article data-subjects="ion-chemistry-and-mass-spectrometry chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="green2005correction" %}
     {% include publication_links.liquid key="green2005correction" %}
   </article>
@@ -447,12 +447,12 @@ We show how thermodynamic uncertainty relations and speed limits on nonequilibri
 <section class="publication-group">
   <h2 id="2004">2004</h2>
 
-  <article>
+  <article data-subjects="ion-chemistry-and-mass-spectrometry chemical-kinetics-and-reaction-networks">
     {% include publication_header.liquid key="green2004inverse" %}
     {% include publication_links.liquid key="green2004inverse" %}
   </article>
 
-  <article>
+  <article data-subjects="ion-chemistry-and-mass-spectrometry">
     {% include publication_header.liquid key="cooks2004collisions" %}
     {% include publication_links.liquid key="cooks2004collisions" %}
   </article>

@@ -158,6 +158,8 @@ Small fluctuations in reagent concentrations can transiently increase the amount
   </article>
 </div>
 
+[View all publications on self-assembly and materials]({% link _pages/publications.md %}?topic=self-assembly-and-materials)
+
 ---
 
 ## Thermodynamic speed limits on dissipation
@@ -233,3 +235,5 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
     {% include publication_links.liquid key="nicholson2018geometry" compact=true %}
   </article>
 </div>
+
+[View all publications on thermodynamic speed limits]({% link _pages/publications.md %}?topic=thermodynamic-speed-limits)
