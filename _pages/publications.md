@@ -99,7 +99,7 @@ Under revision
   </article>
 
   <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
-    {% include manuscript_entry.liquid key=yadav2026hysteresis %}
+    {% include manuscript_entry.liquid key="yadav2026hysteresis" %}
   </article>
 
   <article data-subjects="stochastic-processes-and-thermodynamics">
