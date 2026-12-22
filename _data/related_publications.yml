@@ -1,5 +1,6 @@
 # Use keys from publication_citations.yml, with the closest connection first.
 # The correction and original article link to each other separately.
+yadav2026hysteresis: [nicolaou2023multistability, mondal2022scaling]
 chen2026violation: [ghosal2025dissipation, nicholson2020uncertainty, nicholson2018geometry]
 zeinalvand2026nanoscale: [hurst2024cryoem, gibson2024observing, martin2025kauzmann]
 das2026volume: [das2022density, sahbani2025contraction, green2009vectors]

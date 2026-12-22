@@ -7,9 +7,15 @@ layout: default
     <h1 class="h2">{{ page.title | escape }}</h1>
     <p class="mb-1">{{ paper.byline | escape }}</p>
     <p>
-      <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
-      <br>
-      <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">doi:{{ paper.doi | escape }}</a>
+      {% if paper.preprint %}
+        <strong>Preprint</strong> · Posted {{ paper.published_on | date: '%B %-d, %Y' }} · {{ paper.status | escape }} for publication
+        <br>
+        <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.doi | escape }}</a>
+      {% else %}
+        <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
+        <br>
+        <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">doi:{{ paper.doi | escape }}</a>
+      {% endif %}
     </p>
     {% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
     {% for highlight in highlights %}
@@ -27,7 +33,11 @@ layout: default
     </p>
   {% else %}
     <h2 class="h4 mt-4">Abstract</h2>
-    <p>{{ paper.abstract | escape }}</p>
+    {% if paper.preprint %}
+      {{ paper.abstract | escape | markdownify }}
+    {% else %}
+      <p>{{ paper.abstract | escape }}</p>
+    {% endif %}
     {% if paper.correction %}
       {% assign correction = site.data.publication_citations[paper.correction] %}
       <p>
@@ -35,7 +45,18 @@ layout: default
       </p>
     {% endif %}
   {% endif %}
-  {% include publication_links.liquid key=page.publication_key %}
+  {% if paper.preprint %}
+    {% assign citation = '/assets/citations/' | append: page.publication_key %}
+    <p class="publication-links">
+      <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>&nbsp;· <a href="https://arxiv.org/pdf/{{ paper.arxiv }}">Full text (PDF)</a>&nbsp;·
+      <span class="text-nowrap">
+        <a href="{{ citation | append: '.bib' | relative_url }}" download>BibTeX</a>&nbsp;·
+        <a href="{{ citation | append: '.ris' | relative_url }}" download>RIS</a>
+      </span>
+    </p>
+  {% else %}
+    {% include publication_links.liquid key=page.publication_key %}
+  {% endif %}
   {% if paper.abstract_license %}
     <p class="small">
       Abstract by {{ paper.byline | escape }}. Reproduced from the
@@ -97,5 +118,9 @@ layout: default
     </section>
   {% endif %}
   <hr>
-  <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  {% if paper.preprint %}
+    <a href="{{ '/publications/' | relative_url }}#manuscripts">All manuscripts</a>
+  {% else %}
+    <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  {% endif %}
 </article>
