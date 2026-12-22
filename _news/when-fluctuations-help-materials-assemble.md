@@ -6,6 +6,7 @@ research_highlight: true
 highlight_topic: active-materials
 highlight_paper: ueon2026fluctuations
 highlight_summary: Small fluctuations in chemical concentrations can transiently increase the yield of self-assembled materials, even in dynamically stable systems.
+assembly_response: true
 inline: false
 related_posts: false
 ---
@@ -13,6 +14,8 @@ related_posts: false
 _Small fluctuations in chemical concentrations can temporarily increase the yield of self-assembled materials, even when the system is dynamically stable._
 
 The stability of a chemical reaction network tells us whether a small disturbance will eventually decay. What happens before it decays is a different question.
+
+{% include assembly_response.liquid %}
 
 In a study published in _PNAS_, we identified conditions under which chemically driven reaction networks amplify fluctuations in reagent concentrations. This transient amplification can spontaneously produce an excess of assembled material above its steady-state concentration.
 
