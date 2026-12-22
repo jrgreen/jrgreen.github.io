@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-A nice <a href="https://blogs.nvidia.com/blog/cupynumeric-gpu-acceleration/">write-up</a> by NVIDIA's Bo Dong describes <a href="https://developer.nvidia.com/cupynumeric">cuPyNumeric</a> and our early efforts at <a href="https://www.umb.edu/">UMB</a> using it to GPU accelerate our research.
+[NVIDIA](https://blogs.nvidia.com/blog/cupynumeric-gpu-acceleration/) highlights our use of cuPyNumeric to accelerate the analysis of microscopy videos and quantify energy dissipation in active materials.
