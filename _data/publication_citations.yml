@@ -291,6 +291,7 @@ das2025spectral:
   full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/ad8f06"
   arxiv: "2501.04485"
   slug: "spectral-bounds-on-the-entropy-flow-rate-and-lyapunov-exponents-in-differentiable-dynamical-systems"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2025-01-06"
   journal_label: "J. Phys. A: Math. Theor."
   description: >-

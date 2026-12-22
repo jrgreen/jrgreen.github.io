@@ -209,6 +209,11 @@ Thermodynamic speed limits provide a criterion for selecting physical models fro
   </article>
 
   <article>
+    {% include publication_header.liquid key="das2025spectral" %}
+    {% include publication_links.liquid key="das2025spectral" compact=true %}
+  </article>
+
+  <article>
     {% include publication_header.liquid key="das2024maximum" %}
     {% include publication_links.liquid key="das2024maximum" compact=true %}
   </article>

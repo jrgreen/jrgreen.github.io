@@ -78,6 +78,24 @@ layout: default
         <a href="{% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation">our research on thermodynamic speed limits</a>.
       </p>
   {% endcase %}
+  {% assign related_keys = site.data.related_publications[page.publication_key] %}
+  {% if related_keys.size > 0 %}
+    <section aria-labelledby="related-publications">
+      <h2 id="related-publications" class="h4 mt-4">Related publications</h2>
+      <ul class="list-unstyled">
+        {% for related_key in related_keys %}
+          {% assign related = site.data.publication_citations[related_key] %}
+          <li class="mb-3">
+            <a href="{{ related.abstract_url | relative_url }}">{{ related.title | escape }}</a>
+            <div class="small">
+              {% include publication_byline.liquid key=related_key compact=true %}
+              · <em>{{ related.journal_label | default: related.journal | escape }}</em> · {{ related.year }}
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
   <hr>
   <a href="{{ '/publications/' | relative_url }}">All publications</a>
 </article>
