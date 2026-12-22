@@ -1,0 +1,304 @@
+#assembly-4c {
+  --paper: var(--global-bg-color);
+  --ink: var(--global-text-color);
+  --muted: #505e66;
+  --blue: #005a8b;
+  --inverse: #fff;
+  --faint: #d9e3e9;
+  --axis: #95a8b3;
+  --trace: #9ab9c9;
+  --wash: rgba(0, 90, 139, 0.065);
+  position: relative;
+  max-width: 760px;
+  margin: 1.75rem auto 1.65rem;
+  padding: 1.1rem 0 1rem;
+  border-block: 1px solid var(--faint);
+  color: var(--ink);
+  font:
+    400 15px/1.5 Roboto,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  break-inside: avoid;
+  text-align: left;
+}
+html[data-theme="dark"] #assembly-4c {
+  --muted: #bdc7ce;
+  --blue: #64c4e7;
+  --inverse: #10252b;
+  --faint: #38434a;
+  --axis: #70838c;
+  --trace: #587989;
+  --wash: rgba(91, 191, 228, 0.08);
+}
+#assembly-4c button {
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+}
+#assembly-4c button:focus-visible,
+#assembly-4c .assembly-time:focus-visible,
+#assembly-4c input:focus-visible + span {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+#assembly-4c .assembly-controls,
+#assembly-4c .assembly-player {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+#assembly-4c .assembly-setting {
+  font-weight: 500;
+}
+#assembly-4c .assembly-values {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+#assembly-4c .assembly-values label {
+  position: relative;
+  cursor: pointer;
+  margin: 0;
+  font-size: 14px;
+  flex: 1;
+}
+#assembly-4c label input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+#assembly-4c label span {
+  display: block;
+  min-width: 3.6rem;
+  padding: 0.37rem 0.35rem;
+  text-align: center;
+  color: var(--blue);
+  font-weight: 500;
+  border-radius: 4px;
+  background: var(--wash);
+}
+#assembly-4c label:hover span {
+  box-shadow: inset 0 0 0 1px var(--blue);
+}
+#assembly-4c input:checked + span {
+  background: var(--blue);
+  color: var(--inverse);
+}
+#assembly-4c .assembly-zoom {
+  padding: 0.42rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.36rem;
+  color: var(--blue);
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 500;
+}
+#assembly-4c .assembly-zoom:hover span {
+  text-decoration: underline;
+}
+#assembly-4c .assembly-zoom.zoomed .assembly-plus {
+  display: none;
+}
+#assembly-4c .assembly-stage {
+  margin-top: 0.3rem;
+  line-height: 1;
+  cursor: crosshair;
+  touch-action: pan-y pinch-zoom;
+}
+#assembly-4c .assembly-plot {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  user-select: none;
+}
+#assembly-4c .assembly-plot text {
+  font:
+    400 13px Roboto,
+    sans-serif;
+  fill: var(--muted);
+}
+#assembly-4c .assembly-plot .label {
+  font:
+    400 14px Roboto,
+    sans-serif;
+  fill: var(--ink);
+}
+#assembly-4c .assembly-plot .peak-label {
+  fill: var(--blue);
+  font:
+    500 14px Roboto,
+    sans-serif;
+}
+#assembly-4c .assembly-player {
+  margin: 0.55rem 0 0.85rem;
+  gap: 0.85rem;
+}
+#assembly-4c .assembly-play {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: var(--blue);
+  color: var(--inverse);
+  display: grid;
+  place-items: center;
+}
+#assembly-4c .assembly-play:hover {
+  filter: brightness(1.13);
+}
+#assembly-4c .assembly-time {
+  appearance: none;
+  -webkit-appearance: none;
+  min-width: 0;
+  flex: 1;
+  height: 34px;
+  margin: 0;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(to right, var(--blue) var(--played), var(--faint) var(--played)) center/100% 4px no-repeat;
+}
+#assembly-4c .assembly-time::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  background: var(--blue);
+  border-radius: 50%;
+  border: 0;
+}
+#assembly-4c .assembly-time::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  background: var(--blue);
+  border-radius: 50%;
+  border: 0;
+}
+#assembly-4c .assembly-readout {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 14px;
+  white-space: nowrap;
+}
+#assembly-4c .read-time {
+  min-width: 4.3rem;
+  text-align: right;
+}
+#assembly-4c .read-quantity {
+  border-left: 1px solid var(--faint);
+  padding-left: 0.8rem;
+}
+#assembly-4c .read-quantity strong {
+  font-weight: 500;
+  color: var(--blue);
+}
+#assembly-4c .assembly-formula {
+  display: inline-grid;
+  vertical-align: middle;
+  grid-template-columns: auto auto;
+  grid-template-rows: 0.5em 0.5em;
+  line-height: 1;
+}
+#assembly-4c .assembly-formula .chem-symbol {
+  grid-row: 1/3;
+  align-self: center;
+}
+#assembly-4c .assembly-formula .chem-script {
+  font-size: 0.72em;
+  line-height: 0.65;
+  text-align: center;
+}
+#assembly-4c .assembly-zoom span {
+  color: inherit;
+}
+#assembly-4c figcaption {
+  color: var(--muted);
+  font:
+    400 0.925rem/1.5 Roboto,
+    sans-serif;
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+#assembly-4c figcaption a {
+  color: var(--blue);
+}
+@media (max-width: 767.98px) {
+  #assembly-4c .assembly-controls {
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  #assembly-4c .assembly-values {
+    order: 3;
+    width: 100%;
+    gap: 4px;
+  }
+  #assembly-4c .assembly-values label span {
+    min-width: 0;
+    padding: 0.55rem 0.1rem;
+  }
+  #assembly-4c .assembly-player {
+    gap: 0.6rem;
+  }
+  #assembly-4c .assembly-readout {
+    font-size: 13px;
+    gap: 0.55rem;
+  }
+  #assembly-4c .read-quantity {
+    padding-left: 0.55rem;
+  }
+}
+@media (max-width: 480px) {
+  #assembly-4c {
+    font-size: 14px;
+    margin: 1.2rem auto;
+    padding-top: 0.5rem;
+  }
+  #assembly-4c .assembly-plot text {
+    font-size: 12px;
+  }
+  #assembly-4c .assembly-plot .label,
+  #assembly-4c .assembly-plot .peak-label {
+    font-size: 13px;
+  }
+  #assembly-4c .assembly-readout {
+    display: block;
+    min-width: 5.4rem;
+    text-align: right;
+    line-height: 1.4;
+  }
+  #assembly-4c .read-time {
+    display: block;
+  }
+  #assembly-4c .read-quantity {
+    padding: 0;
+    border: 0;
+  }
+  #assembly-4c figcaption {
+    font-size: 0.875rem;
+  }
+}
+@media print {
+  #assembly-4c .assembly-player,
+  #assembly-4c .assembly-zoom {
+    display: none;
+  }
+}
+#assembly-4c [hidden] {
+  display: none !important;
+}
+#assembly-4c .assembly-peaks {
+  width: 100%;
+  margin: 0 auto 1rem;
+}
+#assembly-4c .assembly-peaks td,
+#assembly-4c .assembly-peaks th {
+  text-align: center;
+  padding: 0.35rem 0.15rem;
+  border-bottom: 1px solid var(--faint);
+}

@@ -70,6 +70,10 @@
   <link rel="icon" type="image/svg+xml" sizes="any" href="{{ site.icon_svg | prepend: '/assets/img/' | relative_url | bust_file_cache }}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
+{% if page.assembly_response %}
+  <link rel="stylesheet" href="{{ '/assets/css/assembly-response.css' | relative_url | bust_file_cache }}">
+  <script type="module" src="{{ '/assets/js/assembly-response.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
 {% if page.movies %}
   <link rel="stylesheet" href="{{ '/assets/css/highlight-movies.css' | relative_url | bust_file_cache }}">
   <script type="module" src="{{ '/assets/js/highlight-movies.js' | relative_url | bust_file_cache }}"></script>
