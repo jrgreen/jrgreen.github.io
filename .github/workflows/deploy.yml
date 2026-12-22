@@ -6,6 +6,8 @@ on:
       - master
       - main
     paths:
+      - ".github/scripts/check_publications.rb"
+      - "_plugins/publication_*.rb"
       - "assets/**"
       - "**.bib"
       - "**.html"
@@ -33,6 +35,8 @@ on:
       - master
       - main
     paths:
+      - ".github/scripts/check_publications.rb"
+      - "_plugins/publication_*.rb"
       - "assets/**"
       - "**.bib"
       - "**.html"
@@ -88,6 +92,8 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Verify publication metadata, citation downloads, sitemap and canonical URLs
+        run: bundle exec ruby .github/scripts/check_publications.rb
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
