@@ -120,15 +120,7 @@ Under revision
   </article>
 
   <article data-subjects="thermodynamic-speed-limits inference-and-model-selection">
-    <header>
-      <h3><em>Thermodynamic speed limits from the regression of information</em></h3>
-      <p>Schuyler B. Nicholson, Jason R. Green</p>
-      <p>Under revision</p>
-    </header>
-    <p><a href="https://arxiv.org/abs/2105.01588" target="_blank">arXiv</a></p>
-{% details Summary %}
-We show how thermodynamic uncertainty relations and speed limits on nonequilibrium processes derive from linear regression. Using optimal linear models, we show that physical observables give predictions of the equation of motion on statistical manifolds.
-{% enddetails %}
+    {% include manuscript_entry.liquid key="nicholson2021regression" %}
   </article>
 </section>
 
