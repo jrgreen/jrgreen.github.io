@@ -1,6 +1,6 @@
 {% assign entry = site.data.publication_citations[include.key] %}
 {% assign byline = entry.byline %}
-{% if page.compact_publication_authors %}
+{% if page.compact_publication_authors or include.compact %}
   {% assign byline = entry.authors.first | split: ', ' | first %}
   {% if entry.authors.size == 2 %}
     {% assign second_author = entry.authors.last | split: ', ' | first %}
