@@ -1,5 +1,6 @@
 # Use the same key in the publication_links include and both citation downloads.
 # Keep volume, issue, pages and arXiv IDs as strings to preserve leading zeros.
+# For preprints, use the authors’ arXiv abstract verbatim. Use description for the short search summary.
 # For new papers, use code_url for public software and data_url for public data.
 # Supply a full HTTPS URL, preferably a DOI link to the version used in the paper.
 # Omit either field when unavailable. Older code_doi badges remain when code_url is absent.
@@ -21,18 +22,55 @@ yadav2026hysteresis:
   description: >-
     How do driving frequency and molecular fluctuations shape hysteresis in a bistable chemical reaction?
     We investigate this question in the Schlögl model.
-  abstract: |-
-    When a physical system is driven periodically, its response can lag behind the driving force because of the finite
-    time required to relax. The response traces out a loop when plotted against the driving force over one cycle.
-    This phenomenon is known as dynamic hysteresis.
+  abstract: >-
+    Here we show that an autocatalytic reaction network can exhibit dynamic hysteresis as a result of the
+    competition between its intrinsic relaxation time scale and that of the periodic drive. The autocatalytic
+    reaction steps generate bistability in the concentration of the autocatalytic species, and periodic pumping of
+    the product species provides the external drive. Hysteresis arises from the lag between the concentration
+    response of the autocatalytic species and the external periodic drive. The resulting hysteresis-loop area
+    quantifies the extent of the system’s hysteretic response. Using the periodically driven Schlögl model as a
+    representative bistable chemical system, we use this loop area to determine how the magnitude of the
+    hysteretic response is controlled by the driving protocol, intrinsic fluctuations, and the size of the system.
+    Varying the driving frequency and the strength of the fluctuations causes a turnover of the hysteresis loop
+    area, whereas the area changes monotonically with driving amplitude and system size. These trends identify the
+    driving protocol and fluctuation strength as primary controls on the magnitude of dynamic hysteresis. In
+    contrast to stochastic resonance, which is typically associated with weak periodic forcing and noise-assisted
+    amplification, dynamic hysteresis can characterize the reaction-system response over a wider range of external
+    control conditions. We further show that the delayed concentration response is mirrored in Shannon entropy and
+    in the total entropy production rate, connecting dynamic hysteresis to information-theoretic and
+    stochastic-thermodynamic measures of irreversibility. Overall, we identify and interpret the role of the
+    controlling factors in chemical dynamic hysteresis and suggest implications for efficient chemical logic gates
+    and eventually, chemical computers.
 
-    In this manuscript, we investigate dynamic hysteresis in the Schlögl model, a bistable autocatalytic reaction
-    network. By periodically pumping a reaction product, we control the concentration of the autocatalytic species
-    and quantify its delayed response through the area of the hysteresis loop.
-
-    We find that the loop area varies nonmonotonically with driving frequency and fluctuation strength, and
-    monotonically with driving amplitude and system size. The delayed response also manifests in the Shannon entropy
-    and the total entropy production rate.
+singh2026harvesting:
+  title: "Harvesting reshapes dynamical populations"
+  authors:
+    - "Singh, R. K."
+    - "Assaf, Michael"
+    - "Green, Jason R."
+    - "Aghion, Erez"
+  preprint: true
+  status: "Submitted"
+  arxiv: "2607.12093"
+  primary_class: "cond-mat.stat-mech"
+  year: 2026
+  published_on: "2026-07-13"
+  doi: "10.48550/arXiv.2607.12093"
+  slug: "harvesting-reshapes-dynamical-populations"
+  full_related_journal_names: true
+  description: >-
+    Periodic harvesting can stabilize a population’s trait distribution or shift it toward larger values,
+    depending on which individuals are removed.
+  abstract: >-
+    Harvesting—the periodic removal of individuals above or below a threshold trait value—reshapes heterogeneous
+    populations without altering their underlying stochastic dynamics. We study how repeated harvesting events
+    steer the evolution of probability densities for classes of stochastic processes exhibiting both normal and
+    anomalous dynamics, as well as a prototypical predator-prey model. Removal of the upper portion of the density
+    drives the system to a quasi-steady state when viewed at the “harvesting clock”. This state depends only on
+    the harvesting threshold and frequency but not on the initial conditions. Removal of the lower portion of the
+    density fixes its shape while generating a constant effective drift that exceeds that of the unharvested mean.
+    Our results suggest the possibility of manipulating the dynamics of stochastic populations through external
+    selection interventions.
 
 nicholson2021regression:
   title: "Thermodynamic speed limits from the regression of information"
@@ -51,19 +89,19 @@ nicholson2021regression:
   description: >-
     Linear regression reveals how closely a thermodynamic process approaches its speed limit, even when the
     underlying dynamics are nonlinear.
-  abstract: |-
-    How closely a thermodynamic process approaches its speed limit is intimately related to how accurately we can
-    predict its dynamics from physical observables.
-
-    In this manuscript, we show that thermodynamic uncertainty relations and speed limits emerge naturally from
-    linear regression, even when the underlying dynamics are nonlinear. Using physical observables as predictors,
-    we construct optimal linear models for the evolution of probability distributions over microscopic states.
-    The accuracy of these models determines how closely the corresponding observables approach their thermodynamic
-    speed limits.
-
-    We extend this approach to coupled flows of energy, matter, and information. For entropy production, we find
-    that the second law of thermodynamics has a geometric interpretation in terms of the slope of an optimal
-    linear regression.
+  abstract: >-
+    Irreversible processes accomplished in a fixed time involve nonlinearly coupled flows of matter, energy, and
+    information. Here, using entropy production as an example, we show how thermodynamic uncertainty relations and
+    speed limits on these nonlinear processes derive from linear regression. These uncertainty relations hold for
+    both passive and actively-driven nonequilibrium processes and all have a mathematical form that mirrors
+    uncertainty relations in quantum mechanics. Using optimal linear models, we show that information-theoretic
+    variables naturally give physical predictions of the equation of motion on statistical manifolds in terms of
+    physical observables. In these models, optimal intercepts are related to nonequilibrium analogs of Massieu
+    functions/thermodynamic potentials, and optimal slopes are related to speed limits on collections of
+    thermodynamic observables. Within this formalism, the second law of thermodynamics has a geometric
+    interpretation as the nonnegativity of the slope and constrains the equation of motion. Overall, our results
+    suggest that unknown relationships between nonequilibrium variables can be learned through
+    statistical-mechanical inference.
 
 chen2026violation:
   title: "Violation of thermodynamic speed limits as a criterion for physical model selection"

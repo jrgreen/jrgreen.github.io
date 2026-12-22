@@ -1,6 +1,7 @@
 # Use keys from publication_citations.yml, with the closest connection first.
 # The correction and original article link to each other separately.
 yadav2026hysteresis: [nicolaou2023multistability, mondal2022scaling]
+singh2026harvesting: [aghion2023timescales, aghion2023mechanical]
 nicholson2021regression: [nicholson2020uncertainty, chen2026violation]
 chen2026violation: [ghosal2025dissipation, nicholson2020uncertainty, nicholson2018geometry]
 zeinalvand2026nanoscale: [hurst2024cryoem, gibson2024observing, martin2025kauzmann]

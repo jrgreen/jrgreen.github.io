@@ -63,7 +63,7 @@ function makeMatcher(value) {
   const input = value
     .trim()
     .replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, "")
-    .replace(/^(?:https?:\/\/arxiv\.org\/(?:abs|pdf)\/|arxiv:\s*)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/i, "$1");
+    .replace(/^(?:https?:\/\/arxiv\.org\/(?:abs|pdf)\/|10\.48550\/arxiv\.|arxiv:\s*)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/i, "$1");
   const query = normalize(input);
   // A DOI can itself contain a journal abbreviation, such as "jcp".
   if (/^(?:10\.\d+\/|\d{4}\.\d+)/.test(input)) return ({ identifiers }) => identifiers.includes(query);
