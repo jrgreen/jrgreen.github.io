@@ -73,6 +73,12 @@ _styles: |
     scroll-margin-top: 5rem;
   }
 
+  /* Keep the equation number inside the right margin on narrow screens. */
+  #main-content d-article > .heat-flow-bound {
+    min-width: 100%;
+    justify-self: end;
+  }
+
   #main-content d-article > h2 {
     margin: 1.5em 0 0.6em;
     padding: 0;
@@ -235,7 +241,7 @@ We have shown that thermodynamic speed limits constrain the rates of energy and 
 For example, let $$\dot{Q}$$ denote the rate of heat flow and $$\Delta\epsilon$$ the standard deviation of the system’s energy. The normalized heat flow rate satisfies
 
 <!-- prettier-ignore -->
-<div>
+<div class="heat-flow-bound">
 \begin{equation}
 \tau_{Q}^{-1} := \frac{|\dot{Q}|}{\Delta\epsilon} \leq \sqrt{I_F} =: \tau^{-1}.
 \end{equation}
