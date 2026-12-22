@@ -20,6 +20,21 @@ toc:
   - name: Controlling the dynamics of chemically active materials
   - name: Thermodynamic speed limits on dissipation
 
+selected_publications:
+  active-materials:
+    - ueon2026fluctuations
+    - zeinalvand2026nanoscale
+    - gibson2024observing
+    - hurst2024cryoem
+  thermodynamic-speed-limits:
+    - chen2026violation
+    - ghosal2025dissipation
+    - das2025spectral
+    - das2024maximum
+    - das2023chaos
+    - nicholson2020uncertainty
+    - nicholson2018geometry
+
 _styles: |
   d-title .compact-byline {
     font-size: 1rem;
@@ -46,6 +61,90 @@ _styles: |
     .compact-byline span {
       display: block;
     }
+  }
+
+  /* Keep the heading hierarchy and reading lists local to Research. */
+  #main-content d-article {
+    font-size: clamp(16px, 1.2vw, 17px);
+    line-height: 1.6;
+  }
+
+  #main-content d-article > [id] {
+    scroll-margin-top: 5rem;
+  }
+
+  #main-content d-article > h2 {
+    margin: 1.5em 0 0.6em;
+    padding: 0;
+    border: 0;
+    font-size: clamp(25px, 4vw, 32px);
+  }
+
+  #main-content d-article > h2:first-of-type {
+    margin-top: 0;
+  }
+
+  #main-content d-article > h3,
+  #main-content d-contents h3 {
+    margin: 1em 0 0.5em;
+    font: 400 clamp(21px, 3vw, 24px) / 1.2 "Cochineal", Georgia, serif;
+  }
+
+  #main-content d-contents h3 {
+    margin-top: 0;
+  }
+
+  #main-content d-contents nav div {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  @media (max-width: 1024px) {
+    #main-content d-contents {
+      padding: 0;
+      border: 0;
+    }
+
+    #main-content d-contents nav div {
+      font-size: 16px;
+      line-height: 1.4;
+    }
+  }
+
+  d-article .research-highlights,
+  d-article .publication-group {
+    margin: 0 0 1em;
+    padding: 0;
+    border: 0;
+  }
+
+  d-article .research-highlights li {
+    margin: 0;
+  }
+
+  d-article .research-highlights li + li {
+    margin-top: 0.5em;
+  }
+
+  d-article .publication-group article + article {
+    margin-top: 1.25em;
+  }
+
+  d-article .publication-group h4 {
+    margin: 0;
+    font: inherit;
+    text-transform: none;
+    letter-spacing: normal;
+  }
+
+  #main-content d-article .research-highlights a,
+  #main-content d-article .publication-group h4 a {
+    border: 0;
+    font: inherit;
+    font-weight: 400;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
   }
 
   /* Keep the contents links inside Distill's left column on smaller laptops. */
@@ -120,47 +219,12 @@ LPTEM image from [Gibson et al.]({% link _news/can-a-material-accelerate-its-own
 
 We have made several advances to develop the theory needed to design materials out of equilibrium and we are working to drive this theory with experimental data.
 
-### Recent research
-
 Small fluctuations in reagent concentrations can transiently increase the amount of assembled material above its steady-state value. We have identified the conditions under which this amplification occurs and how chemical driving controls its magnitude and timing.
+{: #recent-research}
 
-#### Research highlights {#research-highlights-from-our-group}
-
-[Why do some droplets burst while others shrink?]({% link _news/why-do-some-droplets-burst-while-others-shrink.md %})
-
-[Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
-
-[Can a material accelerate its own assembly?]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
-
-[Can chemical reactions sustain structures that would otherwise dissipate?]({% link _news/can-chemical-reactions-sustain-structures-that-would-otherwise-dissipate.md %})
-
-#### Selected publications
-
-<div class="publication-group">
-  <article>
-    {% include publication_header.liquid key="ueon2026fluctuations" %}
-    {% include publication_links.liquid key="ueon2026fluctuations" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="zeinalvand2026nanoscale" %}
-    {% include publication_links.liquid key="zeinalvand2026nanoscale" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="gibson2024observing" %}
-    {% include publication_links.liquid key="gibson2024observing" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="hurst2024cryoem" %}
-    {% include publication_links.liquid key="hurst2024cryoem" compact=true %}
-  </article>
-</div>
+{% include research_reading.liquid topic="active-materials" %}
 
 [View all publications on self-assembly and materials]({% link _pages/publications.md %}?topic=self-assembly-and-materials)
-
----
 
 ## Thermodynamic speed limits on dissipation
 
@@ -179,61 +243,9 @@ For example, let $$\dot{Q}$$ denote the rate of heat flow and $$\Delta\epsilon$$
 
 Here, $$I_F$$ is the Fisher information with respect to time. Its square root sets the upper bound $$\tau^{-1}$$ on the normalized rate. Depending on the experimental constraints, related bounds apply to dissipated work, chemical work, and entropy production. These bounds hold during transients away from equilibrium, regardless of the system’s stochastic dynamics or function.
 
-### Recent research
-
 Thermodynamic speed limits provide a criterion for selecting physical models from experimental data. We have shown that apparent violations of these limits can reveal missing physics in a proposed model.
+{: #recent-research-1}
 
-#### Research highlights {#research-highlights-from-our-group-1}
-
-[Can thermodynamics tell us when a machine learning model is wrong?]({% link _news/can-thermodynamics-tell-us-when-a-machine-learning-model-is-wrong.md %})
-
-[Speed limits allow us to measure dissipation without knowing the full dynamics]({% link _news/measuring-dissipation-without-knowing-the-full-dynamics.md %})
-
-[How fast can a physical system dissipate energy?]({% link _news/how-fast-can-a-physical-system-dissipate-energy.md %})
-
-[Does chaos have a speed limit?]({% link _news/does-chaos-have-a-speed-limit.md %})
-
-[What sets the speed limit for a thermodynamic process?]({% link _news/what-sets-the-speed-limit-for-a-thermodynamic-process.md %})
-
-[What happens when we erase information faster?]({% link _news/what-happens-when-we-erase-information-faster.md %})
-
-#### Selected publications
-
-<div class="publication-group">
-  <article>
-    {% include publication_header.liquid key="chen2026violation" %}
-    {% include publication_links.liquid key="chen2026violation" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="ghosal2025dissipation" %}
-    {% include publication_links.liquid key="ghosal2025dissipation" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="das2025spectral" %}
-    {% include publication_links.liquid key="das2025spectral" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="das2024maximum" %}
-    {% include publication_links.liquid key="das2024maximum" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="das2023chaos" %}
-    {% include publication_links.liquid key="das2023chaos" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="nicholson2020uncertainty" %}
-    {% include publication_links.liquid key="nicholson2020uncertainty" compact=true %}
-  </article>
-
-  <article>
-    {% include publication_header.liquid key="nicholson2018geometry" %}
-    {% include publication_links.liquid key="nicholson2018geometry" compact=true %}
-  </article>
-</div>
+{% include research_reading.liquid topic="thermodynamic-speed-limits" suffix="-1" %}
 
 [View all publications on thermodynamic speed limits]({% link _pages/publications.md %}?topic=thermodynamic-speed-limits)

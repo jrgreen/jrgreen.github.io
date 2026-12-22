@@ -1,0 +1,22 @@
+{% comment %}Keep the section IDs used by existing links to Research.{% endcomment %}
+{% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_topic', include.topic | sort: 'date' %}
+{% if highlights.size > 0 %}
+  <h3 id="research-highlights-from-our-group{{ include.suffix }}">Research highlights</h3>
+  <ul class="research-highlights list-unstyled">
+    {% for highlight in highlights reversed %}
+      <li>
+        <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}
+
+<h3 id="selected-publications{{ include.suffix }}">Selected publications</h3>
+<div class="publication-group">
+  {% for key in page.selected_publications[include.topic] %}
+    <article>
+      {% include publication_header.liquid key=key heading="h4" %}
+      {% include publication_links.liquid key=key compact=true %}
+    </article>
+  {% endfor %}
+</div>
