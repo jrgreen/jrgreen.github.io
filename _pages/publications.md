@@ -99,16 +99,7 @@ Under revision
   </article>
 
   <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
-    {% assign manuscript = site.data.publication_citations.yadav2026hysteresis %}
-    <header>
-      <h3><em><a href="https://arxiv.org/abs/{{ manuscript.arxiv }}">{{ manuscript.title | escape }}</a></em></h3>
-      <p>{{ manuscript.byline | escape }}</p>
-      <p>{{ manuscript.status | escape }}</p>
-    </header>
-    <p>
-      <a href="{{ manuscript.abstract_url | relative_url }}" aria-label="Abstract for {{ manuscript.title | escape }}">Abstract</a>&nbsp;·
-      <a href="https://arxiv.org/abs/{{ manuscript.arxiv }}" target="_blank" rel="noopener">arXiv</a>
-    </p>
+    {% include manuscript_entry.liquid key=yadav2026hysteresis %}
   </article>
 
   <article data-subjects="stochastic-processes-and-thermodynamics">
