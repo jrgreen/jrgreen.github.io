@@ -35,15 +35,15 @@ Consider a hydrogel in which competing chemical reactions drive the assembly and
 
 How does the presence of existing fibers influence the growth of new ones?
 
-In collaboration with [Joe Patterson and his group](https://www.thepattersonlab.com/) at the University of California, Irvine, we used liquid electron microscopy to investigate how this network grows in response to an electrical current.
+To investigate how the fiber network grows in response to an electrical current, [Joe Patterson’s group](https://www.thepattersonlab.com/) at the University of California, Irvine, used liquid-phase electron microscopy to follow its assembly in real time.
 
-We observed two distinct waves of self-assembly. The first propagated at a nearly constant speed. The second accelerated as it moved away from the electrode.
+Their experiments revealed two distinct waves of self-assembly. The first propagated at a nearly constant speed. The second accelerated as it moved away from the electrode.
 
-{% include highlight_movies.liquid %}
+{% include highlight_movies.liquid microscopy="patterson" %}
 
 What caused this acceleration?
 
-The images offered a clue. The second wave began in a region where the fibers appeared more densely packed. To investigate how the existing network might influence growth, we simulated the chemical reactions, molecular diffusion, and assembly of the fibers.
+The microscopy images offered a clue. The second wave began in a region where the fibers appeared more densely packed. To investigate how the existing network might influence growth, our group at UMass Boston simulated the chemical reactions, molecular diffusion, and assembly of the fibers.
 
 In the simulations, increasing the rate of self-assembly increased the speed of the wave. Together, the experiments and simulations suggest that fibers can change their surroundings in ways that accelerate further assembly.
 
