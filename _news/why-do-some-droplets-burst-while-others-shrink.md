@@ -6,6 +6,22 @@ research_highlight: true
 highlight_topic: active-materials
 highlight_paper: zeinalvand2026nanoscale
 highlight_summary: The nanoscale organization of a droplet’s interface can determine whether it gradually dissolves or suddenly collapses.
+movie_layout: paired
+movie_label: Two paths to droplet dissolution
+movie_caption: The clocks show experimental time. Playback is 10× for bursting and 24× for shrinkage. Both scale bars represent 500 nm.
+movies:
+  - file: bursting
+    title: Spontaneous bursting
+    number: S6
+    figshare: 63998400
+    seconds: 10.1
+    description: A droplet remains nearly the same size, then disappears abruptly near the 35-second mark on the experimental clock.
+  - file: shrinking
+    title: Gradual shrinkage
+    number: S7
+    figshare: 63998403
+    seconds: 12.375
+    description: The dark droplet becomes smaller over several minutes on the experimental clock.
 inline: false
 related_posts: false
 ---
@@ -13,6 +29,8 @@ related_posts: false
 _The nanoscale organization of a droplet’s interface can determine whether it gradually dissolves or suddenly collapses._
 
 Some peptide droplets gradually shrink as they dissolve. Others burst spontaneously, disappearing within a second after maintaining a nearly constant size for tens of seconds.
+
+{% include highlight_movies.liquid %}
 
 What determines whether a droplet shrinks or bursts?
 
@@ -27,11 +45,6 @@ Chemical driving introduces a competition between the rates of molecular convers
 Our simulations suggest that bursting requires both a rapid conversion of the droplet interior relative to its interface and a localized disruption of the interfacial layer. When conversion occurs uniformly across the interface, the droplet can instead shrink while retaining its overall shape.
 
 These findings suggest that controlling the spatial distribution and rates of chemical reactions could provide a means of programming the lifetimes and disassembly pathways of synthetic condensates.
-
-## Watch the experiments
-
-- [Spontaneous droplet bursting](https://ndownloader.figshare.com/files/63998400) — Movie S6
-- [Gradual droplet shrinkage](https://ndownloader.figshare.com/files/63998403) — Movie S7
 
 ## Original publication
 
