@@ -10,7 +10,7 @@ layout: default
       {% if paper.preprint %}
         <strong>Preprint</strong> · Posted {{ paper.published_on | date: '%B %-d, %Y' }} · {{ paper.status | escape }} for publication
         <br>
-        <a href="https://doi.org/{{ paper.doi | escape }}">{{ paper.doi | escape }}</a>
+        <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="arxiv">{{ paper.doi | escape }}</a>
       {% else %}
         <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
         <br>
@@ -48,10 +48,11 @@ layout: default
   {% if paper.preprint %}
     {% assign citation = '/assets/citations/' | append: page.publication_key %}
     <p class="publication-links">
-      <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>&nbsp;· <a href="https://arxiv.org/pdf/{{ paper.arxiv }}">Full text (PDF)</a>&nbsp;·
+      <a href="https://arxiv.org/abs/{{ paper.arxiv }}" data-publication-resource="arxiv">arXiv</a>&nbsp;·
+      <a href="https://arxiv.org/pdf/{{ paper.arxiv }}" data-publication-resource="pdf">Full text (PDF)</a>&nbsp;·
       <span class="text-nowrap">
-        <a href="{{ citation | append: '.bib' | relative_url }}" download>BibTeX</a>&nbsp;·
-        <a href="{{ citation | append: '.ris' | relative_url }}" download>RIS</a>
+        <a href="{{ citation | append: '.bib' | relative_url }}" download data-publication-resource="bibtex">BibTeX</a>&nbsp;·
+        <a href="{{ citation | append: '.ris' | relative_url }}" download data-publication-resource="ris">RIS</a>
       </span>
     </p>
   {% else %}
