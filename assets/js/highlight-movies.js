@@ -93,7 +93,7 @@ function setupPlayer(item) {
       if (video.requestFullscreen) await video.requestFullscreen();
       else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
       else throw new Error("No fullscreen API");
-    } catch {
+    } catch (error) {
       restore();
       window.open(video.src, "_blank", "noopener");
     }
