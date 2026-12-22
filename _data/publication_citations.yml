@@ -4,6 +4,36 @@
 # Supply a full HTTPS URL, preferably a DOI link to the version used in the paper.
 # Omit either field when unavailable. Older code_doi badges remain when code_url is absent.
 
+yadav2026hysteresis:
+  title: "Dynamic hysteresis in an autocatalytic reaction network"
+  authors:
+    - "Yadav, Sheela"
+    - "Green, Jason R."
+    - "Das, Moupriya"
+  preprint: true
+  status: "Submitted"
+  arxiv: "2607.24163"
+  primary_class: "cond-mat.stat-mech"
+  year: 2026
+  published_on: "2026-07-27"
+  doi: "10.48550/arXiv.2607.24163"
+  slug: "dynamic-hysteresis-in-an-autocatalytic-reaction-network"
+  description: >-
+    How do driving frequency and molecular fluctuations shape hysteresis in a bistable chemical reaction?
+    We investigate this question in the Schlögl model.
+  abstract: |-
+    When a physical system is driven periodically, its response can lag behind the driving force because of the finite
+    time required to relax. The response traces out a loop when plotted against the driving force over one cycle.
+    This phenomenon is known as dynamic hysteresis.
+
+    In this manuscript, we investigate dynamic hysteresis in the Schlögl model, a bistable autocatalytic reaction
+    network. By periodically pumping a reaction product, we control the concentration of the autocatalytic species
+    and quantify its delayed response through the area of the hysteresis loop.
+
+    We find that the loop area varies nonmonotonically with driving frequency and fluctuation strength, and
+    monotonically with driving amplitude and system size. The delayed response also manifests in the Shannon entropy
+    and the total entropy production rate.
+
 chen2026violation:
   title: "Violation of thermodynamic speed limits as a criterion for physical model selection"
   authors:

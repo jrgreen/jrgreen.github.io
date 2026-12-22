@@ -99,12 +99,7 @@ Under revision
   </article>
 
   <article data-subjects="chemical-kinetics-and-reaction-networks stochastic-processes-and-thermodynamics">
-    <header>
-      <h3><em><a href="https://arxiv.org/abs/2607.24163">Dynamic hysteresis in an autocatalytic reaction network</a></em></h3>
-      <p>Sheela Yadav, Jason R. Green, Moupriya Das</p>
-      <p>Submitted</p>
-    </header>
-    <p><a href="https://arxiv.org/abs/2607.24163" target="_blank">arXiv</a></p>
+    {% include manuscript_entry.liquid key=yadav2026hysteresis %}
   </article>
 
   <article data-subjects="stochastic-processes-and-thermodynamics">

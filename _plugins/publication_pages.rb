@@ -51,13 +51,17 @@ module PublicationCitations
 
     private
 
-    def schema(paper, names, url)
+    def journal_container(paper)
       journal = { "@type" => "Periodical", "name" => paper.fetch("journal") }
       volume = { "@type" => "PublicationVolume", "volumeNumber" => paper.fetch("volume"), "isPartOf" => journal }
       container = paper["issue"] ? { "@type" => "PublicationIssue", "issueNumber" => paper["issue"], "isPartOf" => volume } : volume
       # When an article appears online before its issue, keep the issue date for the journal citation.
       container["datePublished"] = paper.fetch("published_on") if paper["first_published_on"]
-      {
+      container
+    end
+
+    def schema(paper, names, url)
+      article = {
         "@context" => "https://schema.org",
         "@type" => "ScholarlyArticle",
         "url" => url,
@@ -65,13 +69,16 @@ module PublicationCitations
         "headline" => paper.fetch("title"),
         "author" => names.map { |name| { "@type" => "Person", "name" => name } },
         "datePublished" => paper.fetch("first_published_on", paper.fetch("published_on")),
-        "isPartOf" => container,
-        "pagination" => paper.fetch("pages"),
         "identifier" => "https://doi.org/#{paper.fetch('doi')}",
         "genre" => paper["correction_of"] ? "Correction" : nil,
         "abstract" => paper["abstract"],
         "description" => paper.fetch("description")
       }.compact
+      if paper["preprint"]
+        article.merge("genre" => "Preprint", "sameAs" => "https://arxiv.org/abs/#{paper.fetch('arxiv')}")
+      else
+        article.merge("isPartOf" => journal_container(paper), "pagination" => paper.fetch("pages"))
+      end
     end
   end
 end

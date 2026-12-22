@@ -44,20 +44,27 @@
 <meta name="description" content="{{ meta_description | escape_once }}">
 {% if page.publication_key %}
   {% assign paper = site.data.publication_citations[page.publication_key] %}
-  {% assign pages = paper.pages | split: '-' %}
   <meta name="citation_title" content="{{ paper.title | escape }}">
   {% for author in page.scholarly_article.author %}
     <meta name="citation_author" content="{{ author.name | escape }}">
   {% endfor %}
   <meta name="citation_publication_date" content="{{ paper.published_on | replace: '-', '/' }}">
-  <meta name="citation_journal_title" content="{{ paper.journal | escape }}">
-  <meta name="citation_volume" content="{{ paper.volume | escape }}">
-  {% if paper.issue %}
-    <meta name="citation_issue" content="{{ paper.issue | escape }}">
-  {% endif %}
-  <meta name="citation_firstpage" content="{{ pages.first | escape }}">
-  {% if pages.size > 1 %}
-    <meta name="citation_lastpage" content="{{ pages.last | escape }}">
+  {% if paper.preprint %}
+    <meta name="citation_arxiv_id" content="{{ paper.arxiv }}">
+    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/{{ paper.arxiv }}">
+    <meta name="citation_technical_report_institution" content="arXiv">
+    <meta name="citation_technical_report_number" content="{{ paper.arxiv }}">
+  {% else %}
+    {% assign pages = paper.pages | split: '-' %}
+    <meta name="citation_journal_title" content="{{ paper.journal | escape }}">
+    <meta name="citation_volume" content="{{ paper.volume | escape }}">
+    {% if paper.issue %}
+      <meta name="citation_issue" content="{{ paper.issue | escape }}">
+    {% endif %}
+    <meta name="citation_firstpage" content="{{ pages.first | escape }}">
+    {% if pages.size > 1 %}
+      <meta name="citation_lastpage" content="{{ pages.last | escape }}">
+    {% endif %}
   {% endif %}
   <meta name="citation_doi" content="{{ paper.doi | escape }}">
   <script type="application/ld+json">
