@@ -103,12 +103,7 @@ Under revision
   </article>
 
   <article data-subjects="stochastic-processes-and-thermodynamics">
-    <header>
-      <h3><em><a href="https://doi.org/10.48550/arXiv.2607.12093">Harvesting reshapes dynamical populations</a></em></h3>
-      <p>R. K. Singh, Michael Assaf, Jason R. Green, Erez Aghion</p>
-      <p>Submitted</p>
-    </header>
-    <p><a href="https://doi.org/10.48550/arXiv.2607.12093" target="_blank">arXiv</a></p>
+    {% include manuscript_entry.liquid key="singh2026harvesting" %}
   </article>
 
   <article data-subjects="self-assembly-and-materials">
