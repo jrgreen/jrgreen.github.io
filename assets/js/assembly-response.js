@@ -102,7 +102,11 @@
     plot.setAttribute("viewBox", `0 0 ${w} ${h}`);
     plot.innerHTML = `
       <title id="plot-name">Transient growth of the assembly product</title>
-      <desc id="plot-summary">The five responses rise to a peak and then decline. At R₁ = ${selected.r1} M and R₂ = 10 M, the selected curve peaks at ${selected.peak.toFixed(3)} after ${peakTime} milliseconds. The vertical scale is normalized to the initial perturbation norm.</desc>
+      <desc id="plot-summary">
+        The five responses rise to a peak and then decline.
+        At R₁ = ${selected.r1} M and R₂ = 10 M, the selected curve peaks at ${selected.peak.toFixed(3)} after ${peakTime} milliseconds.
+        The vertical scale is normalized to the initial perturbation norm.
+      </desc>
       <defs>
         <clipPath id="elapsed-4c"><rect x="0" y="0" height="${h}" class="elapsed-mask"/></clipPath>
         <linearGradient id="fill-4c" x1="0" y1="0" x2="0" y2="1">
@@ -111,7 +115,9 @@
       </defs>
       ${axis}${ticks}
       <text class="label" text-anchor="middle" x="${left + span / 2}" y="${h - 3}">Time (ms)</text>
-      <text class="label" text-anchor="middle" transform="translate(${compact ? 14 : 16},${(bottom + top) / 2}) rotate(-90)">Assembly response |δA<tspan dy="3" font-size="10">2</tspan><tspan dx="-5.5" dy="-6" font-size="11">*</tspan><tspan dy="3">|</tspan></text>
+      <text class="label" text-anchor="middle" transform="translate(${compact ? 14 : 16},${(bottom + top) / 2}) rotate(-90)">
+        Assembly response |δA<tspan dy="3" font-size="10">2</tspan><tspan dx="-5.5" dy="-6" font-size="11">*</tspan><tspan dy="3">|</tspan>
+      </text>
       <path d="${main}L${right} ${bottom}H${left}Z" fill="url(#fill-4c)"/>
       ${comparisons}
       <path d="${main}" fill="none" stroke="var(--blue)" opacity=".36" stroke-width="2.2"/>
