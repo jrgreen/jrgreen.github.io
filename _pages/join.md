@@ -11,28 +11,49 @@ nav_order: 7
 
 **We currently have openings for Ph.D. students.**
 
+Our group develops theory and computational methods to understand how molecular systems use energy to assemble, perform work, and process information. Our research brings together statistical mechanics, nonlinear dynamics, and machine learning.
+
 Students can join our group through three doctoral programs at UMass Boston.
 
 - [Chemistry](https://www.umb.edu/academics/program-finder/chemistry-phd/)
 - [Applied Physics](https://www.umb.edu/academics/program-finder/applied-physics-phd/)
 - [Computational Sciences](https://www.umb.edu/academics/program-finder/computational-sciences-phd/)
 
-Potential research projects include
+<h2 class="h3" id="potential-research-projects">Potential research projects</h2>
 
-- Molecular neuromorphic devices for energy-efficient computing. [Research overview]({% link _pages/research.md %}#research-program)
-- Learning dynamical models from microscopy data. [Can a material accelerate its own assembly?]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
-- Nonequilibrium statistical mechanics of information processing. [What happens when we erase information faster?]({% link _news/what-happens-when-we-erase-information-faster.md %})
-- Transient growth of fluctuations in active materials. [Can fluctuations help materials assemble?]({% link _news/when-fluctuations-help-materials-assemble.md %})
+**Can molecular devices perform computations more efficiently?**
 
-**How to apply**
+Develop theoretical models of molecular switches for neuromorphic computing. Investigate how their chemical kinetics determine the speed, accuracy, and energetic cost of computation.
 
-Review the admission requirements for your chosen program and submit your materials through the [UMass Boston graduate application portal](https://go.umb.edu/portal/gr_app).
+[Explore our research program]({% link _pages/research.md %}#research-program)
 
-Prospective students are encouraged to contact <a href="mailto:{{ site.email | encode_email }}">Professor Jason R. Green</a> to discuss research interests and potential projects.
+**Can we learn the equations governing self-assembly from microscopy data?**
+
+Develop machine learning methods to infer dynamical models from experimental microscopy data. Use these models to predict how molecular structures assemble and reorganize in response to chemical and electrical driving.
+
+[Can a material accelerate its own assembly?]({% link _news/can-a-material-accelerate-its-own-assembly.md %})
+
+**What are the thermodynamic costs of processing information?**
+
+Use stochastic thermodynamics and information geometry to investigate the physical limits on the speed and energy efficiency of information processing.
+
+[What happens when we erase information faster?]({% link _news/what-happens-when-we-erase-information-faster.md %})
+
+**Can fluctuations help materials assemble?**
+
+Develop kinetic models and numerical simulations to determine how chemical driving controls the amplification of fluctuations and the assembly of molecular materials.
+
+[Explore the research and interactive figure]({% link _news/when-fluctuations-help-materials-assemble.md %})
+
+<h2 class="h3" id="how-to-apply">How to apply</h2>
+
+Prospective students are encouraged to <a href="mailto:{{ site.email | encode_email }}">contact Professor Jason R. Green</a> to discuss their research interests and potential projects.
+
+To apply for admission, review the requirements of your chosen doctoral program and submit your application through the [UMass Boston graduate application portal](https://go.umb.edu/portal/gr_app).
 
 <h2 class="h3" id="postdoctoral-researcher-openings">Postdoctoral opportunities</h2>
 
-Please contact <a href="mailto:{{ site.email | encode_email }}">Professor Green</a> to inquire about postdoctoral research opportunities.
+Please <a href="mailto:{{ site.email | encode_email }}">contact Professor Green</a> to inquire about postdoctoral research opportunities.
 
 <!--<small>As a part of NSF funded projects, our group at the University of Massachusetts Boston has an opening for a highly-motivated and cross-disciplinary postdoctoral researcher interested in statistical mechanics and machine learning.</small>
 
@@ -47,16 +68,29 @@ Please contact <a href="mailto:{{ site.email | encode_email }}">Professor Green<
 <small>Candidates selected for further consideration will be asked to send letters of recommendation. Review of applications will begin immediately and continue until the positions are filled.</small>
 -->
 
-<h2 class="h3" id="group-highlights">Group highlights</h2>
+<h2 class="h3" id="student-research-and-accomplishments">Student research and accomplishments</h2>
 
-- Three undergraduate researchers have published papers with our group and subsequently pursued graduate studies at Caltech, Northwestern, and UC Irvine, or careers in industry.
-- Eight former group members have gone on to faculty positions at other institutions.
+- **[Tae Hyun Ueon]({% link _pages/profiles.md %}#tae-hyun-ueon)** presented his research at the 2025 and 2026 Materials Research Society Fall Meetings. He is first author of our 2026 _PNAS_ paper on [transient amplification in dissipative materials]({{ site.data.publication_citations.ueon2026fluctuations.abstract_url | relative_url }}).
+
+- **[Sepideh Ein Moghassemi]({% link _pages/profiles.md %}#sepideh-ein-moghassemi)** presented her research on [thermodynamic speed limits in chemical reaction networks](https://www.mrs.org/meetings-events/annual-meetings/archive/meeting/presentations/view/2025-mrs-fall-meeting/2025-mrs-fall-meeting-4375605) at the 2025 Materials Research Society Fall Meeting.
+
+- **[Mohamed Sahbani]({% link _pages/profiles.md %}#mohamed-sahbani)** received a College of Science and Mathematics Doctoral Research Fellowship and completed his Ph.D. in Physics in 2025. His research investigated the geometry of deterministic dynamical systems.
+
+[More group news]({% link _pages/news.md %})
+
+<h2 class="h3" id="group-highlights">Where are they now?</h2>
+
+Three undergraduate researchers have published papers with our group and subsequently pursued graduate studies at Caltech, Northwestern, and UC Irvine, or careers in industry.
+
+Eight former group members have gone on to faculty positions at other institutions.
+
+[Meet our current students, postdoctoral researchers, and alumni]({% link _pages/profiles.md %})
 
 <h2 class="h3" id="life-at-umass-boston">Life at UMass Boston</h2>
 
 Our group is based in the Integrated Sciences Complex on Boston Harbor, minutes from downtown Boston.
 
-[Campus location and directions](https://jasonrgreen.net/contact/) · [The College Tour](https://www.umb.edu/admissions/visit/the-college-tour/)
+[Campus location and directions]({% link _pages/contact.md %}) · [The College Tour](https://www.umb.edu/admissions/visit/the-college-tour/)
 
 {% include video.liquid path="https://www.youtube.com/embed/V9jyuYvpPhE" title="UMass Boston - Full Episode | The College Tour" class="img-fluid rounded z-depth-1" %}
 
