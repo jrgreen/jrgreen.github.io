@@ -1,0 +1,1 @@
+Malachi began his studies at UMass Boston in fall 2025 as a double major in chemistry and computer science. He joined the group in summer 2026 to pursue his interest in computational methods for theoretical chemistry. He uses sparse regression to infer rate coefficients in chemical kinetic models.
