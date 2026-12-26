@@ -47,7 +47,8 @@ groups:
       - name: Malachi Randolph-Benson
         orcid_id: 0009-0001-9425-3580
         role: Undergraduate Researcher, Chemistry and Computer Science
-        image: blank.png
+        image: malachi-randolph-benson-circle.png
+        content: about_randolph_benson.md
 
   - title: Alumni
     profiles:
