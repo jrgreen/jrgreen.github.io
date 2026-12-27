@@ -258,14 +258,35 @@ $home-column-width: 800px;
 }
 
 .group-wordmark {
-  display: block;
   max-width: 35rem;
   margin: 0 auto;
+}
+
+.group-wordmark,
+.navbar-wordmark {
+  display: block;
 
   img {
-    display: block;
     width: 100%;
     height: auto;
+  }
+}
+
+.wordmark-light {
+  display: block;
+}
+
+.wordmark-dark {
+  display: none;
+}
+
+@media screen {
+  html[data-theme="dark"] .wordmark-light {
+    display: none;
+  }
+
+  html[data-theme="dark"] .wordmark-dark {
+    display: block;
   }
 }
 
@@ -389,24 +410,6 @@ $home-column-width: 800px;
 @media print {
   .highlight-icon {
     filter: brightness(0);
-  }
-}
-
-@media screen {
-  @supports (mask-image: url("")) {
-    html:not([data-theme="dark"]) .group-wordmark {
-      background-color: $umb-blue;
-      mask: var(--wordmark-image) center / contain no-repeat;
-
-      img {
-        opacity: 0;
-      }
-    }
-  }
-
-  html[data-theme="dark"] .group-wordmark,
-  html[data-theme="dark"] .navbar-wordmark {
-    filter: invert(1);
   }
 }
 
@@ -665,9 +668,7 @@ html[data-theme="dark"] .navbar {
   }
 
   .navbar-wordmark {
-    display: block;
     width: min(13.875rem, 100vw - 6.5rem);
-    height: auto;
   }
 
   .navbar-brand:focus-visible {

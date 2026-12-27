@@ -1,0 +1,15 @@
+{% comment %}Follow the site's theme switch, including explicit overrides of the browser preference.{% endcomment %}
+<img
+  class="wordmark-light"
+  src="{{ include.light | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+  width="{{ include.width }}"
+  height="{{ include.height }}"
+  alt="{{ include.alt | escape }}"
+>
+<img
+  class="wordmark-dark"
+  src="{{ include.dark | prepend: '/assets/img/' | relative_url | bust_file_cache }}"
+  width="{{ include.width }}"
+  height="{{ include.height }}"
+  alt="{{ include.alt | escape }}"
+>

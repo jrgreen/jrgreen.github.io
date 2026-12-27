@@ -85,9 +85,11 @@
   {% assign share_image = page.og_image | default: site.og_image %}
   {% assign share_image_alt = page.og_image_alt %}
   {% if share_image %}
-    {% assign share_image_url = share_image | absolute_url | escape_once %}
     {% if share_image == site.og_image %}
+      {% assign share_image_url = share_image | bust_file_cache | absolute_url | escape_once %}
       {% assign share_image_alt = share_image_alt | default: site.og_image_alt %}
+    {% else %}
+      {% assign share_image_url = share_image | absolute_url | escape_once %}
     {% endif %}
   {% endif %}
   <!-- OpenGraph -->
