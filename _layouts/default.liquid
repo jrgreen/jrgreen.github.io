@@ -21,7 +21,11 @@
     {% include header.liquid %}
 
     <!-- Content -->
-    <main id="main-content" class="container{% unless page.heading_logo %} mt-5{% endunless %}" tabindex="-1">
+    <main
+      id="main-content"
+      class="container{% if page.publication_key %} mt-3 mt-md-5{% elsif page.heading_logo == nil %} mt-5{% endif %}"
+      tabindex="-1"
+    >
       {% if page.toc and page.toc.sidebar %}
         {% if page.toc.sidebar == 'right' %}
           <div class="row">

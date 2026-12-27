@@ -42,7 +42,8 @@ function indexArticle(article) {
   const { doi, journal } = links ? links.dataset : {};
   if (journal) journalNames.set(normalize(journal), journal);
   const preprint = article.querySelector('a[href*="arxiv.org/abs/"], a[href*="doi.org/10.48550/"]');
-  const identifiers = normalize([doi, preprint ? preprint.href : ""].join(" "));
+  const resources = Array.from(article.querySelectorAll('.publication-links a[href^="https://doi.org/"]'), (a) => a.pathname.slice(1));
+  const identifiers = normalize([doi, preprint ? preprint.href : "", ...resources].join(" "));
   const text = normalize([...header, journal].join(" "));
   // Both manuscripts and published papers list authors. Ignore equal-contribution marks.
   const authors = header[1].split(",").map((name) => name.replace(/\*/g, "").trim());
@@ -129,6 +130,7 @@ function academicon(name) {
 }
 
 const resourceIcons = new Map([
+  ["DOI", "ai-doi"],
   ["arXiv", "ai-arxiv"],
   ["ORCID", "ai-orcid"],
   ["Open access", "ai-open-access"],
@@ -139,16 +141,4 @@ for (const link of document.querySelectorAll("#main-content p a")) {
   if (!icon) continue;
   link.classList.add("publication-resource");
   link.prepend(academicon(icon));
-}
-
-// Only published papers have a DOI mark. Keep it off a line of its own on narrow screens.
-for (const link of document.querySelectorAll(".publication-group > h2:not(#manuscripts) ~ article h3 a")) {
-  const text = link.lastChild;
-  if (!text || text.nodeType !== Node.TEXT_NODE) continue;
-  const start = text.data.search(/\S+\s*$/);
-  if (start < 0) continue;
-  const end = document.createElement("span");
-  end.className = "publication-title-end";
-  end.append(text.splitText(start), academicon("ai-doi"));
-  link.append(end);
 }

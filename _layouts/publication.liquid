@@ -2,10 +2,36 @@
 layout: default
 ---
 {% assign paper = site.data.publication_citations[page.publication_key] %}
-<article class="mx-auto" style="max-width: 46rem" data-doi="{{ paper.doi | escape }}">
+{% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
+{% capture highlight_links %}
+  {% for highlight in highlights %}
+    <p>
+      <strong>Research highlight</strong><br>
+      <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
+    </p>
+  {% endfor %}
+{% endcapture %}
+<article id="article" class="mx-auto" style="max-width: 46rem" data-doi="{{ paper.doi | escape }}">
   <header>
     <h1 class="h2">{{ page.title | escape }}</h1>
-    <p class="mb-1">{{ paper.byline | escape }}</p>
+    <p class="mb-1 publication-authors">
+      {% for author in page.scholarly_article.author %}
+        {%- if author.url -%}
+          <a
+            class="d-inline-block"
+            href="{{ author.url | remove_first: site.url | escape }}"
+            aria-label="{{ author.name | escape }} on the Team page"
+          >
+            {{- author.name | escape -}}
+          </a>
+        {%- elsif author.sameAs -%}
+          <a class="d-inline-block" href="{{ author.sameAs }}" aria-label="{{ author.name | escape }} on ORCID">{{ author.name | escape }}</a>
+        {%- else -%}
+          {{ author.name | escape }}
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {% endfor %}
+    </p>
     <p>
       {% if paper.preprint %}
         <strong>Preprint</strong> · Posted {{ paper.published_on | date: '%B %-d, %Y' }} · {{ paper.status | escape -}}
@@ -13,18 +39,35 @@ layout: default
         <br>
         <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="arxiv">{{ paper.doi | escape }}</a>
       {% else %}
-        <em>{{ paper.journal | escape }}</em> <strong>{{ paper.volume }}</strong>, {{ paper.pages }} ({{ paper.year }})
+        {% assign publisher = paper.article_url %}
+        {% if paper.doi_base %}{% assign publisher = paper.doi_base | append: paper.doi %}{% endif %}
+        <em>
+          {%- if publisher -%}
+            <a href="{{ publisher | escape }}" data-publication-resource="article">{{ paper.journal | escape }}</a>
+          {%- else -%}
+            {{ paper.journal | escape }}
+          {%- endif -%}
+        </em>
+        <strong>{{ paper.volume }}</strong>
+        {%- if paper.show_publication_dates and paper.issue %} ({{ paper.issue }}){% endif -%}
+        , {{ paper.pages }} ({{ paper.year }})
         <br>
         <a href="https://doi.org/{{ paper.doi | escape }}" data-publication-resource="article">doi:{{ paper.doi | escape }}</a>
+        {% if paper.show_publication_dates %}
+          <br>
+          <span class="small">
+            {% if paper.first_published_on %}
+              Online <time datetime="{{ paper.first_published_on }}">{{ paper.first_published_on | date: '%B %-d, %Y' }}</time> ·
+            {% endif %}
+            Issue <time datetime="{{ paper.published_on }}">{{ paper.published_on | date: '%B %-d, %Y' }}</time>
+          </span>
+        {% endif %}
       {% endif %}
     </p>
-    {% assign highlights = site.news | where: 'research_highlight', true | where: 'highlight_paper', page.publication_key | reverse %}
-    {% for highlight in highlights %}
-      <p>
-        <strong>Research highlight</strong><br>
-        <a href="{{ highlight.url | relative_url }}">{{ highlight.title | escape_once }}</a>
-      </p>
-    {% endfor %}
+    {% if paper.correction %}
+      {% include publication_correction.liquid key=paper.correction %}
+    {% endif %}
+    {% unless paper.highlight_after_abstract %}{{ highlight_links }}{% endunless %}
   </header>
   {% if paper.correction_of %}
     {% assign original = site.data.publication_citations[paper.correction_of] %}
@@ -33,31 +76,37 @@ layout: default
       <a href="{{ original.abstract_url | relative_url }}">Read the original article ({{ original.year }})</a>
     </p>
   {% else %}
-    <h2 class="h4 mt-4">Abstract</h2>
-    {% if paper.preprint %}
-      {{ paper.abstract | escape | markdownify }}
-    {% else %}
-      <p>{{ paper.abstract | escape }}</p>
-    {% endif %}
-    {% if paper.correction %}
-      {% assign correction = site.data.publication_citations[paper.correction] %}
-      <p>
-        <a href="{{ correction.abstract_url | relative_url }}">Read the correction ({{ correction.year }})</a>
-      </p>
-    {% endif %}
+    <h2 class="h4 mt-4" id="abstract">Abstract</h2>
+    <div class="publication-abstract">
+      {% if paper.preprint %}
+        {{ paper.abstract | escape | markdownify }}
+      {% else %}
+        <p>{{ paper.abstract | escape }}</p>
+      {% endif %}
+    </div>
   {% endif %}
-  {% if paper.preprint %}
-    {% assign citation = '/assets/citations/' | append: page.publication_key %}
-    <p class="publication-links">
-      <a href="https://arxiv.org/abs/{{ paper.arxiv }}" data-publication-resource="arxiv">arXiv</a>&nbsp;·
-      <a href="https://arxiv.org/pdf/{{ paper.arxiv }}" data-publication-resource="pdf">Full text (PDF)</a>&nbsp;·
-      <span class="text-nowrap">
-        <a href="{{ citation | append: '.bib' | relative_url }}" download data-publication-resource="bibtex">BibTeX</a>&nbsp;·
-        <a href="{{ citation | append: '.ris' | relative_url }}" download data-publication-resource="ris">RIS</a>
-      </span>
+  {% include publication_links.liquid key=page.publication_key %}
+  {% if paper.repository_record %}
+    <p>
+      The <a href="{{ paper.repository_record | escape }}" data-publication-resource="repository">NSF Public Access Repository</a> lists
+      <time datetime="{{ paper.repository_release }}">{{ paper.repository_release | date: '%B %-d, %Y' }}</time>
+      as the public release date for the full text.
     </p>
-  {% else %}
-    {% include publication_links.liquid key=page.publication_key %}
+  {% endif %}
+  {% if paper.video_dois %}
+    <details class="mb-3">
+      <summary>Supporting videos ({{ paper.video_dois.size }} MP4 files)</summary>
+      <ul class="list-inline mt-2">
+        {% for doi in paper.video_dois %}
+          <li class="list-inline-item">
+            <a href="https://doi.org/{{ doi | escape }}" data-publication-resource="supplement">Video {{ forloop.index }}</a>
+          </li>
+        {% endfor %}
+      </ul>
+    </details>
+  {% endif %}
+  {% if paper.data_availability %}
+    <p>{{ paper.data_availability | escape }}</p>
   {% endif %}
   {% if paper.abstract_license %}
     <p class="small">
@@ -75,6 +124,7 @@ layout: default
       {{ paper.abstract_credit | escape }}
     </p>
   {% endif %}
+  {% if paper.highlight_after_abstract %}{{ highlight_links }}{% endif %}
   {% if paper.editor_summary %}
     <h2 class="h4 mt-4">Editor’s summary</h2>
     <p>{{ paper.editor_summary | escape }}</p>
@@ -101,6 +151,7 @@ layout: default
         <a href="{% link _pages/research.md %}#thermodynamic-speed-limits-on-dissipation">our research on thermodynamic speed limits</a>.
       </p>
   {% endcase %}
+  {% include publication_authors.liquid %}
   {% assign related_keys = site.data.related_publications[page.publication_key] %}
   {% if related_keys.size > 0 %}
     <section aria-labelledby="related-publications">

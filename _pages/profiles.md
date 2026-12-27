@@ -67,7 +67,7 @@ groups:
         role: Postdoctoral Researcher, 2023–2024
         position: Assistant Professor
         institution: NISER Bhubaneswar
-        url: https://niser.ac.in/profile/aishanig
+        url: https://www.niser.ac.in/profile/aishanig
         image: aishani-ghosal-circle.png
         content: about_ghosal.md
       - name: Erez Aghion

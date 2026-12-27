@@ -227,6 +227,8 @@ html[data-theme="dark"] #assembly-4c {
 }
 #assembly-4c figcaption a {
   color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 @media (max-width: 767.98px) {
   #assembly-4c .assembly-controls {

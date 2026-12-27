@@ -61,6 +61,10 @@ layout: page
                 {% endif %}
                 <a href="{{ profile.umb_profile | escape }}">UMass Boston profile</a>
               {% endif %}
+              {% if profile.all_publications and site.scholar_userid %}
+                <span class="d-none d-sm-inline mx-1" aria-hidden="true">·</span>
+                <a href="https://scholar.google.com/citations?user={{ site.scholar_userid | url_encode }}">Google Scholar</a>
+              {% endif %}
             </p>
           {% endif %}
         </div>

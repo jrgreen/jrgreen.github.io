@@ -27,6 +27,23 @@ body.sticky-bottom-footer {
   padding-bottom: 0;
 }
 
+// Leave room for the fixed navigation and footer when tabbing through the page.
+main :focus {
+  scroll-margin-top: 66px;
+  scroll-margin-bottom: 70px;
+}
+
+@media (max-width: 767.98px) {
+  body {
+    padding-bottom: 0;
+  }
+
+  footer.fixed-bottom {
+    position: static;
+    margin-top: 2rem;
+  }
+}
+
 .container {
   max-width: $max-content-width;
 }
@@ -44,7 +61,31 @@ body.sticky-bottom-footer {
  * Publications
  ******************************************************************************/
 
-// TODO: redefine publications layout.
+#main-content .publication-links a.publication-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  min-height: 24px;
+  vertical-align: middle;
+  font-size: 1.25em;
+  line-height: 1;
+  text-decoration: none;
+  border: 0;
+
+  // The Zenodo wordmark fills only the middle of its font box.
+  .ai-zenodo {
+    font-size: 1.85em;
+    line-height: 0.6;
+  }
+
+  &:hover,
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+}
 
 /*****************************************************************************
 * Projects

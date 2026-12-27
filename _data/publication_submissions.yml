@@ -1,0 +1,20 @@
+# Submission-only entries have no public identifier or article page.
+# The order is shared with preprints in the Manuscripts section.
+- title: Deterministic transient growth amplifies excess fluctuations in chemical Fokker-Planck dynamics
+  authors: [Shiqi Chen, Tae Hyun Ueon, Jason R. Green]
+  equal_contributors: [Shiqi Chen, Tae Hyun Ueon]
+  status: Submitted
+  display_order: 10
+  subjects: [chemical-kinetics-and-reaction-networks, stochastic-processes-and-thermodynamics]
+
+- title: Entropy production bounds for linear Langevin dynamics with anisotropic diffusion
+  authors: [Shiqi Chen, Jason R. Green]
+  status: Under revision
+  display_order: 20
+  subjects: [stochastic-processes-and-thermodynamics]
+
+- title: Reciprocity-breaking via nanoscale surface asymmetries stabilizes metastable phases in metal particles
+  authors: [Andrew Martin, Jason R. Green, Martin M. Thuo]
+  status: Submitted
+  display_order: 50
+  subjects: [self-assembly-and-materials]

@@ -16,7 +16,7 @@
   {% for key in page.selected_publications[include.topic] %}
     <article>
       {% include publication_header.liquid key=key heading="h4" %}
-      {% include publication_links.liquid key=key compact=true %}
+      {% include publication_links.liquid key=key compact=true doi_icon=true %}
     </article>
   {% endfor %}
 </div>

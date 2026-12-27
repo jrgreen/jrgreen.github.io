@@ -1,16 +1,28 @@
 {% assign paper = site.data.publication_citations[include.key] %}
-{% assign abstract_url = paper.abstract_url | default: include.abstract_fallback %}
 {% assign code_url = paper.code_url | default: '' | strip %}
+{% if code_url == '' and paper.code_doi %}
+  {% assign code_url = 'https://doi.org/' | append: paper.code_doi %}
+{% endif %}
 {% assign data_url = paper.data_url | default: '' | strip %}
 {% assign citation = '/assets/citations/' | append: include.key %}
 {% assign label = paper.title | append: ' (' | append: paper.year | append: ')' | escape %}
 <p class="publication-links" data-doi="{{ paper.doi | escape }}" data-journal="{{ paper.journal | escape }}">
-  {% if abstract_url and page.publication_key != include.key %}
-    {% assign link_text = 'Abstract' %}
-    {% if paper.correction_of %}
-      {% assign link_text = 'Correction' %}
-    {% endif %}
-    <a href="{{ abstract_url | relative_url }}" aria-label="{{ link_text }} for {{ label }}">{{ link_text }}</a>
+  {% if page.publication_key != include.key %}
+    <a
+      href="https://doi.org/{{ paper.doi | escape }}"
+      data-publication-resource="article"
+      aria-label="DOI for {{ label }}"
+      {% if include.doi_icon %}
+        class="publication-icon"
+        title="DOI {{ paper.doi | escape }}"
+      {% endif %}
+    >
+      {%- if include.doi_icon -%}
+        <i class="ai ai-doi" aria-hidden="true"></i>
+      {%- else -%}
+        DOI
+      {%- endif -%}
+    </a>
     {%- if paper.arxiv or include.compact != true %}&nbsp;·{% endif %}
   {% endif %}
   {% if page.show_highlights %}
@@ -25,21 +37,48 @@
     {% if paper.full_text_label contains '(PDF)' %}
       {% assign resource = 'pdf' %}
     {% endif %}
-    <a href="{{ paper.full_text | escape }}" data-publication-resource="{{ resource }}">{{ paper.full_text_label | default: 'Open access' }}</a
+    {% assign access_label = paper.full_text_label | default: 'Open access' %}
+    <a href="{{ paper.full_text | escape }}" data-publication-resource="{{ resource }}" aria-label="{{ access_label | escape }} for {{ label }}">
+      {{- access_label | escape -}}</a
     >&nbsp;·
   {% endif %}
   {% if paper.arxiv %}
-    <a href="https://arxiv.org/abs/{{ paper.arxiv }}">arXiv</a>
+    <a href="https://arxiv.org/abs/{{ paper.arxiv }}" data-publication-resource="arxiv" aria-label="arXiv for {{ label }}">arXiv</a>
     {%- unless include.compact %}&nbsp;·{% endunless %}
   {% endif %}
   {% unless include.compact %}
-    {% if code_url != '' %}
+    {% if paper.preprint %}
+      <a href="https://arxiv.org/pdf/{{ paper.arxiv }}" data-publication-resource="pdf" aria-label="Full text (PDF) for {{ label }}"
+        >Full text (PDF)</a
+      >&nbsp;·
+    {% endif %}
+    {% if paper.supplement_url %}
+      {% assign supplement_label = paper.supplement_label | default: 'SI Appendix (PDF)' %}
+      <a
+        href="{{ paper.supplement_url | escape }}"
+        data-publication-resource="supplement"
+        aria-label="{{ supplement_label | escape }} for {{ label }}"
+      >
+        {{- supplement_label | escape -}}</a
+      >&nbsp;·
+    {% endif %}
+    {% if code_url contains 'doi.org/10.5281/zenodo.' %}
+      <a
+        class="publication-icon"
+        href="{{ code_url | escape }}"
+        data-publication-resource="code"
+        aria-label="Code on Zenodo for {{ label }}"
+        title="Code on Zenodo · {{ code_url | split: 'doi.org/' | last | escape }}"
+        ><i class="ai ai-zenodo" aria-hidden="true"></i></a
+      >&nbsp;·
+    {% elsif code_url != '' %}
       <a href="{{ code_url | escape }}" data-publication-resource="code" aria-label="Code for {{ label }}">Code</a>&nbsp;·
-    {% elsif paper.code_doi and page.publication_key == include.key %}
-      <a href="https://doi.org/{{ paper.code_doi | escape }}">Supporting code</a>&nbsp;·
     {% endif %}
     {% if data_url != '' %}
-      <a href="{{ data_url | escape }}" data-publication-resource="data" aria-label="Data for {{ label }}">Data</a>&nbsp;·
+      {% assign data_label = paper.data_label | default: 'Data' %}
+      <a href="{{ data_url | escape }}" data-publication-resource="data" aria-label="{{ data_label | escape }} for {{ label }}">
+        {{- data_label | escape -}}</a
+      >&nbsp;·
     {% endif %}
     <span class="text-nowrap">
       <a
@@ -55,13 +94,9 @@
     </span>
   {% endunless %}
 </p>
+{% if paper.correction and include.compact != true and page.publication_key != include.key %}
+  {% include publication_correction.liquid key=paper.correction %}
+{% endif %}
 {% if paper.cover and include.compact != true and page.publication_key != include.key %}
   <p><a href="{{ paper.cover | escape }}">Inside Front Cover</a></p>
-{% endif %}
-{% if paper.code_doi and code_url == '' and include.compact != true and page.publication_key != include.key %}
-  <p>
-    <a href="https://doi.org/{{ paper.code_doi | escape }}"
-      >Supporting code: <img src="https://zenodo.org/badge/DOI/{{ paper.code_doi | escape }}.svg" alt="DOI {{ paper.code_doi | escape }}"
-    ></a>
-  </p>
 {% endif %}

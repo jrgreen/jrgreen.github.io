@@ -71,6 +71,8 @@ jobs:
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
@@ -92,8 +94,10 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-      - name: Verify publication metadata, citation downloads, sitemap and canonical URLs
-        run: bundle exec ruby .github/scripts/check_publications.rb
+      - name: Verify publication URLs, metadata, downloads, internal links and sitemap
+        run: |
+          git show HEAD^1:_data/publication_citations.yml > "$RUNNER_TEMP/previous-publications.yml"
+          bundle exec ruby .github/scripts/check_publications.rb _site "$RUNNER_TEMP/previous-publications.yml"
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
