@@ -1,0 +1,35 @@
+{% assign authors = page.scholarly_article.author %}
+{% assign affiliations = authors | map: 'affiliation' | compact %}
+<details class="mb-3">
+  <summary>
+    {% if affiliations.size > 0 %}Author IDs and affiliations at publication{% else %}Author IDs{% endif %}
+  </summary>
+  <ul class="list-unstyled mt-2">
+    {% for author in authors %}
+      {% if author.sameAs or author.affiliation %}
+        <li class="mb-2">
+          <p class="mb-0">
+            <strong>{{ author.name | escape }}</strong>
+            {% if author.sameAs %}
+              <a
+                class="d-inline-block"
+                href="{{ author.sameAs }}"
+                aria-label="ORCID {{ author.sameAs | remove_first: 'https://orcid.org/' }} for {{ author.name | escape }}"
+              >
+                ORCID {{ author.sameAs | remove_first: 'https://orcid.org/' }}
+              </a>
+            {% endif %}
+          </p>
+          {% for institution in author.affiliation %}
+            <div class="small">
+              {% if institution.department %}
+                {{ institution.department | map: 'name' | array_to_sentence_string | escape }},
+              {% endif %}
+              {{ institution.name | escape }}
+            </div>
+          {% endfor %}
+        </li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</details>

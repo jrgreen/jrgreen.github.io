@@ -1,11 +1,17 @@
-# Use the same key in the publication_links include and both citation downloads.
+# Never change published keys or slugs. They identify the downloads and permanent pages.
+# display_order sorts within a year or within Manuscripts. Use publication_subjects.yml for subjects.
+# doi_checked_on records the registry comparison date. Verify redistribution rights separately.
+# Compare bibliographic fields before editing. See .github/PUBLICATIONS.md.
 # Keep volume, issue, pages and arXiv IDs as strings to preserve leading zeros.
 # For preprints, use the authors’ arXiv abstract verbatim. Use description for the short search summary.
 # For new papers, use code_url for public software and data_url for public data.
 # Supply a full HTTPS URL, preferably a DOI link to the version used in the paper.
-# Omit either field when unavailable. Older code_doi badges remain when code_url is absent.
+# Omit either field when unavailable. A legacy code_doi is rendered as a Code link when code_url is absent.
 
 yadav2026hysteresis:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [chemical-kinetics-and-reaction-networks, stochastic-processes-and-thermodynamics]
   title: "Dynamic hysteresis in an autocatalytic reaction network"
   authors:
     - "Yadav, Sheela"
@@ -43,6 +49,9 @@ yadav2026hysteresis:
     and eventually, chemical computers.
 
 singh2026harvesting:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [stochastic-processes-and-thermodynamics]
   title: "Harvesting reshapes dynamical populations"
   authors:
     - "Singh, R. K."
@@ -73,6 +82,9 @@ singh2026harvesting:
     selection interventions.
 
 nicholson2021regression:
+  doi_checked_on: "2026-12-27"
+  display_order: 60
+  subjects: [thermodynamic-speed-limits, inference-and-model-selection]
   title: "Thermodynamic speed limits from the regression of information"
   authors:
     - "Nicholson, Schuyler B."
@@ -85,6 +97,7 @@ nicholson2021regression:
   published_on: "2021-05-04"
   doi: "10.48550/arXiv.2105.01588"
   slug: "thermodynamic-speed-limits-from-the-regression-of-information"
+  research_topic: "thermodynamic-speed-limits"
   full_related_journal_names: true
   description: >-
     Linear regression reveals how closely a thermodynamic process approaches its speed limit, even when the
@@ -104,6 +117,9 @@ nicholson2021regression:
     statistical-mechanical inference.
 
 chen2026violation:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [inference-and-model-selection, thermodynamic-speed-limits]
   title: "Violation of thermodynamic speed limits as a criterion for physical model selection"
   authors:
     - "Chen, Shiqi"
@@ -137,6 +153,9 @@ chen2026violation:
     representations of nonequilibrium processes.
 
 zeinalvand2026nanoscale:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [self-assembly-and-materials]
   title: "Nanoscale Interfacial Organization Governs Maturation and Collapse in Passive versus Active Condensates"
   authors:
     - "Zeinalvand, Lilian"
@@ -160,6 +179,21 @@ zeinalvand2026nanoscale:
   pages: "17967-17976"
   doi: "10.1021/jacs.6c00997"
   slug: "nanoscale-interfacial-organization-governs-maturation-and-collapse-in-passive-versus-active-condensates"
+  video_dois:
+    - "10.1021/jacs.6c00997.s001"
+    - "10.1021/jacs.6c00997.s002"
+    - "10.1021/jacs.6c00997.s003"
+    - "10.1021/jacs.6c00997.s004"
+    - "10.1021/jacs.6c00997.s005"
+    - "10.1021/jacs.6c00997.s006"
+    - "10.1021/jacs.6c00997.s007"
+    - "10.1021/jacs.6c00997.s008"
+    - "10.1021/jacs.6c00997.s009"
+    - "10.1021/jacs.6c00997.s010"
+  supplement_url: "https://doi.org/10.1021/jacs.6c00997.s011"
+  supplement_label: "Supporting information (PDF)"
+  repository_record: "https://par.nsf.gov/biblio/10682585"
+  repository_release: "2027-04-14"
   research_topic: "active-materials"
   published_on: "2026-04-24"
   journal_label: "J. Am. Chem. Soc."
@@ -181,6 +215,9 @@ zeinalvand2026nanoscale:
     framework for designing programmable protocells.
 
 das2026volume:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [chaos-and-dynamical-systems]
   title: "Phase space volume preserving dynamics for deterministic dynamical systems"
   authors:
     - "Das, Swetamber"
@@ -217,6 +254,9 @@ das2026volume:
     entropy flow rate using these bases and show that it is numerically convenient.
 
 ueon2026fluctuations:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [self-assembly-and-materials, chemical-kinetics-and-reaction-networks]
   title: "Transiently amplified fluctuations assemble dissipative materials"
   authors:
     - "Ueon, Tae Hyun"
@@ -229,9 +269,15 @@ ueon2026fluctuations:
   pages: "e2531136123"
   doi: "10.1073/pnas.2531136123"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13012035/"
+  full_text_label: "Free full text at PMC"
+  supplement_url: "https://pmc-oa-opendata.s3.amazonaws.com/PMC13012035.1/pnas.2531136123.sapp.pdf"
+  data_availability: "The article and its SI Appendix contain all study data."
   slug: "transiently-amplified-fluctuations-assemble-dissipative-materials"
   research_topic: "active-materials"
-  published_on: "2026-03-18"
+  published_on: "2026-03-24"
+  first_published_on: "2026-03-18"
+  show_publication_dates: true
+  highlight_after_abstract: true
   journal_label: "Proc. Natl. Acad. Sci. USA"
   description: >-
     In a model of chemically driven self-assembly, small changes in reagent concentrations can briefly raise the yield
@@ -265,6 +311,9 @@ ueon2026fluctuations:
     networks that emulate biological adaptability.
 
 sahbani2025contraction:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Phase-space contraction rate for classical mixed states"
   authors:
     - "Sahbani, Mohamed"
@@ -299,6 +348,9 @@ sahbani2025contraction:
     nonequilibrium steady states.
 
 martin2025kauzmann:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [self-assembly-and-materials, thermodynamic-speed-limits]
   title: "Avoiding the Kauzmann Paradox via Interface-Driven Divergence in States"
   authors:
     - "Martin, Andrew"
@@ -312,6 +364,7 @@ martin2025kauzmann:
   doi: "10.1002/anie.202502197"
   full_text: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12124449/"
   slug: "avoiding-the-kauzmann-paradox-via-interface-driven-divergence-in-states"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2025-03-31"
   journal_label: "Angew. Chem. Int. Ed."
   list_title: "Avoiding the Kauzmann paradox via interface-driven divergence in states"
@@ -344,6 +397,9 @@ martin2025kauzmann:
   cover: "https://doi.org/10.1002/anie.202509577"
 
 ghosal2025dissipation:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [inference-and-model-selection, thermodynamic-speed-limits]
   title: "Dissipation rates from experimental uncertainty"
   authors:
     - "Ghosal, Aishani"
@@ -380,6 +436,9 @@ ghosal2025dissipation:
     and a microtubule active gel, which validates the approach and suggests potential for the design of experiments.
 
 das2025spectral:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [chaos-and-dynamical-systems, thermodynamic-speed-limits]
   title: "Spectral bounds on the entropy flow rate and Lyapunov exponents in differentiable dynamical systems"
   authors:
     - "Das, Swetamber"
@@ -416,6 +475,9 @@ das2025spectral:
     field.
 
 das2024maximum:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [thermodynamic-speed-limits, chaos-and-dynamical-systems]
   title: "Maximum speed of dissipation"
   authors:
     - "Das, Swetamber"
@@ -449,7 +511,43 @@ das2024maximum:
     constrain the relationship between dissipation and time during nonstationary processes, including transient
     excursions from steady states.
 
+gibson2024correction:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [self-assembly-and-materials, chemical-kinetics-and-reaction-networks]
+  title: "Correction to “Observing the Dynamics of an Electrochemically Driven Active Material with Liquid Electron Microscopy”"
+  authors:
+    - "Gibson, Wyeth"
+    - "Mulvey, Justin T."
+    - "Das, Swetamber"
+    - "Selmani, Serxho"
+    - "Merham, Jovany G."
+    - "Rakowski, Alexander M."
+    - "Schwartz, Eric"
+    - "Hochbaum, Allon I."
+    - "Guan, Zhibin"
+    - "Green, Jason R."
+    - "Patterson, Joseph P."
+  journal: "ACS Nano"
+  year: 2024
+  volume: "18"
+  issue: "42"
+  pages: "29309"
+  doi: "10.1021/acsnano.4c13820"
+  note: "Correction to the 2024 article (DOI 10.1021/acsnano.4c01524)"
+  slug: "correction-to-observing-the-dynamics-of-an-electrochemically-driven-active-material-with-liquid-electron-microscopy"
+  research_topic: "active-materials"
+  published_on: "2024-10-22"
+  list_title: "Correction to “Observing the dynamics of an electrochemically driven active material with liquid electron microscopy”"
+  correction_of: "gibson2024observing"
+  description: >-
+    Correction to the study by Gibson and colleagues on the assembly of electrochemically driven materials,
+    originally published in ACS Nano 18, 11898–11909 (2024).
+
 gibson2024observing:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [self-assembly-and-materials, chemical-kinetics-and-reaction-networks]
   title: "Observing the Dynamics of an Electrochemically Driven Active Material with Liquid Electron Microscopy"
   authors:
     - "Gibson, Wyeth"
@@ -472,6 +570,15 @@ gibson2024observing:
   full_text: "https://par.nsf.gov/servlets/purl/10507000"
   full_text_label: "Full text (PDF)"
   slug: "observing-the-dynamics-of-an-electrochemically-driven-active-material-with-liquid-electron-microscopy"
+  video_dois:
+    - "10.1021/acsnano.4c01524.s001"
+    - "10.1021/acsnano.4c01524.s002"
+    - "10.1021/acsnano.4c01524.s003"
+    - "10.1021/acsnano.4c01524.s004"
+    - "10.1021/acsnano.4c01524.s005"
+    - "10.1021/acsnano.4c01524.s006"
+  supplement_url: "https://doi.org/10.1021/acsnano.4c01524.s007"
+  supplement_label: "Supporting information (PDF)"
   research_topic: "active-materials"
   published_on: "2024-04-22"
   journal_label: "ACS Nano"
@@ -494,6 +601,9 @@ gibson2024observing:
     structural development, offering insights into the behavior of active materials under electrochemical conditions.
 
 hurst2024cryoem:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [self-assembly-and-materials, chemical-kinetics-and-reaction-networks]
   title: "CryoEM reveals the complex self-assembly of a chemically driven disulfide hydrogel"
   authors:
     - "Hurst, Paul Joshua"
@@ -540,6 +650,9 @@ hurst2024cryoem:
     plausible design principles to develop and optimize supramolecular materials with novel properties.
 
 sahbani2023fisher:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Classical Fisher information for differentiable dynamical systems"
   authors:
     - "Sahbani, Mohamed"
@@ -575,6 +688,9 @@ sahbani2023fisher:
     space curvature and speed of the flow.
 
 nicolaou2023multistability:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [chemical-kinetics-and-reaction-networks, chaos-and-dynamical-systems]
   title: "Prevalence of multistability and nonstationarity in driven chemical networks"
   authors:
     - "Nicolaou, Zachary G."
@@ -619,6 +735,9 @@ nicolaou2023multistability:
     design of synthetic chemical reactions and may provide insights into the origins of life.
 
 aghion2023timescales:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [thermodynamic-speed-limits, stochastic-processes-and-thermodynamics]
   title: "Relations between timescales of stochastic thermodynamic observables"
   authors:
     - "Aghion, Erez"
@@ -630,6 +749,7 @@ aghion2023timescales:
   pages: "417-432"
   doi: "10.1515/jnet-2022-0104"
   slug: "relations-between-timescales-of-stochastic-thermodynamic-observables"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2023-05-16"
   journal_label: "J. Non-Equilib. Thermodyn."
   description: >-
@@ -648,6 +768,9 @@ aghion2023timescales:
     force.
 
 aghion2023mechanical:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [thermodynamic-speed-limits, stochastic-processes-and-thermodynamics]
   title: "Thermodynamic speed limits for mechanical work"
   authors:
     - "Aghion, Erez"
@@ -661,6 +784,7 @@ aghion2023mechanical:
   full_text: "https://iopscience.iop.org/article/10.1088/1751-8121/acb5d6"
   arxiv: "2204.10368"
   slug: "thermodynamic-speed-limits-for-mechanical-work"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2023-02-09"
   journal_label: "J. Phys. A: Math. Theor. (Letter)"
   description: >-
@@ -680,6 +804,9 @@ aghion2023mechanical:
     work done on a particle in a potential well subject to external driving.
 
 das2023chaos:
+  doi_checked_on: "2026-12-27"
+  display_order: 50
+  subjects: [chaos-and-dynamical-systems, thermodynamic-speed-limits]
   title: "Speed limits on deterministic chaos and dissipation"
   authors:
     - "Das, Swetamber"
@@ -718,6 +845,9 @@ das2023chaos:
     directly connects the geometries of phase space and information.
 
 bone2022optimizing:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [stochastic-processes-and-thermodynamics]
   title: "Optimizing dynamical functions for speed with stochastic paths"
   authors:
     - "Bone, Rebecca A."
@@ -754,6 +884,9 @@ bone2022optimizing:
     ever-present dissipation, when there is a need for speed.
 
 bone2022paths:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [stochastic-processes-and-thermodynamics]
   title: "Stochastic paths controlling speed and dissipation"
   authors:
     - "Bone, Rebecca A."
@@ -770,6 +903,7 @@ bone2022paths:
   full_text_label: "Full text (PDF)"
   arxiv: "2109.12202"
   slug: "stochastic-paths-controlling-speed-and-dissipation"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2022-11-23"
   journal_label: "Phys. Rev. E"
   doi_base: "https://journals.aps.org/pre/abstract/"
@@ -797,6 +931,9 @@ bone2022paths:
     not necessarily hold for stochastic processes when there are strong nonequilibrium currents.
 
 mondal2022scaling:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [chemical-kinetics-and-reaction-networks, stochastic-processes-and-thermodynamics]
   title: "Dynamic scaling of stochastic thermodynamic observables for chemical reactions at and away from equilibrium"
   authors:
     - "Mondal, Shrabani"
@@ -835,6 +972,9 @@ mondal2022scaling:
     reactions.
 
 das2022density:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [chaos-and-dynamical-systems]
   title: "Density matrix formulation of dynamical systems"
   authors:
     - "Das, Swetamber"
@@ -876,6 +1016,9 @@ das2022density:
     nonequilibrium statistical mechanics.
 
 garciapintos2022unifying:
+  doi_checked_on: "2026-12-27"
+  display_order: 50
+  subjects: [thermodynamic-speed-limits]
   title: "Unifying Quantum and Classical Speed Limits on Observables"
   authors:
     - "García-Pintos, Luis Pedro"
@@ -893,6 +1036,7 @@ garciapintos2022unifying:
   full_text_label: "Open access (PDF)"
   arxiv: "2108.04261"
   slug: "unifying-quantum-and-classical-speed-limits-on-observables"
+  research_topic: "thermodynamic-speed-limits"
   published_on: "2022-02-28"
   journal_label: "Phys. Rev. X"
   doi_base: "https://journals.aps.org/prx/abstract/"
@@ -919,6 +1063,9 @@ garciapintos2022unifying:
     for classical systems, generalizing both to open quantum systems.
 
 nicolaou2020nonnormality:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chemical-kinetics-and-reaction-networks, combustion]
   title: "Non-normality and non-monotonic dynamics in complex reaction networks"
   authors:
     - "Nicolaou, Zachary G."
@@ -963,6 +1110,9 @@ nicolaou2020nonnormality:
     ones.
 
 nicholson2020uncertainty:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [thermodynamic-speed-limits, stochastic-processes-and-thermodynamics]
   title: "Time–information uncertainty relations in thermodynamics"
   authors:
     - "Nicholson, Schuyler B."
@@ -1007,6 +1157,9 @@ nicholson2020uncertainty:
     system and external reservoirs.”
 
 bertels2020reaxff:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [combustion]
   title: "Benchmarking the Performance of the ReaxFF Reactive Force Field on Hydrogen Combustion Systems"
   authors:
     - "Bertels, Luke W."
@@ -1023,6 +1176,8 @@ bertels2020reaxff:
   full_text: "https://www.osti.gov/biblio/1779248"
   full_text_label: "Accepted manuscript"
   slug: "benchmarking-the-performance-of-the-reaxff-reactive-force-field-on-hydrogen-combustion-systems"
+  supplement_url: "https://doi.org/10.1021/acs.jpca.0c02734.s001"
+  supplement_label: "Supporting information (PDF)"
   published_on: "2020-06-05"
   journal_label: "J. Phys. Chem. A"
   doi_base: "https://pubs.acs.org/doi/"
@@ -1042,6 +1197,9 @@ bertels2020reaxff:
     relevant for hydrogen combustion systems.
 
 das2019critical:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Critical fluctuations and slowing down of chaos"
   authors:
     - "Das, Moupriya"
@@ -1096,6 +1254,11 @@ das2019critical:
     begins to practice splitting into liquid and gas.
 
 nicholson2019transient:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [self-assembly-and-materials, stochastic-processes-and-thermodynamics]
+  list_note_html: >-
+    <p><strong><em>Invited submission to the "Deciphering Molecular Complexity in Dynamics and Kinetics - From the Single Molecule to the Single Cell Level" </em></strong><a href="https://pubs.acs.org/page/jpcbfk/vsi/molecular-complexity" target="_blank">issue</a></p>
   title: "Typical Stochastic Paths in the Transient Assembly of Fibrous Materials"
   authors:
     - "Nicholson, Schuyler B."
@@ -1108,6 +1271,7 @@ nicholson2019transient:
   pages: "4792-4802"
   doi: "10.1021/acs.jpcb.9b02811"
   slug: "typical-stochastic-paths-in-the-transient-assembly-of-fibrous-materials"
+  research_topic: "active-materials"
   published_on: "2019-06-06"
   first_published_on: "2019-05-07"
   journal_label: "J. Phys. Chem. B"
@@ -1133,6 +1297,9 @@ nicholson2019transient:
     properties such as mean fiber length.
 
 nicholson2018geometry:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [thermodynamic-speed-limits, stochastic-processes-and-thermodynamics]
   title: "Nonequilibrium uncertainty principle from information geometry"
   authors:
     - "Nicholson, Schuyler B."
@@ -1164,6 +1331,11 @@ nicholson2018geometry:
     scar the state space.
 
 newcomb2018explosion:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [combustion, chemical-kinetics-and-reaction-networks]
+  list_note_html: >-
+    <p><strong><em>Selected as a 2018 PCCP HOT Article.</em></strong></p>
   title: "Explosion limits of hydrogen–oxygen mixtures from nonequilibrium critical points"
   authors:
     - "Newcomb, Lucas B."
@@ -1195,6 +1367,9 @@ newcomb2018explosion:
     explosion-limit boundaries for model hydrogen–oxygen mixtures of finite size.
 
 nicholson2018entrance:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [stochastic-processes-and-thermodynamics]
   title: "Entrance and escape dynamics for the typical set"
   authors:
     - "Nicholson, Schuyler B."
@@ -1207,6 +1382,8 @@ nicholson2018entrance:
   pages: "012146"
   doi: "10.1103/PhysRevE.97.012146"
   slug: "entrance-and-escape-dynamics-for-the-typical-set"
+  full_text: "https://link.aps.org/accepted/10.1103/PhysRevE.97.012146"
+  full_text_label: "Accepted manuscript (PDF)"
   published_on: "2018-01-29"
   journal_label: "Phys. Rev. E"
   doi_base: "https://link.aps.org/doi/"
@@ -1229,6 +1406,9 @@ nicholson2018entrance:
     calculations.
 
 nicholson2018sequences:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [combustion, inference-and-model-selection]
   title: "Effects of temperature and mass conservation on the typical chemical sequences of hydrogen oxidation"
   authors:
     - "Nicholson, Schuyler B."
@@ -1263,6 +1443,9 @@ nicholson2018sequences:
     these typical features of combustion chemistry to other conditions.
 
 alaghemandi2017nonexponential:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chemical-kinetics-and-reaction-networks, ion-chemistry-and-mass-spectrometry]
   title: "Nonexponential kinetics of ion pair dissociation in electrofreezing water"
   authors:
     - "Alaghemandi, Mohammad"
@@ -1294,6 +1477,11 @@ alaghemandi2017nonexponential:
     processes, electrofreezing and dissociation.
 
 das2017averaging:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [chaos-and-dynamical-systems]
+  list_note_html: >-
+    <p><strong><em>Featured on </em></strong><a href="https://web.archive.org/web/20171024185725/http://physicsbuzz.physicscentral.com:80/2017/10/quantifying-chaos-to-understand-liquids.html" target="_blank"><strong><em>Physics Buzz</em></strong></a></p>
   title: "Self-Averaging Fluctuations in the Chaoticity of Simple Fluids"
   authors:
     - "Das, Moupriya"
@@ -1326,6 +1514,9 @@ das2017averaging:
     van der Waals picture of fluids and another lens through which we can view the liquid state.
 
 newcomb2017coexistence:
+  doi_checked_on: "2026-12-27"
+  display_order: 30
+  subjects: [combustion, chemical-kinetics-and-reaction-networks]
   title: "Nonequilibrium phase coexistence and criticality near the second explosion limit of hydrogen combustion"
   authors:
     - "Newcomb, Lucas B."
@@ -1358,6 +1549,9 @@ newcomb2017coexistence:
     mass-action kinetics.
 
 alaghemandi2017ignition:
+  doi_checked_on: "2026-12-27"
+  display_order: 40
+  subjects: [combustion, chemical-kinetics-and-reaction-networks]
   title: "Ignition in an Atomistic Model of Hydrogen Oxidation"
   authors:
     - "Alaghemandi, Mohammad"
@@ -1370,6 +1564,10 @@ alaghemandi2017ignition:
   pages: "1686-1692"
   doi: "10.1021/acs.jpca.7b00249"
   slug: "ignition-in-an-atomistic-model-of-hydrogen-oxidation"
+  supplement_url: "https://doi.org/10.1021/acs.jpca.7b00249.s001"
+  supplement_label: "Supporting information (PDF)"
+  data_url: "https://doi.org/10.1021/acs.jpca.7b00249.s002"
+  data_label: "Data (ZIP, 74 MB)"
   published_on: "2017-03-02"
   first_published_on: "2017-02-16"
   journal_label: "J. Phys. Chem. A"
@@ -1392,6 +1590,9 @@ alaghemandi2017ignition:
     and the rate of energy dissipation, suggesting the role of thermal feedback in stimulating ignition.
 
 das2017extensivity:
+  doi_checked_on: "2026-12-27"
+  display_order: 50
+  subjects: [chaos-and-dynamical-systems]
   title: "Extensivity and additivity of the Kolmogorov-Sinai entropy for simple fluids"
   authors:
     - "Das, Moupriya"
@@ -1427,6 +1628,9 @@ das2017extensivity:
     temperatures and densities across the liquid and liquid-vapor coexistence regimes.
 
 nicholson2016mechanisms:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [inference-and-model-selection, combustion]
   title: "Learning the mechanisms of chemical disequilibria"
   authors:
     - "Nicholson, Schuyler B."
@@ -1459,6 +1663,9 @@ nicholson2016mechanisms:
     constructing ensembles for computing the macroscopic observables of systems out of equilibrium.
 
 alaghemandi2016reactive:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [combustion, chemical-kinetics-and-reaction-networks]
   title: "Reactive symbol sequences for a model of hydrogen combustion"
   authors:
     - "Alaghemandi, Mohammad"
@@ -1470,6 +1677,8 @@ alaghemandi2016reactive:
   pages: "2810-2817"
   doi: "10.1039/C5CP05125H"
   slug: "reactive-symbol-sequences-for-a-model-of-hydrogen-combustion"
+  full_text: "https://pubs.rsc.org/en/content/getauthorversionpdf/C5CP05125H"
+  full_text_label: "Accepted manuscript (PDF)"
   published_on: "2016-01-28"
   first_published_on: "2015-11-26"
   journal_label: "Phys. Chem. Chem. Phys."
@@ -1492,6 +1701,9 @@ alaghemandi2016reactive:
     reaction systems.
 
 nichols2015order:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chemical-kinetics-and-reaction-networks, inference-and-model-selection]
   title: "Order and disorder in irreversible decay processes"
   authors:
     - "Nichols, Jonathan W."
@@ -1528,6 +1740,9 @@ nichols2015order:
     kinetics.
 
 flynn2014disorder:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chemical-kinetics-and-reaction-networks]
   title: "Measuring disorder in irreversible decay processes"
   authors:
     - "Flynn, Shane W."
@@ -1558,6 +1773,9 @@ flynn2014disorder:
     when the rate coefficient is temporally and spatially unique.
 
 green2013relationship:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Relationship between dynamical entropy and energy dissipation far from thermodynamic equilibrium"
   authors:
     - "Green, Jason R."
@@ -1591,6 +1809,9 @@ green2013relationship:
     variables and the macroscopic energetics of NE processes.
 
 costa2013extending:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [chaos-and-dynamical-systems]
   title: "Extending the length and time scales of Gram–Schmidt Lyapunov vector computations"
   authors:
     - "Costa, Anthony B."
@@ -1621,6 +1842,9 @@ costa2013extending:
     significantly extended in length and time by leveraging the power of GPU-accelerated linear algebra.
 
 green2012chaotic:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Chaotic dynamics near steep transition states"
   authors:
     - "Green, Jason R."
@@ -1653,6 +1877,9 @@ green2012chaotic:
     on the local degree of chaos near saddles and minima.
 
 green2011motion:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Characterizing molecular motion in H2O and H3O+ with dynamical instability statistics"
   authors:
     - "Green, Jason R."
@@ -1683,6 +1910,9 @@ green2011motion:
     and is explained in terms of the potential energy landscape.
 
 green2011bowls:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [ion-chemistry-and-mass-spectrometry]
   title: "When Do Molecular Bowls Encapsulate Metal Cations?"
   authors:
     - "Green, Jason R."
@@ -1694,6 +1924,9 @@ green2011bowls:
   pages: "4968-4975"
   doi: "10.1021/jp111843r"
   slug: "when-do-molecular-bowls-encapsulate-metal-cations"
+  # The DOI listed on ACS Figshare record 2651176 does not resolve. Use its public file URL.
+  supplement_url: "https://ndownloader.figshare.com/files/4306891"
+  supplement_label: "Supporting information (PDF)"
   published_on: "2011-05-19"
   first_published_on: "2011-04-20"
   journal_label: "J. Phys. Chem. A"
@@ -1720,6 +1953,9 @@ green2011bowls:
     the design of nanocontainers and the diverse architecture possible with these structural elements.
 
 green2009vectors:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [chaos-and-dynamical-systems]
   title: "Space-time properties of Gram-Schmidt vectors in classical Hamiltonian evolution"
   authors:
     - "Green, Jason R."
@@ -1752,6 +1988,9 @@ green2009vectors:
     most unstable and corresponded to atomic configurations near potential landscape saddles.
 
 gologan2005ions:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [ion-chemistry-and-mass-spectrometry]
   title: "Ion/surface reactions and ion soft-landing"
   authors:
     - "Gologan, Bogdan"
@@ -1793,6 +2032,9 @@ gologan2005ions:
     some proteins at least, biological activity is retained.
 
 green2005correction:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [ion-chemistry-and-mass-spectrometry, chemical-kinetics-and-reaction-networks]
   title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
   authors:
     - "Green, Jason R."
@@ -1814,6 +2056,9 @@ green2005correction:
     The 2005 correction supplies the numbered references missing from the original 2004 article.
 
 green2004inverse:
+  doi_checked_on: "2026-12-27"
+  display_order: 10
+  subjects: [ion-chemistry-and-mass-spectrometry, chemical-kinetics-and-reaction-networks]
   title: "Inverse Heavy-Atom Kinetic Isotope Effects in Chloroalkanes"
   authors:
     - "Green, Jason R."
@@ -1855,6 +2100,9 @@ green2004inverse:
     independent dissociation channels of the precursor.
 
 cooks2004collisions:
+  doi_checked_on: "2026-12-27"
+  display_order: 20
+  subjects: [ion-chemistry-and-mass-spectrometry]
   title: "Collisions of organic ions at surfaces"
   authors:
     - "Cooks, R. Graham"

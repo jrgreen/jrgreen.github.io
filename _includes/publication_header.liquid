@@ -1,5 +1,4 @@
 {% assign paper = site.data.publication_citations[include.key] %}
-{% assign doi_url = paper.doi_base | default: 'https://doi.org/' | append: paper.doi %}
 {% assign list_title = paper.list_title | default: paper.title %}
 {% if paper.list_sentence_case %}
   {% assign list_title = list_title | capitalize %}
@@ -12,7 +11,7 @@
 {% assign heading = include.heading | default: 'h3' %}
 <header>
   <{{ heading }} class="mt-0">
-    <a href="{{ paper.article_url | default: doi_url | escape }}" data-publication-resource="article" data-doi="{{ paper.doi | escape }}">
+    <a href="{{ paper.abstract_url | relative_url }}" data-publication-resource="landing-page" data-doi="{{ paper.doi | escape }}">
       {{- list_title | escape -}}
     </a>
   </{{ heading }}>

@@ -1,0 +1,163 @@
+# Preserve the published byline. Limit a name variant to the verified work.
+# https://collaborate.umb.edu/en/publications/collisions-of-organic-ions-at-surfaces/
+team_aliases:
+  cooks2004collisions:
+    Jason Green: Jason R. Green
+
+# Match the full published name only. Team IDs live on the Team page.
+# Each comment identifies a Crossref author deposit for the adjacent ORCID.
+orcids:
+  Adilson E. Motter: "0000-0003-1794-4828" # 10.1103/PhysRevResearch.2.043059
+  Adolfo del Campo: "0000-0003-2219-2851" # 10.1103/PhysRevX.12.011038
+  Alexey V. Gorshkov: "0000-0003-0509-3421" # 10.1103/PhysRevX.12.011038
+  Allon I. Hochbaum: "0000-0002-5377-8065" # 10.1021/acsnano.4c01524
+  David J. Wales: "0000-0002-3555-6645" # 10.1103/PhysRevE.106.054151
+  Dipankar Barpuzary: "0000-0002-6276-7026" # 10.1021/jacs.6c00997
+  Douglas J. Tobias: "0000-0002-6971-9828" # 10.1021/jacs.6c00997
+  Jonah S. Greenberg: "0000-0003-2959-9005" # 10.1063/5.0106714
+  Jonathan W. Nichols: "0000-0003-4489-7828" # 10.1063/1.4907629
+  Joseph P. Patterson: "0000-0002-1975-1854" # 10.1021/acsnano.4c01524
+  Jovany G. Merham: "0000-0003-3151-1877" # 10.1021/acsnano.4c01524
+  Justin T. Mulvey: "0000-0002-0296-8598" # 10.1021/acsnano.4c01524
+  Karthik Reddy Peddireddy: "0000-0003-4282-5484" # 10.1021/jacs.6c00997
+  Lilian Zeinalvand: "0009-0005-9678-6128" # 10.1021/jacs.6c00997
+  Luis Pedro García-Pintos: "0000-0003-2075-4996" # 10.1103/PhysRevX.12.011038
+  Luke W. Bertels: "0000-0003-1776-2266" # 10.1021/acs.jpca.0c02734
+  Martin Head-Gordon: "0000-0002-4309-6669" # 10.1021/acs.jpca.0c02734
+  Mohammad Alaghemandi: "0000-0001-9463-7368" # 10.1063/1.5012760
+  Nehal S. Idris: "0000-0002-6129-6648" # 10.1021/jacs.6c00997
+  Paul Joshua Hurst: "0000-0002-1826-2549" # 10.1039/D3SC05790A
+  Rae M. Robertson-Anderson: "0000-0003-4475-4667" # 10.1021/jacs.6c00997
+  Rakia Dhaoui: "0000-0001-8029-6048" # 10.1021/jacs.6c00997
+  Rebecca A. Bone: "0000-0003-4743-8475" # 10.1063/5.0125479
+  Schuyler B. Nicholson: "0009-0004-0535-7647" # 10.1063/5.0142589
+  Shane W. Flynn: "0000-0002-8340-7708" # 10.1063/1.4907629
+  Shrabani Mondal: "0000-0002-6011-1066" # 10.1063/5.0106714
+  Takashi Nishikawa: "0000-0002-2147-0242" # 10.1103/PhysRevResearch.2.043059
+  Wyeth Gibson: "0000-0001-5652-1006" # 10.1021/acsnano.4c01524
+  Zachary G. Nicolaou: "0000-0003-4542-4256" # 10.1103/PhysRevResearch.2.043059
+  Zhaoxu Li: "0000-0002-9515-4306" # 10.1021/jacs.6c00997
+  Zhibin Guan: "0000-0003-1370-1511" # 10.1021/acsnano.4c01524
+
+# Institutions at publication, by exact author name. Each group lists only verified authors.
+# Sources are article-specific Europe PMC records (PMIDs) or the publisher’s Crossref deposit.
+affiliations:
+  chen2026violation: # Crossref 10.1088/2632-2153/ae6eb8
+    University of Massachusetts Boston: ["Shiqi Chen", "Jason R. Green"]
+  zeinalvand2026nanoscale: # PMID 42030540
+    University of California, Irvine:
+      [
+        "Lilian Zeinalvand",
+        "Dipankar Barpuzary",
+        "Yuanming Song",
+        "Zhaoxu Li",
+        "Rakia Dhaoui",
+        "Nehal S. Idris",
+        "Douglas J. Tobias",
+        "Zhibin Guan",
+        "Joseph P. Patterson",
+      ]
+    University of Massachusetts Boston: ["Tae Hyun Ueon", "Walter B. Lai", "Jason R. Green"]
+    University of San Diego: ["Karthik Reddy Peddireddy", "Rae M. Robertson-Anderson"]
+  das2026volume: # PMID 41983918
+    SRM University-AP: ["Swetamber Das"]
+    University of Massachusetts Boston: ["Jason R. Green"]
+  ueon2026fluctuations: # PMID 41849393
+    University of Massachusetts Boston: ["Tae Hyun Ueon", "Jason R. Green"]
+    University of California, Irvine: ["Joseph P. Patterson"]
+  sahbani2025contraction: # PMID 40533954
+    University of Massachusetts Boston: ["Mohamed Sahbani", "Swetamber Das", "Jason R. Green"]
+    SRM University-AP: ["Swetamber Das"]
+  martin2025kauzmann: # PMID 40106835
+    North Carolina State University: ["Andrew Martin", "Martin Thuo"]
+    University of Massachusetts Boston: ["Jason R. Green"]
+  ghosal2025dissipation: # Crossref 10.1103/PhysRevResearch.7.L012078
+    University of Massachusetts Boston: ["Aishani Ghosal", "Jason R. Green"]
+  das2024maximum: # PMID 38907451
+    University of Massachusetts Boston: ["Swetamber Das", "Jason R. Green"]
+  gibson2024observing: # PMID 38648551
+    University of California, Irvine:
+      [
+        "Wyeth Gibson",
+        "Justin T. Mulvey",
+        "Serxho Selmani",
+        "Jovany G. Merham",
+        "Alexander M. Rakowski",
+        "Eric Schwartz",
+        "Allon I. Hochbaum",
+        "Zhibin Guan",
+        "Joseph P. Patterson",
+      ]
+    University of Massachusetts Boston: ["Swetamber Das", "Jason R. Green"]
+  hurst2024cryoem: # PMID 38239701
+    University of California, Irvine:
+      ["Paul Joshua Hurst", "Justin T. Mulvey", "Serxho Selmani", "Redford F. Hudson", "Zhibin Guan", "Joseph P. Patterson"]
+    University of Massachusetts Boston: ["Rebecca A. Bone", "Jason R. Green"]
+  sahbani2023fisher: # PMID 37889952
+    University of Massachusetts Boston: ["Mohamed Sahbani", "Swetamber Das", "Jason R. Green"]
+  nicolaou2023multistability: # PMID 37290086
+    University of Massachusetts Boston: ["Zachary G. Nicolaou", "Schuyler B. Nicholson", "Jason R. Green"]
+    University of Washington: ["Zachary G. Nicolaou"]
+    Northwestern University: ["Schuyler B. Nicholson", "Adilson E. Motter"]
+  aghion2023timescales: # Crossref 10.1515/jnet-2022-0104
+    University of Massachusetts Boston: ["Erez Aghion", "Jason R. Green"]
+  bone2022optimizing: # PMID 36546817
+    University of Massachusetts Boston: ["Rebecca A. Bone", "Jason R. Green"]
+  bone2022paths: # PMID 36559408
+    University of Massachusetts Boston: ["Rebecca A. Bone", "Jason R. Green"]
+    University of Cambridge: ["Daniel J. Sharpe", "David J. Wales"]
+  mondal2022scaling: # PMID 36414452
+    University of Massachusetts Boston: ["Shrabani Mondal", "Jonah S. Greenberg", "Jason R. Green"]
+  das2022density: # PMID 36559452
+    University of Massachusetts Boston: ["Swetamber Das", "Jason R. Green"]
+  bertels2020reaxff: # PMID 32501686
+    University of California, Berkeley: ["Luke W. Bertels", "Martin Head-Gordon"]
+    University of Massachusetts Boston: ["Lucas B. Newcomb", "Mohammad Alaghemandi", "Jason R. Green"]
+    Lawrence Berkeley National Laboratory: ["Martin Head-Gordon"]
+  das2019critical: # PMID 31089137
+    University of Massachusetts Boston: ["Moupriya Das", "Jason R. Green"]
+    Max Planck Institute for the Physics of Complex Systems: ["Moupriya Das"]
+  nicholson2019transient: # PMID 31063371
+    University of Massachusetts Boston: ["Schuyler B. Nicholson", "Rebecca A. Bone", "Jason R. Green"]
+  newcomb2018explosion: # PMID 29863210
+    University of Massachusetts Boston: ["Lucas B. Newcomb"]
+  nicholson2018entrance: # PMID 29448403
+    University of Massachusetts Boston: ["Schuyler B. Nicholson", "Jonah S. Greenberg", "Jason R. Green"]
+  nicholson2018sequences: # PMID 29390841
+    University of Massachusetts Boston: ["Schuyler B. Nicholson", "Mohammad Alaghemandi", "Jason R. Green"]
+  alaghemandi2017nonexponential: # PMID 28944386
+    University of Massachusetts Boston: ["Mohammad Alaghemandi"]
+  das2017averaging: # PMID 28949206
+    University of Massachusetts Boston: ["Moupriya Das", "Jason R. Green"]
+  newcomb2017coexistence: # PMID 28734297
+    University of Massachusetts Boston: ["Lucas B. Newcomb", "Mohammad Alaghemandi", "Jason R. Green"]
+  alaghemandi2017ignition: # PMID 28169533
+    University of Massachusetts Boston: ["Mohammad Alaghemandi", "Lucas B. Newcomb", "Jason R. Green"]
+  das2017extensivity: # PMID 28297958
+    University of Massachusetts Boston: ["Moupriya Das", "Jason R. Green"]
+    Numerical Solutions, Inc.: ["Anthony B. Costa"]
+  nicholson2016mechanisms: # PMID 27586909
+    University of Massachusetts Boston: ["Schuyler B. Nicholson", "Mohammad Alaghemandi", "Jason R. Green"]
+  alaghemandi2016reactive: # PMID 26729563
+    University of Massachusetts Boston: ["Mohammad Alaghemandi", "Jason R. Green"]
+  nichols2015order: # PMID 25681893
+    University of Massachusetts Boston: ["Jonathan W. Nichols", "Shane W. Flynn", "Jason R. Green"]
+  flynn2014disorder: # PMID 25217904
+    University of Massachusetts Boston: ["Shane W. Flynn", "Helen C. Zhao", "Jason R. Green"]
+  green2013relationship: # PMID 24065832
+    University of Massachusetts Boston: ["Jason R. Green"]
+  green2011motion: # PMID 22088065
+    Northwestern University: ["Jason R. Green"]
+  green2011bowls: # PMID 21506547
+    Northwestern University: ["Jason R. Green"]
+  green2009vectors: # PMID 20365252
+    University of Cambridge: ["Jason R. Green"]
+  gologan2005ions: # PMID 19787973
+    Purdue University: ["Bogdan Gologan"]
+
+# Department names are scoped to the individual paper.
+departments:
+  ueon2026fluctuations:
+    Tae Hyun Ueon: [Department of Chemistry]
+    Joseph P. Patterson: [Department of Chemistry, Department of Materials Science and Engineering]
+    Jason R. Green: [Department of Chemistry, Department of Physics]

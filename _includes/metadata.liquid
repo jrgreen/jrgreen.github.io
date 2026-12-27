@@ -152,6 +152,7 @@
         "affiliation": { "@id": {{ university_url | jsonify }} },
         "sameAs": [
           {% if site.orcid_id %}{{ site.orcid_id | prepend: 'https://orcid.org/' | jsonify | replace: '<', '\u003c' }},{% endif %}
+          {% if site.scholar_userid %}{{ site.scholar_userid | url_encode | prepend: 'https://scholar.google.com/citations?user=' | jsonify }},{% endif %}
           "https://www.umb.edu/directory/jasongreen/"
         ]
       }

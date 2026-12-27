@@ -1,0 +1,8 @@
+{% assign correction = site.data.publication_citations[include.key] %}
+<p>
+  <a href="{{ correction.abstract_url | relative_url }}">Published correction ({{ correction.year }})</a>
+  ·
+  <a href="https://doi.org/{{ correction.doi | escape }}" data-publication-resource="article" data-doi="{{ correction.doi | escape }}"
+    >doi:{{ correction.doi | escape -}}
+  </a>
+</p>

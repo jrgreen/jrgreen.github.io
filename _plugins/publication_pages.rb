@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "date"
+require_relative "publication_catalog"
 
 module PublicationCitations
   class Pages < Jekyll::Generator
@@ -8,10 +9,12 @@ module PublicationCitations
     priority :normal
 
     def generate(site)
+      site.data["publication_groups"] = Catalog.new(site.data).groups
       papers = site.data.fetch("publication_citations")
+      @identities = site.data.fetch("publication_authors")
+      @team = team_profiles(site)
       papers.each do |key, paper|
-        slug = paper["slug"]
-        next unless slug
+        slug = paper.fetch("slug")
 
         raise "Invalid publication slug for #{key}" unless /\A[a-z0-9]+(-[a-z0-9]+)*\z/.match?(slug)
         if paper["correction_of"]
@@ -43,13 +46,57 @@ module PublicationCitations
           "title" => paper["correction_of"] ? paper.fetch("list_title") : paper.fetch("title"),
           "meta_author" => paper["byline"],
           "meta_description" => paper.fetch("description"),
-          "scholarly_article" => schema(paper, names, "#{site.config['url']}#{site.config['baseurl']}#{path}")
+          "scholarly_article" => schema(paper, authors(key, names), "#{site.config['url']}#{site.config['baseurl']}#{path}")
         )
         site.pages << page
       end
     end
 
     private
+
+    def team_profiles(site)
+      team = site.pages.find { |page| page.data["layout"] == "profiles" }
+      base = "#{site.config['url']}#{site.config['baseurl']}"
+      profiles = {}
+      team.data.fetch("groups").flat_map { |group| group.fetch("profiles") }.each do |profile|
+        next unless profile["publication_name"] || profile["all_publications"]
+
+        name = profile.fetch("publication_name", profile.fetch("name"))
+        slug = Jekyll::Utils.slugify(profile.fetch("name"))
+        url = "#{base}#{team.url}##{slug}"
+        # The homepage defines the PI's Person ID independently of the Team biography.
+        id = profile["orcid_id"] && profile["orcid_id"] == site.config["orcid_id"] ? "#{base}/##{slug}" : url
+        profiles[name] = { "@id" => id, "url" => url, "orcid" => profile["orcid_id"] }
+      end
+      profiles
+    end
+
+    def authors(key, names)
+      institutions = @identities.fetch("affiliations").fetch(key, {})
+      departments = @identities.fetch("departments").fetch(key, {})
+      unknown = (institutions.values.flatten + departments.keys) - names
+      raise "Unknown author in affiliations for #{key}: #{unknown.join(', ')}" unless unknown.empty?
+
+      names.map do |name|
+        team_name = @identities.dig("team_aliases", key, name) || name
+        profile = @team.fetch(team_name, {})
+        orcid = profile["orcid"] || @identities.fetch("orcids")[name]
+        identity = "https://orcid.org/#{orcid}" if orcid
+        person = { "@type" => "Person", "name" => name, "@id" => profile["@id"] || identity,
+                   "url" => profile["url"], "sameAs" => identity }.compact
+        affiliations = institutions.filter_map do |institution, members|
+          next unless members.include?(name)
+
+          org = { "@type" => "Organization", "name" => institution }
+          if departments[name]
+            org["department"] = departments[name].map { |dept| { "@type" => "Organization", "name" => dept } }
+          end
+          org
+        end
+        person["affiliation"] = affiliations unless affiliations.empty?
+        person
+      end
+    end
 
     def journal_container(paper)
       journal = { "@type" => "Periodical", "name" => paper.fetch("journal") }
@@ -60,14 +107,15 @@ module PublicationCitations
       container
     end
 
-    def schema(paper, names, url)
+    def schema(paper, authors, url)
       article = {
         "@context" => "https://schema.org",
         "@type" => "ScholarlyArticle",
+        "@id" => "#{url}#article",
         "url" => url,
         "name" => paper.fetch("title"),
         "headline" => paper.fetch("title"),
-        "author" => names.map { |name| { "@type" => "Person", "name" => name } },
+        "author" => authors,
         "datePublished" => paper.fetch("first_published_on", paper.fetch("published_on")),
         "identifier" => "https://doi.org/#{paper.fetch('doi')}",
         "genre" => paper["correction_of"] ? "Correction" : nil,
