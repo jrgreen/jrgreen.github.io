@@ -1,9 +1,8 @@
 <a class="skip-link sr-only sr-only-focusable" href="#main-content">Skip to content</a>
 {% if page.heading_logo %}
-  {% assign heading_image = page.heading_logo.image | prepend: '/assets/img/' | relative_url | bust_file_cache %}
   <h1 class="container home-title">
-    <span class="group-wordmark" style="--wordmark-image: url('{{ heading_image }}')">
-      <img src="{{ heading_image }}" width="1200" height="280" alt="{{ page.heading_logo.alt | escape }}">
+    <span class="group-wordmark">
+      {% include wordmark.liquid light=page.heading_logo.image dark=page.heading_logo.dark_image width=1200 height=280 alt=page.heading_logo.alt %}
     </span>
   </h1>
 {% elsif site.navbar_fixed %}
@@ -34,13 +33,9 @@
               {{- site.last_name -}}
             {% endif %}
           {% elsif site.title == 'Green Research Group' %}
-            {% assign wordmark = '/assets/img/green-horizontal.svg' | relative_url | bust_file_cache %}
-            <span class="sr-only">{{ site.title }}</span>
-            {% comment %}Reuse the homepage artwork on one line, omitting the affiliation in the narrow bar.{% endcomment %}
-            <svg class="navbar-wordmark" width="222" height="30" viewBox="0 0 1036 140" aria-hidden="true" focusable="false">
-              <use href="{{ wordmark }}#mark" transform="translate(-34 -21) scale(.65)"></use>
-              <use href="{{ wordmark }}#group-name" transform="translate(-118 -37)"></use>
-            </svg>
+            <span class="navbar-wordmark">
+              {% include wordmark.liquid light="green-disc-single-line-blue.svg" dark="green-disc-single-line-white.svg" width=222 height=30 alt=site.title %}
+            </span>
           {% else %}
             {{- site.title -}}
           {% endif %}

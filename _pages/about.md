@@ -4,7 +4,8 @@ title: About
 meta_title: Green Research Group | UMass Boston
 permalink: /
 heading_logo:
-  image: green-horizontal.svg
+  image: green-disc-horizontal-blue.svg
+  dark_image: green-disc-horizontal-white.svg
   alt: Green Research Group at UMass Boston
 
 profile:
