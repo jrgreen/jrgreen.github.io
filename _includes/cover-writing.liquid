@@ -1,0 +1,40 @@
+<!-- Black in the luminance mask removes the overlay so the page shows through the transparent G and arrow. -->
+<!-- Keep each pass of the pen inside its own stroke at the two crossings. -->
+<clipPath id="cover-loop">
+  <path clip-rule="evenodd" d="M42 45H88V66H42Z M54 55H70V62 Q62 63.7 54 63.3Z" />
+</clipPath>
+<clipPath id="cover-upstroke">
+  <path d="M52 44H87V65 C81.5 70 76.8 73.4 72.25 75.72 Q68 78.1 64 78.1 H52Z" />
+</clipPath>
+<mask id="cover-ink" mask-type="luminance">
+  <rect width="600" height="140" fill="white" />
+  <g fill="none" stroke="black" stroke-dasharray="1 2">
+    <path
+      pathLength="1"
+      clip-path="url(#cover-loop)"
+      stroke-width="5"
+      style="animation: write-stroke 740ms 100ms cubic-bezier(.34,.14,.55,.92) backwards"
+      d="M65 51.65 Q61.6 49.8 57.5 49.8 C51 49.8 46.8 53.2 46.8 57.7 S51.1 64.65 58.3 64.65 C70 64.65 84.15 57.8 84.15 52.2 Q84.15 48.9 79 48.9"
+    />
+    <path
+      pathLength="1"
+      clip-path="url(#cover-upstroke)"
+      stroke-width="9"
+      style="animation: write-stroke 540ms 820ms cubic-bezier(.3,.12,.63,.92) backwards"
+      d="M80 48.9 C73.3 48.9 64.6 57 60.85 64.55 Q58.7 68.8 58.7 71.5 C58.7 74.6 61.2 76.55 65 76.55 C70 76.55 75.6 73.5 83 66.9"
+    />
+    <path
+      pathLength="1"
+      stroke-width="9"
+      style="animation: write-stroke 500ms 1350ms cubic-bezier(.35,.08,.56,.94) backwards"
+      d="M83.5 66 Q79 71 76.1 75 C70.6 84.3 63.9 88.85 56 88.85 Q49.15 88.85 47.1 82.2"
+    />
+    <path
+      pathLength="1"
+      stroke-width="18"
+      style="animation: write-stroke 1380ms 2010ms cubic-bezier(.38,.12,.55,.93) backwards"
+      d="M97.5 57 C91.7 42.9 80 35.13 65 35.13 A34.37 34.37 0 1 0 96.86 82.37 C99.3 76.34 98.5 68.6 97 62"
+    />
+  </g>
+</mask>
+<circle cx="65" cy="69.5" r="42" mask="url(#cover-ink)" />

@@ -88,11 +88,37 @@
 }
 
 .cover-title {
+  position: relative;
   margin: 0;
 
   img {
     width: 100%;
     height: auto;
+  }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .is-writing .cover-writing {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    fill: $umb-blue;
+
+    html[data-theme="dark"] & {
+      fill: $white-color;
+    }
+  }
+
+  @keyframes write-stroke {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
   }
 }
 
