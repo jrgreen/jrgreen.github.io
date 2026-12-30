@@ -1,10 +1,12 @@
 <a class="skip-link sr-only sr-only-focusable" href="#main-content">Skip to content</a>
 {% if page.heading_logo %}
-  <h1 class="container home-title">
-    <span class="group-wordmark">
-      {% include wordmark.liquid light=page.heading_logo.image dark=page.heading_logo.dark_image width=1200 height=280 alt=page.heading_logo.alt %}
-    </span>
-  </h1>
+  {% unless page.cover_figures %}
+    <h1 class="container home-title">
+      <span class="group-wordmark">
+        {% include wordmark.liquid light=page.heading_logo.image dark=page.heading_logo.dark_image width=1200 height=280 alt=page.heading_logo.alt %}
+      </span>
+    </h1>
+  {% endunless %}
 {% elsif site.navbar_fixed %}
   {% assign nav_position = 'fixed-top' %}
 {% else %}
@@ -12,7 +14,7 @@
 {% endif %}
 <header
   {% if page.heading_logo %}
-    class="home-navigation sticky-top"
+    class="home-navigation sticky-top{% if page.cover_figures %} cover-navigation{% endif %}"
   {% endif %}
 >
   <!-- Nav Bar -->
@@ -68,7 +70,7 @@
 
           <!-- About -->
           <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
-            <a class="nav-link" href="{{ '/' | relative_url }}">
+            <a class="nav-link" href="{% if page.cover_figures %}#main-content{% else %}{{ '/' | relative_url }}{% endif %}">
               {{- about_title }}
               {% if page.permalink == '/' %}
                 <span class="sr-only">(current)</span>
@@ -131,8 +133,9 @@
           {% capture nav_tools %}
             {% if site.search_enabled %}
               <li class="nav-item">
-                <button id="search-toggle" title="Search" aria-label="Search" onclick="openSearchModal()">
-                  <span class="nav-link" aria-hidden="true">ctrl k <i class="ti ti-search"></i></span>
+                <button id="search-toggle" title="Search" onclick="openSearchModal()">
+                  <span class="sr-only">Search</span>
+                  <span class="nav-link">ctrl k <i class="ti ti-search" aria-hidden="true"></i></span>
                 </button>
               </li>
             {% endif %}
@@ -165,3 +168,6 @@
     </progress>
   {% endif %}
 </header>
+{% if page.cover_figures %}
+  {% include home-cover.liquid %}
+{% endif %}

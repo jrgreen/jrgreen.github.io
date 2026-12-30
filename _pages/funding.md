@@ -8,14 +8,10 @@ nav_order: 4
 _styles: |
   .post-title { font-weight: 400; }
   .funding {
-    --detail-color: #343e4b;
-    --rule-color: #d5dce2;
+    --detail-color: var(--global-text-color-light);
+    --rule-color: var(--global-divider-color);
     font-size: 1.125rem;
     font-weight: 400;
-  }
-  html[data-theme="dark"] .funding {
-    --detail-color: #dce0e6;
-    --rule-color: #464c53;
   }
   .funding section {
     display: grid;
@@ -40,7 +36,6 @@ _styles: |
   .funding .years { color: var(--detail-color); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .funding p { margin: .35rem 0 0; color: var(--detail-color); text-wrap: pretty; }
   .funding a { text-decoration: underline; text-underline-offset: .15em; }
-  html[data-theme="dark"] .funding a { color: #63d4f7; }
   .funding a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   .funding .sponsor { align-items: start; }
   .funding .sponsor > a { justify-self: center; margin-top: .2rem; }

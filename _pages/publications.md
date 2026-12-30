@@ -28,35 +28,6 @@ _styles: |
     margin-inline-end: 0.2em;
     font-size: 1.19em;
   }
-
-  /* Keep the Lennard-Jones fluid outside the publication list and controls. */
-  @media screen and (min-width: 1200px) and (min-height: 560px) {
-    @supports (mask-composite: intersect) {
-      main::before {
-        content: "";
-        position: fixed;
-        top: 58px;
-        bottom: 36px;
-        left: 0;
-        width: min(50% - 465px, 455px);
-        max-height: 1080px;
-        margin-block: auto;
-        pointer-events: none;
-        background: url("../assets/img/lennard-jones-fluid.webp") left center / cover no-repeat;
-        mask-image: linear-gradient(to right, black 1%, rgba(0, 0, 0, 0.84) 31%, transparent), linear-gradient(transparent, black 18% 74%, transparent);
-        mask-composite: intersect;
-        mix-blend-mode: multiply;
-        filter: contrast(1.24) invert(1);
-        opacity: 0.25;
-      }
-
-      html[data-theme="dark"] main::before {
-        mix-blend-mode: screen;
-        filter: contrast(1.2);
-        opacity: 0.275;
-      }
-    }
-  }
 ---
 
 Browse preprints on [arXiv](https://arxiv.org/a/0000-0003-2572-2838.html) and published articles on [ORCID](https://orcid.org/0000-0003-2572-2838).

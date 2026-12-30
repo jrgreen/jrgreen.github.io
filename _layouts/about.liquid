@@ -1,19 +1,6 @@
 ---
 layout: default
 ---
-{% comment %}Decorative detail from the Gibson et al. micrograph credited on the Research page.{% endcomment %}
-<div class="home-micrograph" aria-hidden="true">
-  <img
-    src="{{ '/assets/img/wave-rectangle.png' | relative_url }}"
-    width="977"
-    height="590"
-    alt=""
-    loading="lazy"
-    decoding="async"
-    fetchpriority="low"
-  >
-</div>
-
 <div class="post">
   {% unless page.heading_logo %}
     <header class="post-header">
@@ -32,6 +19,15 @@ layout: default
   {% endunless %}
 
   <article>
+    {% if page.social %}
+      <div class="social home-social" role="group" aria-label="Contact and profiles">
+        <div class="contact-icons">{% include social.liquid %}</div>
+        {% if site.contact_note %}
+          <div class="contact-note">{{ site.contact_note }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
     <div class="clearfix">{{ content }}</div>
 
     {% if page.news and site.announcements.enabled %}
@@ -49,7 +45,7 @@ layout: default
       {% if highlights.size > 0 %}
         <section aria-labelledby="research-highlights">
           <h2 class="home-news-title" id="research-highlights">
-            <a href="{{ '/research-highlights/' | relative_url }}" style="color: inherit">Research highlights</a>
+            <a href="{{ '/research-highlights/' | relative_url }}" style="color: inherit">Highlights</a>
           </h2>
           {% assign visible_highlights = highlight_pins | plus: sample_size %}
           {% include research_highlights.liquid items=highlights heading="h3" show_dates=true show_icons=true visible=visible_highlights %}
@@ -98,15 +94,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% include social.liquid %}</div>
-
-        <div class="contact-note">{{ site.contact_note }}</div>
-      </div>
     {% endif %}
 
     {% if site.newsletter.enabled and site.footer_fixed %}

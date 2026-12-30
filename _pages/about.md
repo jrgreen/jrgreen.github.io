@@ -3,10 +3,28 @@ layout: about
 title: About
 meta_title: Green Research Group | UMass Boston
 permalink: /
+cover_description: |-
+  Designing molecular systems that use energy to
+  self-organize, process information, and perform work.
+cover_figures: [rotation, spiral, quantiles]
+cover_highlights:
+  - paper: das2023chaos
+    image: lorenz.svg
+    alt: A trajectory winds around the two lobes of the Lorenz attractor.
+    result: Nearby trajectories can diverge exponentially in a chaotic system. We found that fluctuations in local stability limit how quickly their separation rate can change.
+  - paper: ueon2026fluctuations
+    image: assembly.svg
+    alt: Five response curves peak earlier and higher as the reservoir concentration increases. Orange dots mark the peaks.
+    result: A small fluctuation in reagent supply can transiently boost the yield of assembled material. Adjusting the fuel concentrations controls how large that increase is and when it peaks.
+  - paper: chen2026violation
+    title: Can a speed limit reveal missing physics?
+    image: phase_c_resonance.svg
+    alt: The mean position of a driven oscillator lags behind the driving force. Orange dots mark peaks in the drive.
+    result: We used thermodynamic speed limits to test models learned from data. An apparent violation can reveal that a model left out inertia or self-propulsion.
 heading_logo:
-  image: green-disc-horizontal-blue.svg
-  dark_image: green-disc-horizontal-white.svg
-  alt: Green Research Group at UMass Boston
+  image: home-cover/group-blue.svg
+  dark_image: home-cover/group-white.svg
+  alt: Green Research Group at the University of Massachusetts Boston
 
 profile:
   class: umb-logo
@@ -16,7 +34,7 @@ profile:
 
 news: true # includes a list of news items
 #selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: true # show social icons above the group summary
 ---
 
 Led by [Jason R. Green]({% link _pages/profiles.md %}#jason-r-green) at UMass Boston, our group investigates how flows of matter and energy shape the organization, dynamics, and function of molecular systems.
