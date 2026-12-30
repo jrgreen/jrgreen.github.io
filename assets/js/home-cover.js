@@ -1,6 +1,7 @@
 (() => {
   const cover = document.querySelector(".home-cover");
   const navigation = document.querySelector(".cover-navigation");
+  const title = cover.querySelector(".cover-title");
   const opening = cover.querySelector(".cover-opening");
   const drawings = opening.querySelectorAll("template");
 
@@ -21,6 +22,7 @@
   let replayTimer;
 
   function showReplay() {
+    title.classList.remove("is-writing");
     replay.hidden = !motion.matches;
     replay.removeAttribute("aria-disabled");
   }
@@ -34,6 +36,7 @@
 
   function playDrawing() {
     if (!motion.matches || replay.hasAttribute("aria-disabled")) return;
+    title.classList.add("is-writing");
     // A fresh document restarts the same SVG, even when it is cached.
     const player = document.createElement("object");
     player.className = "cover-art";
