@@ -67,7 +67,7 @@ max_width: 930px
 serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
 og_image: /assets/social/green-group-mark-blue.png
-og_image_alt: Green Research Group, UMass Boston. A script g and curved arrow cut out of a white circle on UMass Boston blue.
+og_image_alt: Green Research Group, UMass Boston. A script capital G and curved arrow cut out of a white circle on UMass Boston blue.
 og_image_width: 1200
 og_image_height: 630
 
