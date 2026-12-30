@@ -3,8 +3,9 @@
 ---
 @charset "utf-8";
 
-// Dimensions
+// Site settings
 $max-content-width: {{ site.max_width }};
+$dark-palette: "{{ site.dark_palette | default: 'navy' }}";
 
 @import
   "variables",

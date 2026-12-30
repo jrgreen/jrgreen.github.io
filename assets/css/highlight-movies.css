@@ -3,13 +3,9 @@
   --muted: var(--global-text-color-light);
   --accent: var(--global-theme-color);
   --line: var(--global-divider-color);
-  --track: #d2d8dc;
+  --track: var(--global-divider-color);
   margin: 1.6rem auto 1.7rem;
   break-inside: avoid;
-}
-[data-theme="dark"] .experiments {
-  --track: #54585a;
-  --accent: #54b8dc;
 }
 .experiments [hidden] {
   display: none !important;

@@ -95,7 +95,7 @@ table.table a {
   }
 
   p a,
-  html:not([data-theme="dark"]) & .news td a {
+  .news td a {
     border-bottom: 0;
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -247,7 +247,7 @@ ul.task-list input[type="checkbox"] {
 $home-column-width: 800px;
 
 // Include the container's two 15px gutters.
-.home-navigation + main.container {
+.home-navigation ~ main.container {
   max-width: $home-column-width + 30px;
 }
 
@@ -296,10 +296,10 @@ $home-column-width: 800px;
 }
 
 .home-news-title {
-  margin-top: 1rem;
+  margin-top: 1.75rem;
 
   @media (min-width: 576px) {
-    margin-top: 1.5rem;
+    margin-top: 2.25rem;
   }
 }
 
@@ -311,11 +311,7 @@ $home-column-width: 800px;
 .home-highlights {
   time {
     display: block;
-    color: $grey-900;
-
-    html[data-theme="dark"] & {
-      color: $white-color;
-    }
+    color: var(--global-text-color);
   }
 
   // Match the date column and cell padding of the News table.
@@ -335,7 +331,7 @@ $home-column-width: 800px;
 
   // About keeps its stacked layout on small screens.
   @media (max-width: 575.98px) {
-    .home-navigation + main & li {
+    .home-navigation ~ main & li {
       display: block;
 
       > * {
@@ -372,7 +368,7 @@ $home-column-width: 800px;
 
   // Keep the icon and date on one line when About stacks the entry.
   @media (max-width: 575.98px) {
-    .home-navigation + main & time {
+    .home-navigation ~ main & time {
       display: flex;
       align-items: center;
       gap: 0.5rem;
@@ -380,7 +376,7 @@ $home-column-width: 800px;
       margin-bottom: 0.25rem;
     }
 
-    .home-navigation + main & .highlight-icon {
+    .home-navigation ~ main & .highlight-icon {
       order: -1;
       margin: 0;
     }
@@ -410,54 +406,6 @@ $home-column-width: 800px;
 @media print {
   .highlight-icon {
     filter: brightness(0);
-  }
-}
-
-// Keep the micrograph in the left margin, clear of the menu and the text.
-.home-micrograph {
-  display: none;
-}
-
-@media screen and (min-width: 1200px) and (min-height: 500px) {
-  @supports (width: 1cqw) and (mask-composite: intersect) {
-    .home-micrograph {
-      display: block;
-      position: fixed;
-      left: 0;
-      // The production minifier strips the spaces required around + in calc().
-      top: 50%;
-      margin-top: 10px;
-      transform: translateY(-50%);
-      width: min(50% - $max-content-width * 0.5, 410px);
-      height: min(100vh - 100px, 980px);
-      overflow: hidden;
-      pointer-events: none;
-      container-type: size;
-      mix-blend-mode: multiply;
-      mask-image: linear-gradient(90deg, black 50%, rgba(0, 0, 0, 0.8) 73%, transparent 99%), linear-gradient(transparent, black 14% 80%, transparent);
-      mask-composite: intersect;
-
-      // Keep the curved band in view as the margin changes shape.
-      img {
-        position: absolute;
-        top: 50%;
-        left: calc(77% - max(17cqh, 28cqw));
-        width: max(105cqh, 173cqw);
-        height: auto;
-        transform: translate(-50%, -50%) rotate(-90deg);
-        filter: grayscale(1) contrast(1.45) invert(1);
-        opacity: 0.21;
-      }
-    }
-
-    html[data-theme="dark"] .home-micrograph {
-      mix-blend-mode: screen;
-
-      img {
-        filter: grayscale(1) contrast(1.45);
-        opacity: 0.26;
-      }
-    }
   }
 }
 
@@ -520,10 +468,10 @@ $home-column-width: 800px;
   margin-right: 1rem;
 }
 
-// Center the university logo below the social links on About.
+// Center the university logo below the news on About.
 .profile.umb-logo {
   width: clamp(6.25rem, 15%, 7.5rem);
-  margin: 1rem auto 0;
+  margin: 2.25rem auto 0;
 
   figure {
     margin: 0;
@@ -766,24 +714,50 @@ html[data-theme="dark"] .navbar {
   }
 }
 
-// Social (bottom)
+@import "home-cover";
 
-.social {
+// Contact links above the group summary
+
+.home-social {
+  margin-bottom: 1.5rem;
   text-align: center;
 
   .contact-icons {
-    font-size: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.125rem;
+    font-size: 1.125rem;
 
     a {
+      display: grid;
+      place-items: center;
+      width: 2.25rem;
+      height: 2.5rem;
+      text-decoration: none;
+
       i::before {
-        color: var(--global-text-color);
-        transition-property: all 0.2s ease-in-out;
+        color: var(--global-text-color-light);
+        transition: color 0.2s ease-in-out;
       }
 
-      &:hover {
-        i::before {
-          color: var(--global-theme-color);
-        }
+      &:hover i::before,
+      &:focus-visible i::before {
+        color: var(--global-theme-color);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--global-theme-color);
+      }
+    }
+
+    @media (max-width: 700px) {
+      gap: 0;
+
+      a {
+        width: 2.75rem;
+        height: 2.75rem;
       }
     }
   }

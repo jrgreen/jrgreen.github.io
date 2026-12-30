@@ -7,13 +7,14 @@
 :root {
   --global-bg-color: #{$white-color};
   --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #666;
+  --global-text-color: #112e40;
+  --global-text-color-light: #45616e;
   --global-theme-color: #{$umb-blue};
-  --global-hover-color: #{$umb-blue};
+  --global-hover-color: #006c72;
+  --figure-accent: #ae4e1c;
   --global-hover-text-color: #{$white-color};
   --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0, 0, 0, 0.1);
+  --global-divider-color: #dae5e8;
   --global-card-bg-color: #{$white-color};
   --global-highlight-color: #{$red-color-dark};
   --global-back-to-top-bg-color: rgba(
@@ -72,16 +73,31 @@
 }
 
 html[data-theme="dark"] {
-  --global-bg-color: #{$grey-color-dark};
-  --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #aaa;
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
+  @if $dark-palette == "charcoal" {
+    --global-bg-color: #{$grey-color-dark};
+    --global-code-bg-color: #{$code-bg-color-dark};
+    --global-text-color: #{$grey-color-light};
+    --global-text-color-light: #aaa;
+    --global-theme-color: #{$cyan-color};
+    --global-hover-color: #{$cyan-color};
+    --figure-accent: #{$light-cyan-color};
+    --global-hover-text-color: #{$white-color};
+    --global-distill-app-color: #{$grey-color-light};
+    --global-divider-color: #424246;
+    --global-card-bg-color: #{$grey-900};
+  } @else {
+    --global-bg-color: #112e40;
+    --global-code-bg-color: #193d50;
+    --global-text-color: #f3f8f7;
+    --global-text-color-light: #c2dcdf;
+    --global-theme-color: #81dace;
+    --global-hover-color: #ffad7e;
+    --figure-accent: #ffad7e;
+    --global-hover-text-color: #112e40;
+    --global-distill-app-color: #c2dcdf;
+    --global-divider-color: #33596a;
+    --global-card-bg-color: #193d50;
+  }
   --global-back-to-top-bg-color: rgba(
     #{color.channel($white-color, "red", $space: rgb)},
     #{color.channel($white-color, "green", $space: rgb)},
@@ -110,6 +126,40 @@ html[data-theme="dark"] {
   }
   .repo-img-dark {
     display: block;
+  }
+
+  // Preserve the original page-specific colors when the site uses charcoal.
+  @if $dark-palette == "charcoal" {
+    .home-highlights time {
+      color: $white-color;
+    }
+    .funding {
+      --detail-color: #dce0e6;
+      --rule-color: #464c53;
+
+      a {
+        color: #63d4f7;
+      }
+    }
+    .experiments {
+      --track: #54585a;
+      --accent: #54b8dc;
+    }
+    #assembly-4c {
+      --muted: #bdc7ce;
+      --blue: #64c4e7;
+      --inverse: #10252b;
+      --faint: #38434a;
+      --axis: #70838c;
+      --trace: #587989;
+      --wash: rgba(91, 191, 228, 0.08);
+    }
+  } @else {
+    #assembly-4c {
+      --axis: #729eac;
+      --trace: #588493;
+      --wash: rgba(129, 218, 206, 0.08);
+    }
   }
 }
 

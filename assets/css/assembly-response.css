@@ -1,10 +1,10 @@
 #assembly-4c {
   --paper: var(--global-bg-color);
   --ink: var(--global-text-color);
-  --muted: #505e66;
-  --blue: #005a8b;
-  --inverse: #fff;
-  --faint: #d9e3e9;
+  --muted: var(--global-text-color-light);
+  --blue: var(--global-theme-color);
+  --inverse: var(--global-bg-color);
+  --faint: var(--global-divider-color);
   --axis: #95a8b3;
   --trace: #9ab9c9;
   --wash: rgba(0, 90, 139, 0.065);
@@ -20,15 +20,6 @@
   font-variant-numeric: tabular-nums;
   break-inside: avoid;
   text-align: left;
-}
-html[data-theme="dark"] #assembly-4c {
-  --muted: #bdc7ce;
-  --blue: #64c4e7;
-  --inverse: #10252b;
-  --faint: #38434a;
-  --axis: #70838c;
-  --trace: #587989;
-  --wash: rgba(91, 191, 228, 0.08);
 }
 #assembly-4c button {
   background: none;

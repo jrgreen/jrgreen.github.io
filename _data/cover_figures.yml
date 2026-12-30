@@ -1,0 +1,16 @@
+# Keep descriptions with the figures so pages can choose their own selection and order.
+rotation:
+  file: phase_b_rotation.svg
+  title: Rotation
+  caption: A probability cloud rotates around a fixed mean.
+  alt: Overlapping ellipses in position and velocity space. Orange dots mark the initial orientation of the long axis.
+spiral:
+  file: phase_a_spiral.svg
+  title: Spiral
+  caption: The cloud spreads as its center spirals inward.
+  alt: Successive ellipses trace the motion of a probability cloud at equal time intervals, starting at the orange dot.
+quantiles:
+  file: ring_b_spirals.svg
+  title: Spreading quantiles
+  caption: The animation traces the quantiles of a diffusing pulse in reverse.
+  alt: Thirteen curves spiral counterclockwise from the outer edge and converge on a single orange point.
