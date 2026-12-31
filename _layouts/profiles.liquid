@@ -17,7 +17,7 @@ layout: page
           {% if group == page.groups.first and forloop.index <= 3 %}
             {% assign portrait_loading = 'eager' %}
           {% endif %}
-          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.2 }}px, 20vw{% endcapture %}
+          {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.2 }}px, calc(20vw - 6px){% endcapture %}
           <div class="team-portrait">
             {% include figure.liquid loading=portrait_loading path=profile_image_path class="img-fluid" sizes=sizes alt=profile_alt %}
           </div>
@@ -28,12 +28,17 @@ layout: page
             {{ profile.role }}
             {% if profile.position %}
               <span class="d-block font-italic">
-                {{ profile.position }}, <a href="{{ profile.url }}">{{ profile.institution }}</a>
+                {{ profile.position }},
+                {% if profile.url %}
+                  <a href="{{ profile.url }}">{{ profile.institution }}</a>
+                {% else %}
+                  {{ profile.institution }}
+                {% endif %}
               </span>
             {% endif %}
           </p>
           {% if profile.content %}
-            {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
+            {% capture profile_content %}{% include people/{{ profile.content }} %}{% endcapture %}
             {{ profile_content | markdownify }}
           {% endif %}
           {% if profile.all_publications or profile.publication_name or profile.orcid_id or profile.umb_profile %}

@@ -24,7 +24,7 @@ _styles: |
     margin-top: 1.6rem;
     padding-top: 1.6rem;
   }
-  .funding img { display: block; justify-self: center; max-width: 100%; height: auto; }
+  .funding img { display: block; margin-inline: auto; max-width: 100%; height: auto; }
   .funding header {
     display: flex;
     align-items: baseline;
@@ -62,7 +62,10 @@ _styles: |
 
 <div class="funding">
   <section>
-    <img src="../assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png" width="76" height="75" alt="">
+    {%
+      include figure.liquid picture_only=true path="assets/img/DOE_Logo_Color-Seal_White-Text_2893x719.png"
+      width="76" height="75" sizes="(max-width: 730px) 52px, 76px" loading="eager" alt=""
+    %}
     <div>
       <header>
         <h2>Department of Energy</h2>
@@ -73,7 +76,10 @@ _styles: |
   </section>
 
   <section>
-    <img src="../assets/img/NSF_Official_logo_High_Res_1200ppi.png" width="88" height="88" alt="">
+    {%
+      include figure.liquid picture_only=true path="assets/img/NSF_Official_logo_High_Res_1200ppi.png"
+      width="88" height="88" sizes="(max-width: 730px) 60px, 88px" loading="eager" alt=""
+    %}
     <div>
       <header>
         <h2>National Science Foundation</h2>

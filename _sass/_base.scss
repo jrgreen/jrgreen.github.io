@@ -422,6 +422,7 @@ $home-column-width: 800px;
 
     img {
       aspect-ratio: 1;
+      border-radius: 50%;
       object-fit: contain;
     }
   }
@@ -708,6 +709,14 @@ html[data-theme="dark"] .navbar {
   border: 0;
   background-color: inherit;
   color: var(--global-text-color);
+
+  .nav-icon {
+    box-sizing: content-box;
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+    fill: currentColor;
+  }
 
   &:hover {
     color: var(--global-hover-color);
@@ -1621,6 +1630,12 @@ ninja-keys {
   --ninja-icon-size: 0px;
   --ninja-modal-background: var(--global-bg-color);
   --ninja-z-index: 1031;
+}
+
+ninja-keys .search-empty {
+  padding: 0.9rem 1.3rem;
+  color: var(--global-text-color);
+  font-size: 0.95rem;
 }
 
 ninja-keys::part(ninja-input) {

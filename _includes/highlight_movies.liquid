@@ -22,10 +22,19 @@
           <div class="movie-label"><h3>{{ movie.title | escape }}</h3>{{ download }}</div>
         {% endif %}
         <div class="screen">
-          <video controls muted playsinline preload="none"
-            aria-label="{{ movie.title | escape }}, Movie {{ movie.number }}" aria-describedby="desc-{{ movie.file }}"
-            src="{{ base | append: '.mp4' | relative_url }}" poster="{{ base | append: '.png' | relative_url }}">
-          </video>
+          {% capture player %}
+            <video controls muted playsinline preload="none"
+              aria-label="{{ movie.title | escape }}, Movie {{ movie.number }}" aria-describedby="desc-{{ movie.file }}"
+              src="{{ base | append: '.mp4' | relative_url }}" poster="{{ base | append: '.webp' | relative_url }}">
+            </video>
+          {% endcapture %}
+          {% if page.movie_layout == 'wide' and forloop.index > 1 %}
+            {% comment %}A hidden video still downloads its poster. Defer it until the visitor selects this view.{% endcomment %}
+            <template>{{ player }}</template>
+            <noscript>{{ player }}</noscript>
+          {% else %}
+            {{ player }}
+          {% endif %}
         </div>
         <div class="film-controls" hidden>
           <button type="button" class="play-film" aria-label="Play {{ movie.title | escape }}">

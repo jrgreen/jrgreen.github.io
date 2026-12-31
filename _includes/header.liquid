@@ -131,20 +131,21 @@
             {% endif %}
           {% endfor %}
           {% capture nav_tools %}
+            {% assign nav_icons = '/assets/img/navigation.svg' | relative_url | bust_file_cache %}
             {% if site.search_enabled %}
               <li class="nav-item">
                 <button id="search-toggle" title="Search" onclick="openSearchModal()">
                   <span class="sr-only">Search</span>
-                  <span class="nav-link">ctrl k <i class="ti ti-search" aria-hidden="true"></i></span>
+                  <span class="nav-link">ctrl k <svg class="nav-icon" aria-hidden="true"><use href="{{ nav_icons }}#search"></use></svg></span>
                 </button>
               </li>
             {% endif %}
             {% if site.enable_darkmode %}
               <li class="toggle-container">
                 <button id="light-toggle" title="Change theme" aria-label="Change theme">
-                  <i class="ti ti-sun-moon" id="light-toggle-system" aria-hidden="true"></i>
-                  <i class="ti ti-moon-filled" id="light-toggle-dark" aria-hidden="true"></i>
-                  <i class="ti ti-sun-filled" id="light-toggle-light" aria-hidden="true"></i>
+                  <svg class="nav-icon" id="light-toggle-system" aria-hidden="true"><use href="{{ nav_icons }}#sun-moon"></use></svg>
+                  <svg class="nav-icon" id="light-toggle-dark" aria-hidden="true"><use href="{{ nav_icons }}#moon-filled"></use></svg>
+                  <svg class="nav-icon" id="light-toggle-light" aria-hidden="true"><use href="{{ nav_icons }}#sun-filled"></use></svg>
                 </button>
               </li>
             {% endif %}
