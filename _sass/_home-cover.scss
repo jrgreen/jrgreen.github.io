@@ -47,6 +47,12 @@
   ~ #main-content {
     padding-top: 0.75rem;
     min-height: calc(100vh - 7rem);
+
+    // The down arrow focuses the whole section. Keep focus on the landmark
+    // without drawing a ring around it or changing outlines on its links.
+    &:target:focus {
+      outline: none;
+    }
   }
 
   ~ footer.fixed-bottom {
