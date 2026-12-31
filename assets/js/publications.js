@@ -1,3 +1,5 @@
+import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
+
 const filters = document.getElementById("publication-filters");
 const search = filters.querySelector("input");
 const subject = filters.querySelector("#publication-subject");
@@ -10,37 +12,13 @@ search.value = linkedAuthor || params.get("q") || "";
 const topic = params.get("topic");
 if (Array.from(subject.options).some((option) => option.value === topic)) subject.value = topic;
 
-// Match accented names and journal abbreviations with or without punctuation.
-function normalize(text) {
-  return text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}]+/gu, " ")
-    .trim();
-}
-
-// Match short journal names exactly so "PRE" doesn't also find "preprint".
-const journalNames = new Map([
-  ["pnas", "Proceedings of the National Academy of Sciences"],
-  ["jacs", "Journal of the American Chemical Society"],
-  ["pre", "Physical Review E"],
-  ["prl", "Physical Review Letters"],
-  ["prr", "Physical Review Research"],
-  ["prx", "Physical Review X"],
-  ["jcp", "The Journal of Chemical Physics"],
-  ["jpca", "The Journal of Physical Chemistry A"],
-  ["jpcb", "The Journal of Physical Chemistry B"],
-  ["pccp", "Physical Chemistry Chemical Physics"],
-  ["mlst", "Machine Learning: Science and Technology"],
-]);
-
 // Manuscripts can link directly to arXiv or through an arXiv DOI.
 function indexArticle(article) {
   const header = Array.from(article.querySelector("header").children, (line) => line.textContent);
   const links = article.querySelector(".publication-links");
   const { doi, journal } = links ? links.dataset : {};
-  if (journal) journalNames.set(normalize(journal), journal);
+  const label = article.querySelector("header em");
+  registerJournal(journal, label && label.textContent);
   const preprint = article.querySelector('a[href*="arxiv.org/abs/"], a[href*="doi.org/10.48550/"]');
   const resources = Array.from(article.querySelectorAll('.publication-links a[href^="https://doi.org/"]'), (a) => a.pathname.slice(1));
   const identifiers = normalize([doi, preprint ? preprint.href : "", ...resources].join(" "));
@@ -59,23 +37,8 @@ const groups = Array.from(document.querySelectorAll(".publication-group"), (sect
 });
 if (groups.some(({ label }) => label === params.get("year"))) year.value = params.get("year");
 
-function makeMatcher(value) {
-  if (linkedAuthor) return ({ authors }) => authors.includes(linkedAuthor);
-  const input = value
-    .trim()
-    .replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)/i, "")
-    .replace(/^(?:https?:\/\/arxiv\.org\/(?:abs|pdf)\/|10\.48550\/arxiv\.|arxiv:\s*)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?$/i, "$1");
-  const query = normalize(input);
-  // A DOI can itself contain a journal abbreviation, such as "jcp".
-  if (/^(?:10\.\d+\/|\d{4}\.\d+)/.test(input)) return ({ identifiers }) => identifiers.includes(query);
-  if (journalNames.has(query)) return ({ journal }) => journal === journalNames.get(query);
-  const terms = query.split(" ");
-  return ({ text, journal, identifiers }) =>
-    terms.every((term) => (journalNames.has(term) ? journal === journalNames.get(term) : text.includes(term) || identifiers.includes(term)));
-}
-
 function updateResults() {
-  const matchesQuery = makeMatcher(search.value);
+  const matchesQuery = linkedAuthor ? ({ authors }) => authors.includes(linkedAuthor) : makeMatcher(search.value);
   let count = 0;
   for (const { section, label, entries } of groups) {
     const inYear = !year.value || year.value === label;

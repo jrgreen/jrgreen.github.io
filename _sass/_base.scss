@@ -1632,6 +1632,12 @@ ninja-keys {
   --ninja-z-index: 1031;
 }
 
+ninja-keys .search-empty {
+  padding: 0.9rem 1.3rem;
+  color: var(--global-text-color);
+  font-size: 0.95rem;
+}
+
 ninja-keys::part(ninja-input) {
   color: var(--ninja-selected-text-color);
 }

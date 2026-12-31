@@ -3,6 +3,8 @@ layout: null
 sitemap: false
 ---
 {% if site.search_enabled %}
+import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
+
 // Jekyll renders this page after the collections. Every page therefore searches
 // the same finished article text, including the movie titles and author bylines.
 (() => {
@@ -274,13 +276,17 @@ sitemap: false
       {% if paper.abstract_url %}
         {
           id: "paper-{{ record[0] }}",
-          title: {{ paper.title | escape_once | jsonify }},
-          description: [
-            {{ paper.byline | jsonify }},
-            {{ paper.journal | jsonify }},
-            {{ paper.year | jsonify }},
-            {{ paper.doi | prepend: 'https://doi.org/' | jsonify }},
+          title: {{ paper.list_title | default: paper.title | escape_once | jsonify }},
+          byline: {{ paper.byline | jsonify }},
+          journal: {{ paper.journal | jsonify }},
+          journalLabel: {{ paper.journal_label | jsonify }},
+          description: {{ paper.year | jsonify }},
+          identifiers: [
+            {{ paper.doi | jsonify }},
             {{ paper.arxiv | jsonify }},
+            {{ paper.code_doi | jsonify }},
+            {{ paper.code_url | jsonify }},
+            {{ paper.data_url | jsonify }},
           ].join(" "),
           section: "Publications",
           parent: "nav-publications",
@@ -296,6 +302,8 @@ sitemap: false
           id: "profile-{{ anchor }}",
           title: {{ member.name | escape_once | jsonify }},
           description: {{ member.role | append: ' ' | append: group.title | jsonify }},
+          publicationName: {{ member.publication_name | jsonify }},
+          alias: {{ member.search_alias | jsonify }},
           section: "Team",
           parent: "nav-team",
           url: {{ team.url | relative_url | append: '#' | append: anchor | jsonify }},
@@ -310,25 +318,59 @@ sitemap: false
   }
   menu.data = entries;
 
-  // The menu scores scattered letters across entire articles. Prefer results
-  // containing the actual words and keep fuzzy matching for abbreviations.
-  const index = entries.map(item => (item.title + " " + (item.description || "")).toLowerCase());
+  // Use the names already shown on Team and in bylines. Keep the visible
+  // author list and the destination of every result unchanged.
+  const people = entries.filter(item => item.publicationName);
+  const index = entries.map(item => {
+    const { title, description, journal, byline, identifiers, publicationName, alias } = item;
+    registerJournal(journal, item.journalLabel);
+    const authors = byline ? byline.split(", ") : [];
+    const names = people.filter(person => authors.includes(person.publicationName)).map(person => [person.title, person.alias].join(" "));
+    return {
+      item,
+      journal,
+      text: normalize([title, description, journal, item.journalLabel, byline, publicationName, alias, ...names].join(" ")),
+      identifiers: normalize(identifiers || ""),
+    };
+  });
+
+  // An empty list should have no selectable action. Use the menu's footer
+  // slot so the normal keyboard hints return as soon as there are matches.
+  const empty = document.createElement("div");
+  empty.slot = "footer";
+  empty.setAttribute("role", "status");
+  empty.className = "search-empty";
+  empty.textContent = "No matches. Try another name, title or keyword.";
+
+  function resultsFor(query) {
+    if (!query) return entries;
+    if (/^(research )?projects?$/i.test(query)) {
+      const title = /^research/i.test(query) ? "Research projects" : "Projects";
+      return entries
+        .filter(item => item.id === "nav-research" || item.section === "Projects")
+        .map(item => item.id === "nav-research" ? { ...item, title } : item);
+    }
+    const matches = makeMatcher(query);
+    const term = normalize(query);
+    return index.filter(matches).map(({ item }) => {
+      let title = item.title;
+      if (item.publicationName && !normalize(title).includes(term)) {
+        const shortName = item.publicationName.replace(/ (?:[A-Z]\. )+/g, " ");
+        const alternate = [item.alias, shortName, item.publicationName].find(name => name && normalize(name).startsWith(term));
+        if (alternate) title = alternate + " (" + title + ")";
+      }
+      // Ninja Keys scores results a second time. Supply the matched query as
+      // hidden text so accents, reordered terms and identifiers survive that pass.
+      return { ...item, title, description: query };
+    });
+  }
+
   function filterResults(event) {
     const input = event.composedPath()[0];
     if (input.tagName !== "INPUT") return;
-    const query = input.value.trim().toLowerCase();
-    // A project listing query should open the card grid on Enter. Give the grid
-    // the requested label so the menu ranks it ahead of individual projects.
-    if (query === "projects" || query === "research projects") {
-      const title = query === "projects" ? "Projects" : "Research projects";
-      menu.data = entries
-        .filter(item => item.id === "nav-research" || item.section === "Projects")
-        .map(item => item.id === "nav-research" ? { ...item, title } : item);
-      return;
-    }
-    const terms = query.split(/\s+/);
-    const matches = query ? entries.filter((_, i) => terms.every(term => index[i].includes(term))) : entries;
-    menu.data = matches.length ? matches : entries;
+    menu.data = resultsFor(input.value.trim());
+    if (menu.data.length) empty.remove();
+    else menu.append(empty);
   }
   menu.addEventListener("input", filterResults, true);
   menu.addEventListener("focusin", filterResults);

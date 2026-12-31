@@ -37,6 +37,35 @@ async function checkSearch(page) {
       check(baseline.get(theme)[0]?.startsWith("/research/#"), "Missing overview section for " + theme);
     }
 
+    await p.keyboard.press("Control+k");
+    const search = async (query) => {
+      await input.fill(query);
+      return p.locator("ninja-action").evaluateAll((rows) => rows.map(({ action }) => ({ url: action.url, title: action.title })));
+    };
+    const prl = await search("PRL");
+    check(prl.length === 1 && prl[0].url.includes("self-averaging"), "PRL should select the journal");
+    check(JSON.stringify(prl) === JSON.stringify(await search("Phys. Rev. Lett.")), "Journal label");
+    const accented = await search("García-Pintos");
+    check(accented.length > 0 && JSON.stringify(accented) === JSON.stringify(await search("Garcia-Pintos")), "Author accents");
+    for (const [name, slug] of [
+      ["Zack Nicolaou", "zachary-nicolaou"],
+      ["Schuyler Nicholson", "sky-nicholson"],
+    ]) {
+      const hits = await search(name);
+      check(hits[0]?.url === "/people/#" + slug && hits.some((row) => row.url.startsWith("/publications/")), name);
+    }
+    const pair = await search("chloroalkanes");
+    check(pair.length === 2 && pair.filter((row) => row.title.startsWith("Correction")).length === 1, "Article and correction");
+    const code = await search("https://doi.org/10.5281/zenodo.6823319");
+    check(code.length === 1 && code[0].url.startsWith("/publications/"), "Related resource DOI");
+    const empty = p.locator("ninja-keys [role=status]");
+    check((await search("zzzzzzzxyz")).length === 0 && (await empty.isVisible()), "No matches");
+    await input.press("Enter");
+    check(new URL(p.url()).pathname === "/publications/", "Empty results must not navigate");
+    await search("");
+    check(!(await empty.isVisible()), "Clear the empty state");
+    await p.keyboard.press("Escape");
+
     await p.setViewportSize({ width: 390, height: 844 });
     await p.getByRole("button", { name: "Toggle navigation" }).click();
     await p.locator("#search-toggle").click();

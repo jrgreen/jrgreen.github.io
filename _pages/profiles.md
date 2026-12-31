@@ -89,6 +89,7 @@ groups:
         image: shrabani-mondal-circle.jpg
         content: shrabani-mondal.md
       - name: Zachary Nicolaou
+        search_alias: Zack Nicolaou
         publication_name: Zachary G. Nicolaou
         orcid_id: 0000-0003-4542-4256 # 10.1103/PhysRevResearch.2.043059
         role: Postdoctoral Researcher, 2019–2020
