@@ -85,7 +85,6 @@ groups:
         role: Postdoctoral Researcher, 2019–2021
         position: Assistant Professor
         institution: Jadavpur University
-        url: https://jadavpuruniversity.in/faculty-profile/shrabani-mondal/
         image: shrabani-mondal-circle.jpg
         content: shrabani-mondal.md
       - name: Zachary Nicolaou

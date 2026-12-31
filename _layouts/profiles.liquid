@@ -28,7 +28,12 @@ layout: page
             {{ profile.role }}
             {% if profile.position %}
               <span class="d-block font-italic">
-                {{ profile.position }}, <a href="{{ profile.url }}">{{ profile.institution }}</a>
+                {{ profile.position }},
+                {% if profile.url %}
+                  <a href="{{ profile.url }}">{{ profile.institution }}</a>
+                {% else %}
+                  {{ profile.institution }}
+                {% endif %}
               </span>
             {% endif %}
           </p>
