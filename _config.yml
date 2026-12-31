@@ -233,6 +233,7 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - assets/fonts/tabler-icons*
   - assets/video/tutorial_al_folio.mp4
   - bin/
   - CONTRIBUTING.md

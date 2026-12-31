@@ -14,7 +14,7 @@ _styles: |
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/umb-oceanfront.jpg" class="img-fluid z-depth-1" alt="A waterfront walkway lined with flowers beside the Campus Center." %}
+        {% include figure.liquid loading="eager" path="assets/img/umb-oceanfront.jpg" sizes="(min-width: 930px) 900px, calc(100vw - 30px)" class="img-fluid z-depth-1" alt="A waterfront walkway lined with flowers beside the Campus Center." %}
     </div>
 </div>
 <div class="caption">

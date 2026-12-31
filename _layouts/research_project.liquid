@@ -1,0 +1,103 @@
+---
+layout: default
+---
+{% assign theme = site.data.research_themes[page.area] %}
+{% assign highlights = site.news | where: 'research_highlight', true %}
+{% if page.activity %}
+  {% assign activity = highlights | where: 'highlight_paper', page.activity.paper | first %}
+{% endif %}
+
+<article class="research-projects">
+  <div class="project-links project-back">
+    <a href="{% link _pages/research_projects.html %}#{{ page.slug }}">All projects</a>
+    <span>{{ theme.title | escape }}</span>
+  </div>
+  <div class="project-intro">
+    <div>
+      <h1>{{ page.title | escape }}</h1>
+      <h2>{{ page.description | escape }}</h2>
+      {{ content }}
+      {% if activity %}
+        <a class="project-action" href="{{ activity.url | relative_url }}#{{ page.activity.anchor }}">{{ page.activity.label | escape }}</a>
+      {% endif %}
+    </div>
+    <figure>
+      <div class="project-plate project-{{ page.slug }}">
+        {% case page.microscopy %}
+          {% when 'fibers' %}
+            {%
+              include figure.liquid
+              picture_only=true
+              loading="eager"
+              path="assets/img/wave-rectangle.png"
+              sizes="(min-width: 930px) 380px, (min-width: 761px) 41vw, calc(100vw - 30px)"
+              width=977
+              height=590
+              alt="A curved band of bright yellow and green regions against a dark purple background."
+            %}
+          {% when 'droplets' %}
+            <img src="{{ '/assets/video/highlights/bursting.png' | relative_url }}" alt="Droplet before bursting">
+            <img src="{{ '/assets/video/highlights/shrinking.png' | relative_url }}" alt="Droplet before gradual shrinkage">
+          {% else %}
+            <img src="{{ page.artwork | prepend: '/assets/img/' | relative_url | bust_file_cache }}" alt="">
+        {% endcase %}
+      </div>
+      <figcaption>
+        {{ page.caption | escape }}
+        {% if page.microscopy %}
+          {% assign source = site.data.publication_citations[page.activity.paper] %}
+          Microscopy by the <a href="https://www.thepattersonlab.com/">Patterson Lab</a>, UC Irvine.
+          <a href="https://doi.org/{{ source.doi }}">{{ source.authors.first | split: ', ' | first | escape }} et al.</a>
+          · <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>
+        {% endif %}
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="project-reading">
+    <section>
+      <h2>Research highlights</h2>
+      <ul>
+        {% for item in page.reading %}
+          {% assign story = highlights | where: 'highlight_paper', item.paper | first %}
+          {% if story %}
+            <li>
+              <a class="project-highlight" href="{{ story.url | relative_url }}">
+                {% assign icon = site.data.highlight_icons[item.paper] %}
+                {% if icon %}
+                  <img src="{{ icon | prepend: '/assets/img/highlights/' | append: '.svg' | relative_url }}" width="46" height="46" alt="">
+                {% endif %}
+                {{ story.title | escape_once }}
+              </a>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+      <a class="project-more" href="{% link _pages/research.md %}#{{ theme.anchor }}">Read the research overview</a>
+    </section>
+    <section>
+      <h2>Reading list</h2>
+      <ol>
+        {% for item in page.reading %}
+          {% assign paper = site.data.publication_citations[item.paper] %}
+          <li>
+            <div class="project-citation">
+              {{ paper.authors.first | split: ', ' | first | escape }}
+              {% if paper.authors.size > 2 %}
+                et al.
+              {% elsif paper.authors.size == 2 %}
+                and {{ paper.authors.last | split: ', ' | first | escape }}
+              {% endif %}
+              · <i>{{ paper.journal_label | default: paper.journal | default: 'arXiv preprint' | escape }}</i> · {{ paper.year }}
+            </div>
+            <a class="project-paper" href="{{ paper.abstract_url | relative_url }}">{{ paper.title | escape_once }}</a>
+            <p>{{ item.note | escape }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+      <a class="project-more" href="{% link _pages/publications.md %}?topic={{ page.subject }}">
+        More papers on {{ site.data.publication_subjects[page.subject] | downcase | escape }}
+      </a>
+    </section>
+  </div>
+</article>

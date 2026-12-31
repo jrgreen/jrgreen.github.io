@@ -44,7 +44,7 @@ To publish a CV, create `_pages/cv.md` with `layout: cv` in the front matter and
 
 ## Modifying the user and repository information
 
-The user and repository information is defined in [\_data/repositories.yml](_data/repositories.yml). You can add as many users and repositories as you want. Both informations are used in the `repositories` section.
+To display GitHub users or repositories, edit [\_data/repositories.yml](_data/repositories.yml) and add the relevant [repository includes](README.md#githubs-repositories-and-user-stats) to a page.
 
 ## Creating new pages
 
@@ -58,7 +58,9 @@ If you want to create blog posts that are not ready to be published, but you wan
 
 ## Creating new projects
 
-To add a project, create the `_projects/` directory if needed and add a Markdown file with a title and category in its front matter. The [projects page](_pages/projects.md) is unpublished. When you are ready to use it, review its categories and remove `published: false`.
+Copy [a project](_projects/chaos.md) to `_projects/<slug>.md` and set its permalink to `/research/projects/<slug>/`. The [Research page](_pages/research_projects.html) groups cards by `area` from [research themes](_data/research_themes.yml) and sorts each group by `order`. Set `artwork` relative to `assets/img/` and use `description` for the question on the card.
+
+For each `reading` entry, use a [publication key](_data/publication_citations.yml) as `paper` and add a short `note`. The [project layout](_layouts/research_project.liquid) looks up the citation and any highlight with that `highlight_paper`. Choose a [publication subject](_data/publication_subjects.yml) for the link to more papers. See [Fiber growth](_projects/fibers.md) for a project with microscopy and a link to an experiment.
 
 ## Adding some news
 
@@ -66,9 +68,7 @@ You can add news in the about page by adding new Markdown files in the [\_news](
 
 ## Adding Collections
 
-This Jekyll theme implements `collections` to let you break up your work into categories. The theme comes with two default collections: `news` and `projects`. Items from the `news` collection are automatically displayed on the home page. Items from the `projects` collection are displayed on a responsive grid on projects page.
-
-You can easily create your own collections, apps, short stories, courses, or whatever your creative work is. To do this, edit the collections in the [\_config.yml](_config.yml) file, create a corresponding folder, and create a landing page for your collection, similar to [\_pages/projects.md](_pages/projects.md).
+The site defines the `news` and `projects` collections in [\_config.yml](_config.yml). To add a collection, register it there and create a folder with the collection name prefixed by an underscore. See the [News page](_pages/news.md) and its [listing template](_includes/news.liquid) for an example.
 
 ## Adding a new publication
 

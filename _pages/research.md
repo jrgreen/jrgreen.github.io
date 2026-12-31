@@ -1,12 +1,10 @@
 ---
 layout: distill
 permalink: /research/
-title: Research
+title: Research overview
 compact_byline: true
 compact_publication_authors: true
 meta_description: Research on nonequilibrium thermodynamics, molecular self-assembly, active materials, and the physical limits of information processing.
-nav: true
-nav_order: 3
 date: 2026-12-20
 
 authors:
@@ -173,7 +171,7 @@ Examples include self-assembling structures in active materials and molecular sw
 We build coarse-grained models and theory grounded in statistical mechanics, nonlinear dynamics, and stochastic thermodynamics. Using these models and data-driven inference, we quantify tradeoffs between speed, accuracy, stability, and energy use and infer mechanisms from experimental data.
 Our goal is to deliver predictive frameworks that guide experiments and enable the rational design of energy-efficient synthetic materials.
 
-[Browse all research highlights]({% link _pages/research_highlights.md %})
+[All research projects]({% link _pages/research_projects.html %}) · [Browse all research highlights]({% link _pages/research_highlights.md %})
 
 ## Controlling the dynamics of chemically active materials
 
@@ -183,7 +181,7 @@ Can we control energy and information on the nanoscale to create new materials w
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/wave-rectangle.png" alt="Liquid-phase transmission electron micrograph showing a curved band of bright yellow and green regions against a dark purple background." class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/wave-rectangle.png" sizes="(min-width: 1180px) 704px, (min-width: 1000px) 512px, (min-width: 768px) 472px, calc(100vw - 32px)" alt="Liquid-phase transmission electron micrograph showing a curved band of bright yellow and green regions against a dark purple background." class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption" markdown="span">
