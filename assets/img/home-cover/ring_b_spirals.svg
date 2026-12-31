@@ -8,9 +8,7 @@
       from { r: 219px; }
       to { r: 60px; }
     }
-    @media (prefers-reduced-motion: no-preference) {
-      :target #front { animation: converge 3.1s linear .35s backwards; }
-    }
+    :target #front { animation: converge 3.1s linear .35s backwards; }
   </style>
   <defs>
     <mask id="inward" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="500">

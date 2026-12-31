@@ -97,7 +97,8 @@
   }
 }
 
-@media screen and (prefers-reduced-motion: no-preference) {
+// The player starts this animation only on allowed autoplay or an explicit tap.
+@media screen {
   .is-writing .cover-writing {
     display: block;
     position: absolute;
