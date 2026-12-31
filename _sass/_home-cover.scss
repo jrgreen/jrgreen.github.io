@@ -97,7 +97,7 @@
   }
 }
 
-// The player starts this animation only on allowed autoplay or an explicit tap.
+// Keep the lettering in sync with the selected drawing.
 @media screen {
   .is-writing .cover-writing {
     display: block;
@@ -155,6 +155,7 @@
 
 .cover-replay {
   position: absolute;
+  touch-action: manipulation;
   bottom: max(0.125rem, 50% - 50cqw - 1rem);
   left: 50%;
   transform: translateX(-50%);
@@ -181,7 +182,7 @@
 }
 
 // Preserve the original ink on navy and deepen the lines against white.
-html:not([data-theme="dark"]) .cover-art:not(object > img) {
+html:not([data-theme="dark"]) .cover-art {
   filter: brightness(0.61) saturate(1.5);
 }
 
