@@ -38,10 +38,14 @@ async function checkResponsiveImages(page) {
     // A missing variant should affect just its own picture.
     await p.route("**/jrg-circle-*.webp", (route) => route.abort());
     await p.goto(root.origin + "/people/");
-    await p.waitForFunction(() => {
-      const img = document.querySelector(".team-portrait img");
-      return img.complete && img.naturalWidth > 0 && img.currentSrc === img.src;
-    }, null, { timeout: 5000 });
+    await p.waitForFunction(
+      () => {
+        const img = document.querySelector(".team-portrait img");
+        return img.complete && img.naturalWidth > 0 && img.currentSrc === img.src;
+      },
+      null,
+      { timeout: 5000 }
+    );
     const remaining = await p.locator('.team-portrait source[type="image/webp"]').count();
     if (remaining !== results["/people/"] - 1) throw Error("Unexpected fallback on other portraits");
     return { pictures: results, fallback: "passed" };

@@ -55,7 +55,11 @@
 {% if include.picture_only %}
   {{ picture }}
 {% else %}
-  <figure {% if include.slot %}slot="{{ include.slot }}"{% endif %}>
+  <figure
+    {% if include.slot %}
+      slot="{{ include.slot }}"
+    {% endif %}
+  >
     {{ picture }}
     {% if include.caption %}
       <figcaption class="caption">{{ include.caption }}</figcaption>
