@@ -36,8 +36,14 @@ layout: default
               alt="A curved band of bright yellow and green regions against a dark purple background."
             %}
           {% when 'droplets' %}
-            <img src="{{ '/assets/video/highlights/bursting.png' | relative_url }}" alt="Droplet before bursting">
-            <img src="{{ '/assets/video/highlights/shrinking.png' | relative_url }}" alt="Droplet before gradual shrinkage">
+            <picture>
+              <source type="image/webp" srcset="{{ '/assets/video/highlights/bursting.webp' | relative_url }}">
+              <img src="{{ '/assets/video/highlights/bursting.png' | relative_url }}" alt="Droplet before bursting">
+            </picture>
+            <picture>
+              <source type="image/webp" srcset="{{ '/assets/video/highlights/shrinking.webp' | relative_url }}">
+              <img src="{{ '/assets/video/highlights/shrinking.png' | relative_url }}" alt="Droplet before gradual shrinkage">
+            </picture>
           {% else %}
             <img src="{{ page.artwork | prepend: '/assets/img/' | relative_url | bust_file_cache }}" alt="">
         {% endcase %}

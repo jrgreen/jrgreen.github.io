@@ -103,7 +103,7 @@ function setupPlayer(item) {
   update();
 }
 
-for (const item of figure.querySelectorAll(".cinema")) setupPlayer(item);
+for (const video of figure.querySelectorAll(".cinema video")) setupPlayer(video.closest(".cinema"));
 
 const choices = figure.querySelector(".film-choices");
 if (choices) {
@@ -111,7 +111,17 @@ if (choices) {
   function selectView(selected) {
     for (const button of buttons) {
       const panel = document.getElementById(button.getAttribute("aria-controls"));
-      if (button !== selected) panel.querySelector("video").pause();
+      if (button === selected) {
+        const template = panel.querySelector("template");
+        if (template) {
+          // Create the player in the page document so its media URLs resolve here.
+          template.replaceWith(document.importNode(template.content, true));
+          setupPlayer(panel);
+        }
+      } else {
+        const video = panel.querySelector("video");
+        if (video) video.pause();
+      }
       button.setAttribute("aria-pressed", String(button === selected));
       panel.hidden = button !== selected;
     }
