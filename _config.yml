@@ -52,7 +52,6 @@ navbar_fixed: true
 footer_fixed: true
 search_enabled: true
 socials_in_search: true
-bib_search: true
 
 # Dimensions
 max_width: 930px
@@ -252,6 +251,7 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - SITE_HANDOFF.md
   - vendor
 keep_files:
   - CNAME

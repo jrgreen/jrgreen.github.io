@@ -65,6 +65,11 @@ async function checkHomeCover(page) {
       await p.getByRole("button", { name: "Next highlight" }).tap();
       await p.getByRole("button", { name: "Previous highlight" }).tap();
       if (!(await replay.isVisible()) || !(await replay.isEnabled())) throw Error("Replay unavailable on return");
+
+      await p.getByRole("link", { name: "About the group" }).tap();
+      const main = p.locator("#main-content:target:focus");
+      await main.waitFor();
+      if (await main.evaluate((element) => getComputedStyle(element).outlineStyle !== "none")) throw Error("Down arrow outlined the whole page");
       results.push({ name, width, reducedMotion });
     } finally {
       await p.close();

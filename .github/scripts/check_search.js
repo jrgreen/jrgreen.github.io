@@ -13,17 +13,38 @@ async function checkSearch(page) {
     p.setDefaultTimeout(10000);
     await p.route(/googletagmanager|google-analytics/, (route) => route.abort());
     const input = p.locator("ninja-keys input");
+    const rows = p.locator("ninja-action");
+    await p.setViewportSize({ width: 1280, height: 844 });
     await p.goto(root.origin + grid);
+    const navPaths = await p.locator("nav a.nav-link").evaluateAll((links) => links.map((link) => link.pathname));
     const projectPaths = await p.locator(".project-card").evaluateAll((links) => links.map((link) => link.pathname));
     check(projectPaths.length > 0, "Missing project cards");
+    check(navPaths.length > 0, "Missing site navigation");
+    const shortcuts = [...navPaths, ...projectPaths];
+    const checkShortcuts = async (columns) => {
+      await p.locator("ninja-keys input:focus").waitFor();
+      const results = await rows.evaluateAll((items) =>
+        items.map((item) => {
+          const { x, y } = item.getBoundingClientRect();
+          return { url: item.action.url, x, y };
+        })
+      );
+      check(
+        JSON.stringify(results.map((item) => item.url)) === JSON.stringify(shortcuts),
+        "Menu order should match the navigation and Research cards"
+      );
+      const first = results[0];
+      const project = results[navPaths.length];
+      check(columns ? project.x > first.x && project.y === first.y : project.y > first.y && project.x === first.x, "Shortcut layout");
+    };
     const baseline = new Map();
     for (const path of ["/", highlight, grid, "/research/", "/people/", "/publications/"]) {
       await p.goto(root.origin + path);
       await p.keyboard.press("Control+k");
-      await input.waitFor();
+      await checkShortcuts(true);
       for (const query of queries) {
         await input.fill(query);
-        const results = await p.locator("ninja-action").evaluateAll((rows) => rows.map((row) => row.action.url));
+        const results = await rows.evaluateAll((rows) => rows.map((row) => row.action.url));
         if (path === "/") baseline.set(query, results);
         check(JSON.stringify(results) === JSON.stringify(baseline.get(query)), "Different results for " + query + " on " + path);
       }
@@ -40,8 +61,18 @@ async function checkSearch(page) {
     await p.keyboard.press("Control+k");
     const search = async (query) => {
       await input.fill(query);
-      return p.locator("ninja-action").evaluateAll((rows) => rows.map(({ action }) => ({ url: action.url, title: action.title })));
+      return rows.evaluateAll((rows) => rows.map(({ action }) => ({ url: action.url, title: action.title })));
     };
+    check((await search("News archive"))[0]?.url === "/news/", "News archive");
+    check((await search("Highlights archive"))[0]?.url === "/research-highlights/", "Highlights archive");
+    check(
+      (await search("ORCID")).some((item) => item.title === "ORCID"),
+      "Social links"
+    );
+    check(
+      (await search("dark")).some((item) => item.title === "Change theme to dark"),
+      "Theme commands"
+    );
     const prl = await search("PRL");
     check(prl.length === 1 && prl[0].url.includes("self-averaging"), "PRL should select the journal");
     check(JSON.stringify(prl) === JSON.stringify(await search("Phys. Rev. Lett.")), "Journal label");
@@ -64,15 +95,27 @@ async function checkSearch(page) {
     check(new URL(p.url()).pathname === "/publications/", "Empty results must not navigate");
     await search("");
     check(!(await empty.isVisible()), "Clear the empty state");
+    await checkShortcuts(true);
+    await search("PRL");
     await p.keyboard.press("Escape");
 
+    await p.keyboard.press("Control+k");
+    await checkShortcuts(true);
+    await search("PRL");
+    await p.keyboard.press("Escape");
     await p.setViewportSize({ width: 390, height: 844 });
     await p.getByRole("button", { name: "Toggle navigation" }).click();
     await p.locator("#search-toggle").click();
+    await checkShortcuts(false);
     await input.fill("projects");
     await input.press("Enter");
     await p.waitForURL(root.origin + grid);
-    return { passed: true, projects: projectPaths.length, queries: queries.length };
+    await p.keyboard.press("Control+k");
+    await checkShortcuts(false);
+    for (let i = 0; i < navPaths.length; i++) await input.press("ArrowDown");
+    await input.press("Enter");
+    await p.waitForURL(root.origin + projectPaths[0]);
+    return { passed: true, shortcuts: shortcuts.length, projects: projectPaths.length, queries: queries.length };
   } finally {
     await p.close();
   }

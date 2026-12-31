@@ -20,7 +20,7 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
     };
   }
 
-  const entries = [
+  const navigation = [
     {% assign home = site.pages | where: 'permalink', '/' | first %}
     {% assign overview = site.pages | where: 'permalink', '/research/' | first %}
     {
@@ -39,7 +39,7 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
                 id: "dropdown-{{ child.title | slugify }}",
                 title: {{ child.title | escape_once | jsonify }},
                 description: {{ child.description | strip_html | normalize_whitespace | jsonify }},
-                section: "Dropdown",
+                section: "Navigation",
                 url: {{ child.permalink | default: child.url | relative_url | jsonify }},
               },
             {% endunless %}
@@ -55,6 +55,33 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
         {% endif %}
       {% endif %}
     {% endfor %}
+  ];
+
+  // Match the order of the cards on the Research page.
+  const projects = [
+    {% for theme in site.data.research_themes %}
+      {% assign cards = site.projects | where: 'area', theme[0] | sort: 'order' %}
+      {% for project in cards %}
+        {
+          id: "projects-{{ project.title | slugify }}",
+          title: {{ project.title | escape_once | jsonify }},
+          description: [
+            "Research projects",
+            {{ theme[1].title | jsonify }},
+            {{ project.description | jsonify }},
+            {{ project.caption | jsonify }},
+            {{ project.content | strip_html | normalize_whitespace | jsonify }},
+          ].join(" "),
+          section: "Projects",
+          url: {{ project.url | relative_url | jsonify }},
+        },
+      {% endfor %}
+    {% endfor %}
+  ];
+
+  const shortcuts = [...navigation, ...projects];
+  const entries = [
+    ...shortcuts,
     {
       id: "nav-research-overview",
       title: {{ overview.title | escape_once | jsonify }},
@@ -81,7 +108,6 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
         id: "research-{{ theme[0] }}",
         title: {{ theme[1].title | escape_once | jsonify }},
         section: "Research themes",
-        parent: "nav-research",
         url: {{ overview.url | relative_url | append: '#' | append: theme[1].anchor | jsonify }},
       },
     {% endfor %}
@@ -105,22 +131,6 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
         description: {{ item.content | strip_html | replace: '&nbsp;', ' ' | normalize_whitespace | jsonify }},
         section: "{% if item.research_highlight %}Research highlights{% else %}News{% endif %}",
         url: {{ item.url | relative_url | jsonify }},
-      },
-    {% endfor %}
-    {% for project in site.projects %}
-      {% assign theme = site.data.research_themes[project.area] %}
-      {
-        id: "projects-{{ project.title | slugify }}",
-        title: {{ project.title | escape_once | jsonify }},
-        description: [
-          "Research projects",
-          {{ theme.title | jsonify }},
-          {{ project.description | jsonify }},
-          {{ project.caption | jsonify }},
-          {{ project.content | strip_html | normalize_whitespace | jsonify }},
-        ].join(" "),
-        section: "Projects",
-        url: {{ project.url | relative_url | jsonify }},
       },
     {% endfor %}
     {% if site.socials_in_search %}
@@ -289,7 +299,6 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
             {{ paper.data_url | jsonify }},
           ].join(" "),
           section: "Publications",
-          parent: "nav-publications",
           url: {{ paper.abstract_url | relative_url | jsonify }},
         },
       {% endif %}
@@ -305,18 +314,15 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
           publicationName: {{ member.publication_name | jsonify }},
           alias: {{ member.search_alias | jsonify }},
           section: "Team",
-          parent: "nav-team",
           url: {{ team.url | relative_url | append: '#' | append: anchor | jsonify }},
         },
       {% endfor %}
     {% endfor %}
   ];
 
-  // Parent IDs keep long lists out of the initial view until the reader types.
   for (const entry of entries) {
     if (entry.url) entry.handler = () => { window.location.href = entry.url; };
   }
-  menu.data = entries;
 
   // Use the names already shown on Team and in bylines. Keep the visible
   // author list and the destination of every result unchanged.
@@ -334,8 +340,13 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
     };
   });
 
-  // An empty list should have no selectable action. Use the menu's footer
-  // slot so the normal keyboard hints return as soon as there are matches.
+  // The built-in footer includes a shortcut for nested menus. Our results are flat.
+  const help = document.createElement("div");
+  help.slot = "footer";
+  help.className = "search-help";
+  help.textContent = "Up and down to navigate · Enter to select · Esc to close";
+  menu.append(help);
+
   const empty = document.createElement("div");
   empty.slot = "footer";
   empty.setAttribute("role", "status");
@@ -343,7 +354,7 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
   empty.textContent = "No matches. Try another name, title or keyword.";
 
   function resultsFor(query) {
-    if (!query) return entries;
+    if (!query) return shortcuts;
     if (/^(research )?projects?$/i.test(query)) {
       const title = /^research/i.test(query) ? "Research projects" : "Projects";
       return entries
@@ -365,14 +376,30 @@ import { makeMatcher, normalize, registerJournal } from "./search-matching.js";
     });
   }
 
-  function filterResults(event) {
-    const input = event.composedPath()[0];
-    if (input.tagName !== "INPUT") return;
-    menu.data = resultsFor(input.value.trim());
+  // Ninja Keys renders a heading before each section. Start the second
+  // column after the navigation heading and its links, in keyboard order.
+  menu.style.setProperty("--search-nav-rows", navigation.length + 1);
+  function showResults(query) {
+    menu.data = resultsFor(query);
+    menu.classList.toggle("search-shortcuts", !query && projects.length <= navigation.length);
+    help.hidden = !menu.data.length;
     if (menu.data.length) empty.remove();
     else menu.append(empty);
   }
+
+  function filterResults(event) {
+    const input = event.composedPath()[0];
+    if (input.tagName === "INPUT") showResults(input.value.trim());
+  }
+  showResults("");
   menu.addEventListener("input", filterResults, true);
-  menu.addEventListener("focusin", filterResults);
+
+  // Reset on close through the component's Lit lifecycle. A quick reopen
+  // can keep the input focused, so focus events alone miss that transition.
+  menu.addController({
+    hostUpdate() {
+      if (!menu.visible && menu.data !== shortcuts) showResults("");
+    },
+  });
 })();
 {% endif %}
