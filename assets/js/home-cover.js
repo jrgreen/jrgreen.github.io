@@ -17,53 +17,72 @@
   }
   const source = drawings[index].content.querySelector("img");
   const replay = opening.querySelector(".cover-replay");
-  const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
-  let drawing = source;
+  let drawing;
+  let loading;
   let replayTimer;
 
   function showStill() {
     clearTimeout(replayTimer);
-    if (drawing !== source) drawing.replaceWith(source);
-    drawing = source;
+    if (loading) {
+      loading.abort();
+      loading = null;
+    }
+    document.removeEventListener("visibilitychange", startWhenVisible);
+    if (drawing) drawing.classList.remove("is-playing");
+    else if (!source.isConnected) opening.prepend(source);
     title.classList.remove("is-writing");
     replay.removeAttribute("aria-disabled");
   }
 
-  function playDrawing() {
-    if (replay.hasAttribute("aria-disabled")) return;
-    title.classList.add("is-writing");
-    // A fresh document restarts the same SVG, even when it is cached.
-    const player = document.createElement("object");
-    player.className = "cover-art";
-    player.type = "image/svg+xml";
-    player.tabIndex = -1;
-    player.setAttribute("role", "img");
-    player.setAttribute("aria-label", source.alt);
-    player.data = source.getAttribute("src") + "#play";
-    player.append(source.cloneNode());
-    replay.setAttribute("aria-disabled", "true");
-    // Recover even if Safari never finishes loading the embedded SVG.
+  // Keep one inline drawing in place. Navigating an embedded document to a
+  // fragment can scroll the surrounding page in mobile Safari.
+  async function prepareDrawing() {
+    const request = new AbortController();
+    loading = request;
     replayTimer = setTimeout(showStill, 6000);
-    player.addEventListener("error", () => {
-      if (player === drawing) showStill();
-    });
-    player.addEventListener("load", () => {
-      if (player !== drawing) return;
-      clearTimeout(replayTimer);
-      // The last contour finishes at 3.57 s. Always return to the full still.
-      replayTimer = setTimeout(showStill, 3600);
-    });
-    drawing.replaceWith(player);
-    drawing = player;
+    try {
+      const response = await fetch(source.getAttribute("src"), { mode: "same-origin", signal: request.signal });
+      if (!response.ok) throw Error("Drawing unavailable");
+      const svg = new DOMParser().parseFromString(await response.text(), "image/svg+xml").documentElement;
+      if (request.signal.aborted) return;
+      if (svg.localName !== "svg") throw Error("Invalid drawing");
+      drawing = document.importNode(svg, true);
+      drawing.classList.add("cover-art");
+      drawing.setAttribute("aria-label", source.alt);
+      if (source.isConnected) source.replaceWith(drawing);
+      else opening.prepend(drawing);
+    } catch (error) {
+      // The ordinary image remains available if fetching or parsing fails.
+      if (!request.signal.aborted) showStill();
+      return;
+    }
+    loading = null;
+    clearTimeout(replayTimer);
+    startWhenVisible();
   }
 
-  opening.prepend(source);
+  function playDrawing() {
+    if (replay.hasAttribute("aria-disabled")) return;
+    replay.setAttribute("aria-disabled", "true");
+    if (drawing) startWhenVisible();
+    else prepareDrawing();
+  }
+
+  function startWhenVisible() {
+    if (document.hidden) {
+      document.addEventListener("visibilitychange", startWhenVisible, { once: true });
+      return;
+    }
+    title.classList.add("is-writing");
+    drawing.classList.add("is-playing");
+    // The last contour finishes at 3.57 s.
+    replayTimer = setTimeout(showStill, 3600);
+  }
+
   replay.addEventListener("click", playDrawing);
   replay.hidden = false;
-  // Reduce Motion suppresses autoplay. Visitors can still choose to play once.
-  if (motion.addEventListener) motion.addEventListener("change", showStill);
-  else motion.addListener(showStill);
-  if (motion.matches) playDrawing();
+  // Play the short introduction once on arrival, then only on request.
+  playDrawing();
 
   const slides = cover.querySelectorAll(".cover-slide");
   const controls = cover.querySelector(".cover-controls");

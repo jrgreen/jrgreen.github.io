@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg id="play" xmlns="http://www.w3.org/2000/svg" width="500pt" height="500pt" viewBox="0 0 500 500" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="500pt" height="500pt" viewBox="0 0 500 500" role="img">
   <title>Rotation | Underdamped relaxation</title>
   <desc>Position increases rightward and velocity upward. The cloud turns while its mean stays fixed. Each pair of dots marks the ends of the long axis. The orange pair gives its initial orientation.</desc>
   <style>
     /* The contour, center and axis tips appear at their sampled times. */
-    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
-    :target [style] { animation: reveal .17s ease-out backwards; }
+    @keyframes cover-reveal { from { opacity: 0; } to { opacity: 1; } }
+    svg.cover-art.is-playing [style] { animation: cover-reveal .17s ease-out backwards; }
   </style>
   <g id="rotation" transform="translate(0 0)">
     <path d="M461.93380405 250 C461.93380405 242.50555472 439.60512809 235.31806241 399.85983001 230.01868933 C360.11453193 224.71931625 306.20833959 221.74215946 250 221.74215946 C193.79166041 221.74215946 139.88546807 224.71931625 100.14016999 230.01868933 C60.39487191 235.31806241 38.06619595 242.50555472 38.06619595 250 C38.06619595 257.49444528 60.39487191 264.68193759 100.14016999 269.98131067 C139.88546807 275.28068375 193.79166041 278.25784054 250 278.25784054 C306.20833959 278.25784054 360.11453193 275.28068375 399.85983001 269.98131067 C439.60512809 264.68193759 461.93380405 257.49444528 461.93380405 250 Z" stroke="#398cbc" fill="none" stroke-width="1.25" stroke-linecap="round" />
