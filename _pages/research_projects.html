@@ -7,34 +7,4 @@ nav: true
 nav_order: 3
 ---
 
-<div class="research-projects">
-  <div class="project-heading">
-    <div>
-      <h1>{{ page.title }}</h1>
-      <p>{{ page.description }}</p>
-    </div>
-    <div class="project-links">
-      <a href="{% link _pages/research.md %}">Research overview</a>
-      <a href="{% link _pages/research_highlights.md %}">All highlights</a>
-    </div>
-  </div>
-  {% for theme in site.data.research_themes %} {% assign projects = site.projects | where: 'area', theme[0] | sort: 'order' %}
-  <section class="project-theme">
-    <h2>{{ theme[1].title | escape }}</h2>
-    <div class="project-grid">
-      {% for project in projects %}
-      <a class="project-card" id="{{ project.slug }}" href="{{ project.url | relative_url }}">
-        <div class="project-plate project-{{ project.slug }}">
-          <img src="{{ project.artwork | prepend: '/assets/img/' | relative_url | bust_file_cache }}" alt="" />
-        </div>
-        <div class="project-summary">
-          <h3>{{ project.title | escape }}</h3>
-          <p>{{ project.description | escape }}</p>
-        </div>
-      </a>
-      {% endfor %}
-    </div>
-  </section>
-  {% endfor %}
-  <p class="project-note">Fiber growth and droplet stability are shown schematically. Open either project to see the microscopy.</p>
-</div>
+{% include research_projects.liquid %}
