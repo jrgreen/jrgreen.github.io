@@ -21,21 +21,16 @@
   let drawing = source;
   let replayTimer;
 
-  function showReplay() {
-    title.classList.remove("is-writing");
-    replay.hidden = !motion.matches;
-    replay.removeAttribute("aria-disabled");
-  }
-
   function showStill() {
     clearTimeout(replayTimer);
     if (drawing !== source) drawing.replaceWith(source);
     drawing = source;
-    showReplay();
+    title.classList.remove("is-writing");
+    replay.removeAttribute("aria-disabled");
   }
 
   function playDrawing() {
-    if (!motion.matches || replay.hasAttribute("aria-disabled")) return;
+    if (replay.hasAttribute("aria-disabled")) return;
     title.classList.add("is-writing");
     // A fresh document restarts the same SVG, even when it is cached.
     const player = document.createElement("object");
@@ -47,9 +42,16 @@
     player.data = source.getAttribute("src") + "#play";
     player.append(source.cloneNode());
     replay.setAttribute("aria-disabled", "true");
+    // Recover even if Safari never finishes loading the embedded SVG.
+    replayTimer = setTimeout(showStill, 6000);
+    player.addEventListener("error", () => {
+      if (player === drawing) showStill();
+    });
     player.addEventListener("load", () => {
-      // The last contour finishes at 3.57 s. This also works in a local file preview.
-      if (player.isConnected) replayTimer = setTimeout(showReplay, 3600);
+      if (player !== drawing) return;
+      clearTimeout(replayTimer);
+      // The last contour finishes at 3.57 s. Always return to the full still.
+      replayTimer = setTimeout(showStill, 3600);
     });
     drawing.replaceWith(player);
     drawing = player;
@@ -57,8 +59,11 @@
 
   opening.prepend(source);
   replay.addEventListener("click", playDrawing);
-  motion.addEventListener("change", showStill);
-  playDrawing();
+  replay.hidden = false;
+  // Reduce Motion suppresses autoplay. Visitors can still choose to play once.
+  if (motion.addEventListener) motion.addEventListener("change", showStill);
+  else motion.addListener(showStill);
+  if (motion.matches) playDrawing();
 
   const slides = cover.querySelectorAll(".cover-slide");
   const controls = cover.querySelector(".cover-controls");
