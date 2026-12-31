@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg id="play" xmlns="http://www.w3.org/2000/svg" width="500pt" height="500pt" viewBox="0 0 500 500" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="500pt" height="500pt" viewBox="0 0 500 500" role="img">
   <title>Spreading quantiles | Drift and diffusion on a ring</title>
   <desc>In reverse playback, thirteen quantiles spiral counterclockwise from the outer edge into the orange point.</desc>
   <style>
     /* Radius encodes time. Uncover the original paths from the outside in. */
-    @keyframes converge {
+    @keyframes cover-converge {
       from { r: 219px; }
       to { r: 60px; }
     }
-    :target #front { animation: converge 3.1s linear .35s backwards; }
+    svg.cover-art.is-playing #front { animation: cover-converge 3.1s linear .35s backwards; }
   </style>
   <defs>
     <mask id="inward" maskUnits="userSpaceOnUse" x="0" y="0" width="500" height="500">
